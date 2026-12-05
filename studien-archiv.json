@@ -1,5 +1,18 @@
 [
  {
+  "pmid": "43127638",
+  "journal": "Crit Care",
+  "year": "2026",
+  "author": "Snoek B et al.",
+  "pubdate": "18.11.2026",
+  "added": "02.12.2026",
+  "transfer": "Niederlande, vergleichbare europäische Intensivmedizin und Laborinfrastruktur",
+  "title": "Immunaktivierungsscore stratifiziert Sepsispatienten und identifiziert Responder auf Hydrocortison",
+  "sum": "Niederländische Studie an 1267 Sepsispatienten aus fünf Kohorten: Ein Score aus 46 Genen unterschied hohe von niedriger Immunaktivierung und zeigte prognostische Aussagekraft sowie Vorhersagekraft für Unterschiede in der Hydrocortison-Effektivität.",
+  "result": "Hyperinflammatorische Patienten mit hohem Score profitieren von Hydrocortison (HR 1,0), Patienten mit niedrigem Score erleiden Schaden (≤0,66, 69% der Patienten, p=0,039); der Score hatte höhere Vorhersagekraft als etablierte Subtypen (SRSq, myeloid/lymphoid Dysregulation).",
+  "aufgenommen": "2026-12-05"
+ },
+ {
   "pmid": "43127609",
   "journal": "BMC Health Serv Res",
   "year": "2026",
