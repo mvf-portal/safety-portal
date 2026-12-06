@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://safety.m-vf.de/</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://safety.m-vf.de/studie/</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://safety.m-vf.de/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://safety.m-vf.de/studie/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://safety.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://safety.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://safety.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://safety.m-vf.de/studie/43129052/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://safety.m-vf.de/studie/43119636/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://safety.m-vf.de/studie/42994247/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://safety.m-vf.de/studie/42945854/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://safety.m-vf.de/studie/42933264/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://safety.m-vf.de/studie/42847505/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://safety.m-vf.de/studie/43127638/</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://safety.m-vf.de/studie/43127616/</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://safety.m-vf.de/studie/43127345/</loc><lastmod>2026-12-05</lastmod></url>
