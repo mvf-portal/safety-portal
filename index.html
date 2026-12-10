@@ -2432,71 +2432,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "9. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "10. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"PLoS One", year:"2026", pmid:"43153497",
-    author:"Toitole KK et al.", pubdate:"08.12.2026",
+    journal:"BMC Anesthesiol", year:"2026", pmid:"43155493",
+    author:"Wiefhoff J et al.", pubdate:"09.12.2026",
+    added:"09.12.2026",
+    title:"Deutsche Kliniken: Strukturelle Hürden bei schwierigen Atemwegen – Risikodokumentation unterimplementiert",
+    sum:"Nationale Umfrage unter 282 Mitgliedern der DIVI zu organisatorischen Strukturen des Atemwegsmanagements in deutschen Krankenhäusern mit 25 Fragen zu Sicherheitsmaßnahmen.",
+    result:"Institutionelle Pflegestandards: 39 % (88/226); Atemwegsexpertengruppen: 36 % (84/231); strukturierte Risikoeinschätzung und Labeling von Hochrisikopatienten: 46 % (100/217) bzw. 8 % (18/223); Kohortierung: 25 % (56/228); strukturierte Nachsorge: 6 % (12/190); interprofessionelle Schulung: 44 % (86/196). In Sensitivitätsanalysen blieb die Berichterstattung bei mehreren Strukturen unter 50 %.",
+    transfer:"Deutschland, deutsche Kliniken; direkt auf Versorgungsrealität übertragbar, identifiziert Implementierungslücken."
+  },
+  {
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43150285",
+    author:"Cernega A et al.", pubdate:"04.12.2026",
     added:"08.12.2026",
-    title:"TB-Infektionskontrolle in Äthiopien: Massives Mangel an Schulung, Plänen und Schutzausrüstung",
-    sum:"Querschnittstudie in Südäthiopien (Feb.–Apr. 2018): drei öffentliche Kliniken mit Checklisten, KAP-Befragung bei 237 Mitarbeitern und 13 Tiefeninterviews sowie 6 Fokusgruppen zur TB-Infektionskontrolle.",
-    result:"Keine der drei Kliniken hatte einen jährlichen TB-Kontrollplan oder Risikobewertung. Patienten mit Husten wurden nicht isoliert. Nur 29,1% der Mitarbeiter hatten je TB-Schulung erhalten; nur 36,3% trugen immer N95-Masken. 13,5% der Mitarbeiter waren bereits an TB erkrankt. Hauptbarrieren: fehlende Managementunterstützung, keine Schulung, Mangel an Räumen und PSA, Diagnostic Delays, Stigma und mangelndes Bewusstsein.",
-    transfer:"Äthiopien, Ressourcenlimitierung anders als Deutschland, aber Organisationsfaktoren (Schulung, Pläne, Führung) zur Infektionskontrolle übertragbar."
+    title:"Haftungssystem verstärkt Defensivmedizin: Rumänische Fallanalyse zeigt systemische Pressuren",
+    sum:"Analyse rumänischer Gerichtsfallakte (2014-2024) zu Litigation, finanziellen und Reputationsdrücken in einem Fehlerhaftungssystem (fault-based).",
+    result:"Erhöhte Zahlen von Zivilklagen und Strafverfahren, steigende durchschnittliche Kosten pro Haftungsfall, emotionale Belastung durch Schadensersatzansprüche. Fehlerhaftungssysteme verursachen Litigation-, finanzielle und Reputationsdrücke, die über längere Wartezeiten auf Kompensation zu Defensivmedizin und beeinträchtigter Versorgungsqualität führen.",
+    transfer:"Rumänien, fault-based System; relevant als Vergleichsfall zu Deutschlands Haftungsrecht (§ 630h BGB mit Beweislastumkehr)."
   },
   {
-    journal:"JAMA Netw Open", year:"2026", pmid:"43147560",
-    author:"Gilboa M et al.", pubdate:"01.12.2026",
-    added:"07.12.2026",
-    title:"C.-difficile-Trägerschreening mit Isolationsbündel senkt nosokomiale Infektionen um 24%",
-    sum:"In einem israelischen Krankenhaus wurden 88.262 Patienten beobachtet; hochrisikopatienten erhielten innerhalb 24h nach Aufnahme rektales Screening auf asymptomatische C.-difficile-Besiedlung; positive Träger bekamen Kontaktisolation, Desinfektionsmaßnahmen und Stewardship.",
-    result:"Hospital-acquired C.-difficile-Infektionen sanken von 3,7 auf 2,8 pro 1.000 (adjustiertes OR 0,76, 95%-KI 0,59–0,97; p=0,047). Number needed to screen: 183. Die Intervention war mit 24% niedrigerem Infektionsrisiko assoziiert.",
-    transfer:"Israel, Tertiärkrankenhaus, ähnliche Haftungsregeln und Meldepflichten wie Deutschland."
+    journal:"Front Public Health", year:"2026", pmid:"43156560",
+    author:"Ren Z et al.", pubdate:"24.11.2026",
+    added:"09.12.2026",
+    title:"Antibiotikastewardship: 45 % der Fluorchinolon- und 41 % der β-Lactam-Verordnungen unangemessen",
+    sum:"Bewertung der Angemessenheit antimikrobieller Verordnungen bei 2064 nicht-chirurgischen Patienten in 25 Krankenhäusern mittels AQUA-Pathway nach nationalen Leitlinien.",
+    result:"Unangemessene Verordnungen: 45,39 % bei Fluorchinolonen (überwiegend excessive Dauer: 83/182 Fälle, 45,6 %), 41,11 % bei β-Lactam/β-Lactamase-Inhibitoren (unangemessene Dauer: 63/360 Fälle, 17,5 %). 86,03 % der FQ- und 80,83 % der BL/BLI-Nutzer hatten keine mikrobiologische Evidenz. 80 % der UTI- und 40,74 % der CAP-Fälle waren unangemessen.",
+    transfer:"China; das Konzept der vollständigen Stewardship-Kette (Diagnose-Verordnung-Dauer) ist auf deutsche Kliniken übertragbar."
   },
   {
-    journal:"J Am Coll Clin Pharm", year:"2026", pmid:"43149506",
-    author:"Şirin Karakaya B et al.", pubdate:"Dez. 2026",
-    added:"07.12.2026",
-    title:"Pharmazeuten-gesteuertes Delirium-Screening senkt Opioid-Nebenwirkungen auf Intensivstationen um 65%",
-    sum:"Prospektive kontrollierte Studie in einer türkischen 18-Bett-Intensivstation; Kontrollphase (Nov 2022 – Juni 2023, n=56) ohne klinischen Pharmazeuten, dann 11 Monate Intervention mit PADIS-Empfehlungen eines Pharmazeuten im Team.",
-    result:"Opioid-assoziierte Nebenwirkungen sanken von 30,4% auf 10,7% (p=0,018; adjustiertes OR 0,28, 95%-KI 0,10–0,77). Delirium sank von 51,8% auf 26,8% (p=0,011). Beatmungsdauer kürzer (30,4% vs. 58,9% invasive Beatmung; p=0,004), ICU-Aufenthalt kürzer (p=0,046). Sterblichkeit unverändert.",
-    transfer:"Türkei, kleines Zentrum, aber PADIS-Rahmen und Farmaze-Rollen international, Übertrag auf deutsche Intensivmedizin mit ähnlicher Hierarchie möglich."
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43155620",
+    author:"Gai M et al.", pubdate:"16.09.2026",
+    added:"09.12.2026",
+    title:"Multidisziplinäre Collaboration reduzierte nosokomiale PICC-Infektionen bei Neugeborenen um zwei Drittel",
+    sum:"Qualitätsverbesserungsprogramm mit multidisziplinärem Team zur Reduktion von zentralvenösen Kathetersepsen bei Neugeborenen mit peripheren Zentralvenenkathetern.",
+    result:"Die CLABSI-Rate sank von 0,812 % (Kontrollgruppe) auf 0,267 % (Interventionsgruppe). Liegedauer und Antibiotikatage wurden signifikant kürzer (p &lt; 0,05). Die Katheterverweildauer verlängerte sich mit besseren Outcomes von 20,63 auf 26,21 Tage.",
+    transfer:"China, Nanjing; vergleichbare Versorgungsstrukturen für Neugeborenenintensivmedizin."
   },
   {
-    journal:"BJS Open", year:"2026", pmid:"43147716",
-    author:"Anber WA et al.", pubdate:"03.11.2026",
-    added:"07.12.2026",
-    title:"Negative-Druck-Wundtherapie senkt Wundinfektionen nach Bauchoperationen um ein Drittel",
-    sum:"Metaanalyse von 41 randomisierten Studien mit 10.415 Patienten zu prophylaktischer negativer Druckwundtherapie (pNPWT) bei verschlossenen Bauchoperationen.",
-    result:"pNPWT reduzierte Wundinfektionen insgesamt (RR 0,68, 95%-KI 0,53–0,86; p=0,002); spezifisch nach gemischten Laparotomien und Kaiserschnitten signifikant; keine Reduktion nach pankreatobiliären, Notfall-Laparotomien oder Kolonoperationen. Oberflächliche Wunddehiszenzen nach Laparotomie sanken.",
-    transfer:"UK und internationales Design, GCP-Standard, direkt auf deutsche Operationen übertragbar."
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43155748",
+    author:"Jadeja N et al.", pubdate:"15.09.2026",
+    added:"09.12.2026",
+    title:"Systemische Hürden bei Infektionsprävention und Antibiotikastewardship identifiziert",
+    sum:"Qualitative Systemdynamik-Analyse von Infektionsprävention und Antibiotikastewardship auf einer neonatalen Intensivstation in Botswana mittels 67 Interviews und Kausal-Schleifendiagrammen.",
+    result:"Vier dominante Rückkopplungsschleifen identifiziert: Überbelegung-Transmission-Verweildauer, Arbeitsbelastung-Burnout-Fluktuation, Arbeitsbelastung-reduzierte IPC-Adhärenz-Infektionen, IPC-Unterstützung-gemeinsame Verantwortung-Kommunikationsnormen. Materialengpässe und Governance-Lücken verstärkten schädliche Schleifen.",
+    transfer:"Botswana; Methodik übertragbar auf ressourcenlimitierte Systeme in Deutschland mit vergleichbarer Personalausstattung."
   },
   {
-    journal:"BMC Infect Dis", year:"2026", pmid:"43150266",
-    author:"Wang Y et al.", pubdate:"17.09.2026",
+    journal:"Gac Med Mex", year:"2026", pmid:"43153658",
+    author:"Fernández-Ortega MA et al.", pubdate:"2026",
     added:"08.12.2026",
-    title:"Nosokomiale Infektionen nach Herzoperationen: bis zu 50% höhere Medikamentenkosten",
-    sum:"Retrospektive Analyse von 2023–2024 an einer chinesischen Klinik; Herzchirurgie-Patienten mit nososkomiale Infektionen wurden nach DRG-Gruppen mit Matched-Pairing verglichen; Fokus auf nicht-beatmungsassoziierte Atemwegsinfektionen.",
-    result:"Infektionsrate 12,27% insgesamt, bis 39,57% in Koronarchirurgie. Nicht-beatmungsassoziierte LRTI erhöhte Medikamentenkosten in Klappenchirurgie um 50% (CR 1,50, 95%-KI 1,21–1,87), in großen Gefäßen um 27%, in Koronarchirurgie um 30%. Hospitalisierungsdauer und Liegezeit erhöht.",
-    transfer:"China, aber DRG-Stratifikation international anwendbar; strukturelle Unterschiede zu deutschem System."
-  },
-  {
-    journal:"BMC Pediatr", year:"2026", pmid:"43150275",
-    author:"Lee WY et al.", pubdate:"17.09.2026",
-    added:"08.12.2026",
-    title:"VA-ECMO für pädiatrische Sepsis bei Neutropenie: 100% Überleben in Fallserie",
-    sum:"Retrospektive Fallserie aus Seoul, Südkorea: vier pädiatrische Patienten (Alter 10–16 Jahre) mit chemotherapie-induzierter Neutropenie und refraktärem septischem Schock erhielten VA-ECMO; Auswahlkriterien: erwartete Hämatologische Recovery, kein unkontrolliertes Malignom.",
-    result:"Alle vier Patienten wurden erfolgreich von ECMO entwöhnt (Mediandauer 5,0 Tage) und mit intaktem neurologischem Outcome entlassen. Ein Patient entwickelte schwere Gliedischämie (Amputation erforderlich), da distale Perfusions-Katheter nicht angebracht werden konnte. Keine lebensbedrohlichen Blutungs- oder neurologischen Komplikationen.",
-    transfer:"Südkorea, Einzelzentrum mit Expertise, Fallserie zu klein für Generalisierung, aber Patient-Selektion-Kriterien international anwendbar."
-  },
-  {
-    journal:"Antimicrob Resist Infect Control", year:"2026", pmid:"43150404",
-    author:"Geppini R et al.", pubdate:"15.09.2026",
-    added:"08.12.2026",
-    title:"S.-aureus-Screening vor Brustrekonstruktion: Effekt auf Wundinfektionen begrenzt",
-    sum:"In einer italienischen Klinik wurden 1.535 Brustrekonstruktionen mit Implantaten untersucht; bei 564 Verfahren (36,7%) erfolgte präoperatives Nasal-Screening auf S. aureus, bei 111 Trägern (19,7%) wurden Träger dekolonisiert.",
-    result:"Die 12-Monats-Infektionsrate sank von 8,7% (2020) auf 3,5% (2023); Screening war nicht signifikant mit niedrigerem Infektionsrisiko assoziiert (adjustiertes HR 0,68, 95%-KI 0,38–1,20; p=0,183), aber positive Träger zeigten höheres Wiederaufnahmerisiko (adjustiertes HR 3,04, 95%-KI 1,01–9,11; p=0,048). Screening kann zur Risikostratifizierung beitragen, nicht aber zur direkten Infektionsprävention.",
-    transfer:"Italienische Klinikdaten, Versicherungssystem ähnlich Deutschland, aber Screening zeigte keine statistisch signifikante Wirkung."
+    title:"77 % der medizinischen Assistenzärzte berichten Fehler; Depression und Arbeitszeit sind Risikofaktoren",
+    sum:"Querschnittsstudie mit 16.229 Assistenzärzten aus 82 Fachbereichen zur Selbstmeldung von Behandlungsfehlern und assoziierten psychosozialen Faktoren.",
+    result:"77 % berichteten mindestens einen Fehler. Moderate bis schwere Depression (unadjustiert), verlängerte Arbeitszeiten, Substanzgebrauch und Workplace Violence waren unabhängig mit erhöhten Odds für Fehlermeldung assoziiert. Chirurgische Fachbereiche zeigten nach Adjustierung höhere Odds als Innere Medizin.",
+    transfer:"Mexico; Methodik zur Identifikation struktureller Risikofaktoren ist auf deutsche Assistenzarzt-Ausbildungsprogramme übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2521,7 +2512,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "09.12.2026";
+const NEWS_STAND = "10.12.2026";
 const NEWS = [
   {titel:"Organversagen bei Kindern und KI bei Sepsis: DIVI-Kongress 2026", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/organversagen-bei-kindern-und-ki-bei-sepsis-divi-kongress-2026/"},
   {titel:"Beweislast bei Behandlungsfehlern: AOK Rheinland/Hamburg fordert Lockerung", datum:"2026-11-09", url:"https://www.monitor-versorgungsforschung.de/news/beweislast-bei-behandlungsfehlern-aok-rheinland-hamburg-fordert-lockerung/"},
@@ -2531,6 +2522,7 @@ const NEWS = [
 // Fremde Pressemeldungen zum Thema — taeglich von scripts/newsfeed.py
 // === PRESSE-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const PRESSE = [
+  {titel:"Das Sepsis-Paradox: Warum Bauchorgantransplantierte eine Sepsis häufiger überleben", datum:"2026-12-09", url:"http://idw-online.de/de/news882309", quelle:"idw"},
   {titel:"Modernste Medizintechnik für noch mehr Patientensicherheit und verbesserte Ausbildung", datum:"2026-12-07", url:"http://idw-online.de/de/news882195", quelle:"idw"},
 ];
 // === PRESSE-BLOCK-ENDE ===
