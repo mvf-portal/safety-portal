@@ -1,5 +1,18 @@
 [
  {
+  "pmid": "43171465",
+  "journal": "Am J Clin Pathol",
+  "year": "2026",
+  "author": "Wilmot R et al.",
+  "pubdate": "01.12.2026",
+  "added": "11.12.2026",
+  "transfer": "USA-Studie; Sepsis-Erkennung und Stewardship relevant für deutsches Gesundheitswesen",
+  "title": "Procalcitonin-gestützte Therapie senkte Antibiotika-Dauer in Sepsis um 2,2% nicht signifikant",
+  "sum": "Evaluiert, ob Procalcitonin (PCT) als Biomarker zur Verkürzung der Antibiotikatherapie bei Sepsis/septischem Schock nach Implementierung einer CareSet-Strategie hilft.",
+  "result": "Antibiotikasdauer prä/post: 5,8 vs. 5,6 Tage (p=0,80), nicht signifikant. ICU-Liegedauer verkürzt (2,2 vs. 4,0 Tage; p≤0,05), Mortalität + Hospiz-Zuweisung gesenkt (23% vs. 11%; p=0,05). Keine signifikanten Unterschiede bei Hospitalisierungsdauer oder Antibiotikamodifikationen.",
+  "aufgenommen": "2026-12-14"
+ },
+ {
   "pmid": "43167706",
   "journal": "BMC Health Serv Res",
   "year": "2026",
