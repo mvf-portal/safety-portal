@@ -2432,71 +2432,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "17. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "18. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Pharmacotherapy", year:"2027", pmid:"43177763",
-    author:"Lodise TP et al.", pubdate:"Jan. 2027",
+    journal:"Emerg Microbes Infect", year:"2026", pmid:"43130600",
+    author:"Maalouf E et al.", pubdate:"13.12.2026",
+    added:"03.12.2026",
+    title:"Orthopaedische Wundinfektionen: Ganzgenomsequenzierung schloss Übertragungsketten aus",
+    sum:"Retrospektive Analyse von 50 Staphylococcus aureus-Isolaten aus chirurgischen Wundinfektionen in der Orthopädie mittels MLST und Core-SNP-Analyse, um Transmissionsketten nachzuweisen.",
+    result:"MLST identifizierte 25 STS mit 8 Clustern; der ST398-Cluster umfasste 17 Isolate. Core-SNP-Analyse zeigte paarweise Distanzen von 19 bis &gt;1.000 SNPs (Cut-off für kürzliche Transmission: ≤15 SNPs), was jüngste Transmissionsereignisse ausschloss. Trotz überlappender OP-Räume und Personal konnte keine epidemiologische Verknüpfung nachgewiesen werden. Die WGS-SNP-Analyse verhinderte unnötige und kostspielige Infektionskontrollmaßnahmen.",
+    transfer:"Frankreich, molekulares Ausbruchsmanagement in vergleichbaren OP-Einheiten"
+  },
+  {
+    journal:"Int J Clin Pharm", year:"2026", pmid:"43179347",
+    author:"Zavaleta-Monestel E et al.", pubdate:"12.12.2026",
     added:"12.12.2026",
-    title:"Vancomycin-bedingte Nierenschädigung erhöht Sterblichkeit bei MRSA-Bacteremia um 16 Prozentpunkte",
-    sum:"Sekundäranalyse einer prospektiven Multicenterkohortenstudie zur Assoziation akuter Nierenschädigung mit Mortalität bei MRSA-Bacteremia unter Vancomycin-Therapie.",
-    result:"Von 230 Patienten entwickelten 31,7 % (KDIGO-Kriterien) oder 23,9 % (RIFLE-Kriterien) akute Nierenschädigung. KDIGO-definierte AKI war unabhängig mit einer 16,1-Prozentpunkt-Steigerung der 60-Tage-Mortalität assoziiert (bereinigtes Absolutrisiko, 95%-KI +6,0 bis +27,0; p&lt;0,05; NNH=6). Die Konsistenz und Größe der Assoziation stützen klinische Relevanz, Kausalität bleibt ungeklärt.",
-    transfer:"USA-Daten, Sicherheitsbefund (Medikamentennebenwirkung) übertragbar auf deutsche Versorgung."
+    title:"Medikationskontinuität bei Übergängen: fehlende Intention und Verantwortung als vermeidbarer Schaden",
+    sum:"Konzeptionelle Analyse von Medikationsfehlern bei Versorgungsübergängen (Aufnahme, Entlassung), die als Versagen eines Dreiklangs beschrieben werden: Information, therapeutische Absicht und Verantwortlichkeit.",
+    result:"Die Autoren definieren Medikationskontinuität als Transition-spezifische Bedingung, in der der beabsichtigte therapeutische Plan genau dargestellt, interpretierbar und handlungsfähig bleibt, mit klinischer Begründung und Folgenantwortung über Versorgungsgrenzen verfügbar. Sie unterscheiden potenziell unabhängige Fehler: Informationstransfer, klinische Argumentation und Folgeverantwortung. Zukünftige Studien sollen die Messbarkeit dieser Dimensionen und ihre Assoziation mit Medikationsfehlern prüfen.",
+    transfer:"Internationale Best-Practice-Analyse, direkt auf deutsches Übergabemanagement übertragbar"
   },
   {
-    journal:"Clin Ter", year:"2027", pmid:"43170636",
-    author:"Al-Hur A et al.", pubdate:"Jan. 2027",
-    added:"11.12.2026",
-    title:"Apotheker verhindern Medikamentenvergiftungen durch Medikationsüberprüfung und Opioid-Prävention",
-    sum:"Strukturierte narrative Übersicht zu direkt und indirekt vermeidbaren Medikationsvergiftungen durch Apothekerinterventionen (Überprüfung, Beratung, Risikoidifikation, Opioid-Sicherheit, Naloxon-Dienste).",
-    result:"Fünf deskriptive Themenbereiche identifiziert: Medikamentensicherheit und Risikoidifikation, Patientenaufklärung, Giftzentrum-Unterstützung, Überdosis-Prävention, Public-Health-Interventionen. Direkteste Evidenz zu Opioid-Sicherheitsaufklärung und Naloxon-Diensten, jedoch überwiegend Zwischenergebnisse (Wissen, Haltung, Abgabe, Zugang) statt Vergiftungsereignisse. Heterogene Evidenzbasis, indirekte Outcomes, keine Metaanalyse: feste Kausalaussagen zu Morbiditäts- oder Mortalitätsreduktion nicht gestützt.",
-    transfer:"Internationale Belege, Apothekerrolle in deutschem Versorgungssystem ähnlich, Präventionsansatz übertragbar."
+    journal:"Front Cell Infect Microbiol", year:"2026", pmid:"43178244",
+    author:"Ma C et al.", pubdate:"27.11.2026",
+    added:"12.12.2026",
+    title:"Genomische Verfolgung eines ICU-Ausbruchs: intensivierte Desinfektion stoppte Candidozyma auris-Übertragung",
+    sum:"Untersuchung wiederholter Isolationen von Candidozyma auris aus demselben Patientenbett in einer Nephrology-ICU mittels Ganzgenomsequenzierung und Testung von Desinfektionsmitteln zur Infektionsprävention.",
+    result:"Alle 10 Isolate gehörten zum Clade III. Genotypische Analyse zeigte paarweise Distanzen von 10–135 SNPs zwischen Isolaten; Umgebungsisolate waren genetisch indistinguierbar von Patienten-Isolaten, was auf Umweltübertragung hindeutet. Nach intensivierter Desinfektion (Alkoholtücher, Chlorhexidin) war bis Juni 2026 kein weiteres Isolat nachweisbar. Composite-Alkoholtücher erwiesen sich als wirksamste Intervention (Reduktion unter Nachweisgrenze &lt;0,5 min).",
+    transfer:"China, molekulare und logistische Erkenntnisse auf ICU-Ausbruchskontrolle übertragbar"
   },
   {
-    journal:"J Eval Clin Pract", year:"2026", pmid:"43019358",
-    author:"Nikolic B", pubdate:"Dez. 2026",
-    added:"12.11.2026",
-    title:"Ärztlicher Standard: Evidenz muss berufliche Akzeptanz begrenzen",
-    sum:"Konzeptionelle und dogmatische Analyse des Restatement (Third) of Torts zur Frage, wann wissenschaftliche Evidenz gegen klinische Praxis durchgesetzt werden muss, wenn beide in Konflikt geraten.",
-    result:"Restatement verschiebt Standard von üblicher Praxis zu beruflicher Kompetenzbeurteilung und nennt Forschungsstand als Umstandsfaktor, gibt aber wenig explizite Anleitung, wenn Evidenz gegen akzeptierte Praktiken spricht. Analyseergebnis: Berufliche Akzeptanz sollte nur dann schützen, wenn sie durch Evidenz, Risiken, Alternativen und Patientensituation zu rechtfertigen ist. Sonst erlaubt sie vermeidbaren Schaden zu legitimieren.",
-    transfer:"USA-Rechtssystem ohne Entschädigungsfonds; deutsche Haftung über §630h BGB andersartig strukturiert."
+    journal:"Medicina (Kaunas)", year:"2026", pmid:"42942558",
+    author:"Riediger C et al.", pubdate:"20.10.2026",
+    added:"27.10.2026",
+    title:"Prä-operative Risikostratifizierung in Wirbelsäulenchirurgie: Konzeptentwicklung eines digital gestützten Screening-Scores",
+    sum:"Entwicklung und prospektives Validierungsprotokoll eines digitalen Risikostratifizierungs-Scores (SpinePROTECT) zur Vorhersage ungünstiger postoperativer Ergebnisse nach Wirbelsäulenchirurgie basierend auf psychosozialen und klinischen Faktoren.",
+    result:"Drei komplementäre Domänen wurden definiert: psychologische Vulnerabilität (Typ-D-Persönlichkeit, Depression, Angst, Schmerz-Katastrophisierung, Fear-Avoidance), klinische Belastung (Baseline-Behinderung, Symptomdauer, Opioid-Nutzung) und prozedurale Invasivität (Revisions-Status, operativer Trauma). Die Implementierung als digitale Plattform ermöglicht automatisierte Score-Berechnung, standardisierte Berichte und strukturierte Langzeit-Nachverfolgung. Vorhersage-Performance wird in der geplanten prospektiven Studie (n=300) ermittelt.",
+    transfer:"Deutschland, Magdeburg; digitale Versorgungsstruktur und Dokumentationssystem übertragbar"
   },
   {
-    journal:"Front Cell Infect Microbiol", year:"2026", pmid:"43168539",
-    author:"Wang T et al.", pubdate:"26.11.2026",
-    added:"11.12.2026",
-    title:"Inflammatorisch-metabolisches Profil identifiziert Sepsis-Hochrisiko-Patienten mit Tumoren",
-    sum:"Latente-Profil-Analyse von Blutparametern (WBC, Thrombozyt, Laktat, Glukose, Kreatinin, Bikarbonat) in zwei Intensivmedizin-Datenbanken zur Stratifizierung von Sepsis-Mortalität bei Krebspatienten.",
-    result:"MIMIC-IV (n=4.380 ICU-Aufenthalte, 1.537 Todesfälle bis Tag 28): Profil 2 mit höherer inflammatorisch-metabolischer Belastung zeigte adjustiertes Hazard Ratio 1,43 (95%-KI 1,27-1,61) für 28-Tage-Mortalität, Überlebenszeitdifferenz -4,80 Tage (95%-KI -5,50 bis -4,10). eICU-CRD (n=1.407, Validierungssample): Profil 2 assoziiert mit erhöhter Krankenhaussterblichkeit (adjustiertes OR 2,02, 95%-KI 1,53-2,67). Früher Effekt war größer, verringerte sich bis Tag 28.",
-    transfer:"USA-Intensivdaten, explorative Validierung in zweiter Datenbank, Prognose-konzept ohne etablierte klinische Schwellenwerte."
+    journal:"Curr Oncol", year:"2026", pmid:"42930185",
+    author:"Trojan A et al.", pubdate:"14.10.2026",
+    added:"26.10.2026",
+    title:"App-basierte Nebenwirkungsmeldung bei Brustkrebs-Behandlung: kein signifikanter Effekt auf hochgradige Ereignisse",
+    sum:"Randomisierte kontrollierte Studie zur Evaluierung eines ePRO-Apps auf hochgradige Nebenwirkungen (CTCAE ≥3) bei HER2-positiver Brustkrebs-Behandlung mit 189 Patienten.",
+    result:"Die Raten dokumentierter hochgradiger Nebenwirkungen betrugen 17,24% (Arm A mit App, n=180 Auswertbare) versus 21,51% (Arm B ohne App). In der logistischen Regression der vollständigen ITT-Population (N=189) zeigte sich eine positive Tendenz zur App-Nutzung, aber keine statistische Signifikanz (OR 0,797; 95% CI 0,363–1,752; p=0,569). Sekundäre Endpunkte (Notfallkonsultationen, Hospitalisierungen) unterschieden sich ebenfalls nicht. App-Nutzung war intensiv und erfasste Nebenwirkungen korrekt nach bekanntem Nebenwirkungsprofil.",
+    transfer:"Schweiz/Deutschland, klinische Routine im ambulanten Krebszentrum übertragbar"
   },
   {
-    journal:"J Safety Res", year:"2026", pmid:"43172818",
-    author:"Hoque MA", pubdate:"11.11.2026",
-    added:"11.12.2026",
-    title:"Trigger-basiertes Rahmenwerk verhindert schwere Verletzungen in der Produktion",
-    sum:"Theoriegestützte narrative Synthese zu Versorgungslücken in der Prävention ernsthafter Verletzungen und Todesfälle durch operationale Drift, unzureichende Expositionserkennung und fehlende Kontrollenverifikation.",
-    result:"CECV-Rahmenwerk identifiziert vier zusammenhängende konzeptionelle Lücken (operationale Drift, Erkennungsversagen, Kontrollenverifikationsversagen, adaptive Betriebsbedingungen) und integriert Expositionsneubewertung, Kontrollenverifikation und organisationales Lernen als einheitliche Entscheidungsarchitektur zur Vermeidung vermeidbaren Schadens bei operationalen Veränderungen.",
-    transfer:"Prinzipien sind versorgungssystemübergreifend anwendbar, Validierung in Fertigungssettings erforderlich."
-  },
-  {
-    journal:"J Safety Res", year:"2026", pmid:"43172809",
-    author:"Man SS et al.", pubdate:"02.11.2026",
-    added:"11.12.2026",
-    title:"Sicherheitsklima reduziert Unfälle auf Baustellen um 20 %, Sicherheitsverhalten verdreifacht sich",
-    sum:"Metaanalyse von 22 empirischen Studien (59 Effektstärken) zur Korrelation zwischen Sicherheitsklima und Arbeitsunfälle, Verletzungen, Gesundheitsbeeinträchtigungen und unsicheres Verhalten bei Bauarbeitern.",
-    result:"Sicherheitsklima korrelierte negativ mit Unfällen (r=-0,204), Verletzungen (adjustiertes r=-0,167), Gesundheitsproblemen (r=-0,234) und unsicherem Verhalten (r=-0,216), positiv mit Sicherheitsverhalten (r=0,470). Sicherheitsklima-Typ und geografische Region moderierten die Beziehung zu Sicherheitsverhalten signifikant. Effektgröße-Muster stabil über 22 Studien, aber klinisch kleine bis moderate Effekte.",
-    transfer:"Internationale Bauarbeiter-Kohorten, Klimaveränderungen als Versorgungsqualitätsmaß übertragbar, deutsche Baustellen jedoch spezifische Kontext-Anforderungen."
-  },
-  {
-    journal:"Emerg Infect Dis", year:"2026", pmid:"42909852",
-    author:"Suarez-Urquiza P et al.", pubdate:"Nov. 2026",
-    added:"23.10.2026",
-    title:"Herzimplantate erhöhen metastatische Candidozyma-Infektionen um 189 %, Sterblichkeit um 126 %",
-    sum:"Retrospektive Kohortenstudie zu Prädiktoren und Mustern metastatischer Candidozyma-auris-Infektionen nach Candidemia in Spanien.",
-    result:"Von 108 Patienten mit C.-auris-Candidemia entwickelten 24 (22,2 %) metastatische Infektionen. Endokarditis war häufigste (7,4 %), gefolgt von osteoartikulären, meningitischen und hepatosplenischen Infektionen (je 3,7 %). Kardiales Implantat oder Prothesenklappe war unabhängig assoziiert (Subdistributions-Hazard Ratio 2,89, 95%-KI 1,21-6,91). Metastatische Infektion mit erhöhter 60-Tage-Sterblichkeit verbunden (adjustiertes HR 2,21, 95%-KI 1,04-4,67) und 90-Tage-Sterblichkeit (HR 2,26, 95%-KI 1,09-4,67).",
-    transfer:"Spanisches Tertiar-Zentrum, vergleichbares europäisches Gesundheitssystem, Risikostratifizierung für Deutschland relevant."
+    journal:"BMC Infect Dis", year:"2026", pmid:"43167607",
+    author:"Di Gennaro F et al.", pubdate:"21.09.2026",
+    added:"10.12.2026",
+    title:"Blutstrominfektionen mit multiresistenten Erregern: höhere 30-Tage-Sterblichkeit bei Krebspatienten",
+    sum:"Vergleich klinischer Ergebnisse und Resistenzprofile bei nosokomialen Blutstrominfektionen mit multiresistenten Erregern bei Patienten mit und ohne Malignität in einer süditalienischen Universitätsklinik.",
+    result:"Von 204 Patienten (145 ohne Krebs, 59 mit Krebs) zeigte sich eine signifikant höhere 30-Tage-Sterblichkeit in der Krebsgruppe (30,5% vs. 11,7%, p=0,002). KPC-produzierende Enterobakterien waren mit 72,1% die häufigste Resistenzdeterminante. In multivariater Analyse waren Krebsstatus (aOR 3,19; 95% CI 1,92–5,21) und MDR/Carbapenem-resistente Acinetobacter (aOR 2,41; 95% CI 1,12–5,18) unabhängig mit erhöhter Mortalität assoziiert.",
+    transfer:"Italien, vergleichbare Dokumentation nosokomialer Infektionen wie Deutschland"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2507,7 +2498,7 @@ const RADAR_STAND = "17.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#safety";
 const RADAR_EIGENES = 10;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31", "2027-01-07"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-29", "2027-01-25", "2027-01-11", "2027-01-07"], ["2027-01-14"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-07", "2027-01-08", "2027-01-08", "2027-01-08"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-02-10", "2027-03-05"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-01-14", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07", "2027-01-07"], [], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-02-26"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2521,7 +2512,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "17.12.2026";
+const NEWS_STAND = "18.12.2026";
 const NEWS = [
   {titel:"Organversagen bei Kindern und KI bei Sepsis: DIVI-Kongress 2026", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/organversagen-bei-kindern-und-ki-bei-sepsis-divi-kongress-2026/"},
   {titel:"Beweislast bei Behandlungsfehlern: AOK Rheinland/Hamburg fordert Lockerung", datum:"2026-11-09", url:"https://www.monitor-versorgungsforschung.de/news/beweislast-bei-behandlungsfehlern-aok-rheinland-hamburg-fordert-lockerung/"},
