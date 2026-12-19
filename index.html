@@ -2432,62 +2432,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "18. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "19. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Emerg Microbes Infect", year:"2026", pmid:"43130600",
-    author:"Maalouf E et al.", pubdate:"13.12.2026",
-    added:"03.12.2026",
-    title:"Orthopaedische Wundinfektionen: Ganzgenomsequenzierung schloss Übertragungsketten aus",
-    sum:"Retrospektive Analyse von 50 Staphylococcus aureus-Isolaten aus chirurgischen Wundinfektionen in der Orthopädie mittels MLST und Core-SNP-Analyse, um Transmissionsketten nachzuweisen.",
-    result:"MLST identifizierte 25 STS mit 8 Clustern; der ST398-Cluster umfasste 17 Isolate. Core-SNP-Analyse zeigte paarweise Distanzen von 19 bis &gt;1.000 SNPs (Cut-off für kürzliche Transmission: ≤15 SNPs), was jüngste Transmissionsereignisse ausschloss. Trotz überlappender OP-Räume und Personal konnte keine epidemiologische Verknüpfung nachgewiesen werden. Die WGS-SNP-Analyse verhinderte unnötige und kostspielige Infektionskontrollmaßnahmen.",
-    transfer:"Frankreich, molekulares Ausbruchsmanagement in vergleichbaren OP-Einheiten"
+    journal:"Medicine (Baltimore)", year:"2026", pmid:"43210639",
+    author:"Xiao X et al.", pubdate:"18.12.2026",
+    added:"18.12.2026", doi:"10.1097/MD.0000000000052072",
+    pubtype:["Journal Article"], errata:[],
+    title:"Informelle Akupunktur in sozialen Medien: Glaubwürdigkeit durch kulturelle Narrative, aber vermeidbares Schadensrisiko",
+    sum:"Qualitative Netnografie-Studie von 143 WeChat-Posts einer semiprivaten Akupunktur-Gemeinschaft (Sept. 2025–März 2026) mit Interviews von 9 Patienten und 6 Praktikern.",
+    result:"Drei Mechanismen der Glaubwürdigkeitskonstruktion: Rahmen mit TCM-Sprache und Meridian-Erklärungen, Behandlungsnarrative mit Bildern, familiäre Selbstdarstellung. Vertrauen auch durch Familienreferral und Unzufriedenheit mit formaler Versorgung geprägt. Risiken: unrealistische Erwartungen, verzögerte Diagnose, Datenschutz, Verwechslung von Testimonials mit Evidenz. Governance sollte Transparenz, Datenschutz, Disclaimers, Referral-Leitlinien umfassen.",
+    transfer:"China, informelle Versorgung; Governance-Aspekte relevant für deutsche Regulierung digitaler Gesundheit."
   },
   {
-    journal:"Int J Clin Pharm", year:"2026", pmid:"43179347",
-    author:"Zavaleta-Monestel E et al.", pubdate:"12.12.2026",
-    added:"12.12.2026",
-    title:"Medikationskontinuität bei Übergängen: fehlende Intention und Verantwortung als vermeidbarer Schaden",
-    sum:"Konzeptionelle Analyse von Medikationsfehlern bei Versorgungsübergängen (Aufnahme, Entlassung), die als Versagen eines Dreiklangs beschrieben werden: Information, therapeutische Absicht und Verantwortlichkeit.",
-    result:"Die Autoren definieren Medikationskontinuität als Transition-spezifische Bedingung, in der der beabsichtigte therapeutische Plan genau dargestellt, interpretierbar und handlungsfähig bleibt, mit klinischer Begründung und Folgenantwortung über Versorgungsgrenzen verfügbar. Sie unterscheiden potenziell unabhängige Fehler: Informationstransfer, klinische Argumentation und Folgeverantwortung. Zukünftige Studien sollen die Messbarkeit dieser Dimensionen und ihre Assoziation mit Medikationsfehlern prüfen.",
-    transfer:"Internationale Best-Practice-Analyse, direkt auf deutsches Übergabemanagement übertragbar"
+    journal:"BMJ Open", year:"2026", pmid:"43199111",
+    author:"Niemelä A et al.", pubdate:"16.12.2026",
+    added:"16.12.2026", doi:"10.1136/bmjopen-2026-127345",
+    pubtype:["Journal Article"], errata:[],
+    title:"Medikationssicherheit in Heimen: Barrieren und Förderfaktoren nach Fokusgruppen in Finnland",
+    sum:"Qualitative Fokusgruppenstudie mit 11 Fachleuten aus finnischen Kinderbetreuungseinrichtungen zu Barrieren und Förderfaktoren für sichere Medikationsvergabe.",
+    result:"Drei Hauptbarrieren identifiziert: Fragmentierung des Gesundheits- und Sozialsystems, Kompetenzdefizite beim Medikamentenmanagement, Adhärenzprobleme auf Patientenebene. Drei Förderfaktoren: interprofessionelle Zusammenarbeit, sichere Medikationspraxis, Adhärenz und Kind-Fachleute-Kooperation. Befunde deuten auf strukturelle Ähnlichkeiten zu anderen Versorgungsteilen hin.",
+    transfer:"Finnland, vergleichbar mit deutschem Schulsystem; Haftungssystem ohne Verschuldensnachweis – Meldequoten nicht direkt vergleichbar."
   },
   {
-    journal:"Front Cell Infect Microbiol", year:"2026", pmid:"43178244",
-    author:"Ma C et al.", pubdate:"27.11.2026",
-    added:"12.12.2026",
-    title:"Genomische Verfolgung eines ICU-Ausbruchs: intensivierte Desinfektion stoppte Candidozyma auris-Übertragung",
-    sum:"Untersuchung wiederholter Isolationen von Candidozyma auris aus demselben Patientenbett in einer Nephrology-ICU mittels Ganzgenomsequenzierung und Testung von Desinfektionsmitteln zur Infektionsprävention.",
-    result:"Alle 10 Isolate gehörten zum Clade III. Genotypische Analyse zeigte paarweise Distanzen von 10–135 SNPs zwischen Isolaten; Umgebungsisolate waren genetisch indistinguierbar von Patienten-Isolaten, was auf Umweltübertragung hindeutet. Nach intensivierter Desinfektion (Alkoholtücher, Chlorhexidin) war bis Juni 2026 kein weiteres Isolat nachweisbar. Composite-Alkoholtücher erwiesen sich als wirksamste Intervention (Reduktion unter Nachweisgrenze &lt;0,5 min).",
-    transfer:"China, molekulare und logistische Erkenntnisse auf ICU-Ausbruchskontrolle übertragbar"
+    journal:"Front Cell Infect Microbiol", year:"2026", pmid:"43194870",
+    author:"Grubwieser P et al.", pubdate:"01.12.2026",
+    added:"16.12.2026", doi:"10.3389/fcimb.2026.1992563",
+    pubtype:["Journal Article"], errata:[],
+    title:"Nicht-E.-coli-Urosepsis mit 26,9 % Mortalität vs. 13,9 % bei E. coli: unterschiedliche Laborbefunde und Prognose",
+    sum:"Retrospektive Kohortenstudie an 1.373 Harnwegsinfektions-assoziierten Bakteriämien in Österreich (2018–2024) zur Unterscheidung von E. coli und Non-E.-coli-Erregern.",
+    result:"E. coli: 62,4 %, Non-E.-coli: 37,6 %. E. coli schneller positiv (Median 6,1 vs. 10,1 h), höhere Nitrittests (42,7 % vs. 35,9 %) und Leukozyturie (75,4 % vs. 59,7 %), höheres baseline CRP (14,8 vs. 12,4 mg/dL). Kürzere Krankenhausdauer (7 vs. 11,5 Tage), niedrigere 120-Tages-Mortalität (13,9 % vs. 26,9 %; aHR 0,43; 95%-KI 0,33–0,56). S. aureus und Hefepilze höchste Mortalität (28,6 % bzw. später); Unterschiede persistierten in Sensitivitätsanalysen.",
+    transfer:"Österreich, deutsches Sprachgebiet; Labormethoden und Versorgungsstruktur vergleichbar."
   },
   {
-    journal:"Medicina (Kaunas)", year:"2026", pmid:"42942558",
-    author:"Riediger C et al.", pubdate:"20.10.2026",
-    added:"27.10.2026",
-    title:"Prä-operative Risikostratifizierung in Wirbelsäulenchirurgie: Konzeptentwicklung eines digital gestützten Screening-Scores",
-    sum:"Entwicklung und prospektives Validierungsprotokoll eines digitalen Risikostratifizierungs-Scores (SpinePROTECT) zur Vorhersage ungünstiger postoperativer Ergebnisse nach Wirbelsäulenchirurgie basierend auf psychosozialen und klinischen Faktoren.",
-    result:"Drei komplementäre Domänen wurden definiert: psychologische Vulnerabilität (Typ-D-Persönlichkeit, Depression, Angst, Schmerz-Katastrophisierung, Fear-Avoidance), klinische Belastung (Baseline-Behinderung, Symptomdauer, Opioid-Nutzung) und prozedurale Invasivität (Revisions-Status, operativer Trauma). Die Implementierung als digitale Plattform ermöglicht automatisierte Score-Berechnung, standardisierte Berichte und strukturierte Langzeit-Nachverfolgung. Vorhersage-Performance wird in der geplanten prospektiven Studie (n=300) ermittelt.",
-    transfer:"Deutschland, Magdeburg; digitale Versorgungsstruktur und Dokumentationssystem übertragbar"
+    journal:"J Infect Dev Ctries", year:"2026", pmid:"43210678",
+    author:"Nguyen DV et al.", pubdate:"30.11.2026",
+    added:"18.12.2026", doi:"10.3855/jidc.22898",
+    pubtype:["Journal Article"], errata:[],
+    title:"Klinisches Pharmazie-Audit reduziert unangemessene Antibiotikaprophylaxe nach Kaiserschnitt von 11,6 % auf 3,2 %",
+    sum:"Quasi-experimentelle Vorher-Nachher-Studie mit 690 Kaiserschnitten (je 345 pro Periode) zur Wirksamkeit von Pharmazeuten-Intervention auf Prophylaxie-Adhärenz in Vietnam.",
+    result:"Unangemessene Prophylaxe sank von 11,6 % (40/345) auf 3,2 % (11/345; p&lt;0,001). Postoperativer Krankenhausaufenthalt &gt;5 Tage sank von 55,4 % auf 40,6 % (p&lt;0,001). Chirurgische Wundinfektionen blieben niedrig und stabil (1,2 % vs. 0,6 %; p=0,396). Intervention: Leitlinienentwicklung, Ärzte-Schulung, Pharmazeuten-Audit.",
+    transfer:"Vietnam, ressourcenlimitiertes Setting; Methode übertragbar auf deutsche Kliniken."
   },
   {
-    journal:"Curr Oncol", year:"2026", pmid:"42930185",
-    author:"Trojan A et al.", pubdate:"14.10.2026",
-    added:"26.10.2026",
-    title:"App-basierte Nebenwirkungsmeldung bei Brustkrebs-Behandlung: kein signifikanter Effekt auf hochgradige Ereignisse",
-    sum:"Randomisierte kontrollierte Studie zur Evaluierung eines ePRO-Apps auf hochgradige Nebenwirkungen (CTCAE ≥3) bei HER2-positiver Brustkrebs-Behandlung mit 189 Patienten.",
-    result:"Die Raten dokumentierter hochgradiger Nebenwirkungen betrugen 17,24% (Arm A mit App, n=180 Auswertbare) versus 21,51% (Arm B ohne App). In der logistischen Regression der vollständigen ITT-Population (N=189) zeigte sich eine positive Tendenz zur App-Nutzung, aber keine statistische Signifikanz (OR 0,797; 95% CI 0,363–1,752; p=0,569). Sekundäre Endpunkte (Notfallkonsultationen, Hospitalisierungen) unterschieden sich ebenfalls nicht. App-Nutzung war intensiv und erfasste Nebenwirkungen korrekt nach bekanntem Nebenwirkungsprofil.",
-    transfer:"Schweiz/Deutschland, klinische Routine im ambulanten Krebszentrum übertragbar"
+    journal:"Ann Med", year:"2026", pmid:"43196408",
+    author:"Tana C et al.", pubdate:"05.11.2026",
+    added:"16.12.2026", doi:"10.1080/07853890.2026.2747443",
+    pubtype:["Journal Article", "Multicenter Study"], errata:[],
+    title:"Kommunikation und Teamfähigkeit in italienischen Kliniken: Sicherheitskultur-Studie mit 221 Professionellen",
+    sum:"Cross-sectionale Befragung mit 221 Mitarbeitern an zwei italienischen Krankenhausträgern zur Sicherheitskultur mittels Safety Attitudes Questionnaire (SAQ).",
+    result:"Höchste Scores für Arbeitszufriedenheit (3,75±1,11) und Kommunikation (3,55±0,97), niedrigste für Workload (2,14±0,96). Ärzte bewerteten Kommunikation signifikant höher als Pflegekräfte (p&lt;0,001). Fehlerwahrnehmung stark mit Kommunikationsqualität assoziiert (R²=0,552; p&lt;0,001). Unterschiede zwischen Berufsgruppen bei Fehlermanagement identifiziert.",
+    transfer:"Italien, italienisches Sozialversicherungssystem; strukturelle Unterschiede zu Deutschland beim Meldewesen."
   },
   {
-    journal:"BMC Infect Dis", year:"2026", pmid:"43167607",
-    author:"Di Gennaro F et al.", pubdate:"21.09.2026",
-    added:"10.12.2026",
-    title:"Blutstrominfektionen mit multiresistenten Erregern: höhere 30-Tage-Sterblichkeit bei Krebspatienten",
-    sum:"Vergleich klinischer Ergebnisse und Resistenzprofile bei nosokomialen Blutstrominfektionen mit multiresistenten Erregern bei Patienten mit und ohne Malignität in einer süditalienischen Universitätsklinik.",
-    result:"Von 204 Patienten (145 ohne Krebs, 59 mit Krebs) zeigte sich eine signifikant höhere 30-Tage-Sterblichkeit in der Krebsgruppe (30,5% vs. 11,7%, p=0,002). KPC-produzierende Enterobakterien waren mit 72,1% die häufigste Resistenzdeterminante. In multivariater Analyse waren Krebsstatus (aOR 3,19; 95% CI 1,92–5,21) und MDR/Carbapenem-resistente Acinetobacter (aOR 2,41; 95% CI 1,12–5,18) unabhängig mit erhöhter Mortalität assoziiert.",
-    transfer:"Italien, vergleichbare Dokumentation nosokomialer Infektionen wie Deutschland"
+    journal:"BMC Geriatr", year:"2026", pmid:"43193925",
+    author:"Rodier T et al.", pubdate:"24.09.2026",
+    added:"15.12.2026", doi:"10.1186/s12877-026-08330-9",
+    pubtype:["Journal Article", "Observational Study", "Multicenter Study"], errata:[],
+    title:"Unangemessene Antikoagulanzien bei älteren Patienten: 32 % bei Aufnahme, 25 % bei Entlassung",
+    sum:"Prospektive Beobachtungsstudie an 421 älteren Patienten in drei französischen Universitätskliniken zur Angemessenheit von DOAC-Verordnungen bei Aufnahme und Entlassung.",
+    result:"Unangemessene Verordnungen bei Aufnahme 32,0 %, bei Entlassung 24,9 % (p=0,004). Risikofaktoren bei Aufnahme: Alter &gt;80 Jahre (OR 1,80; 95%-KI 1,20–2,72) und Kreatinin &gt;133 µmol/L (OR 1,84; 95%-KI 1,13–2,98). Keine wesentliche Verbesserung seit 2018. Intervention mit Pharmazeuten-Reviews empfohlen.",
+    transfer:"Frankreich, vergleichbare Sozialversicherung; deutsche Kliniken nutzen ähnliche ESC-Leitlinien."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2512,7 +2518,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "18.12.2026";
+const NEWS_STAND = "19.12.2026";
 const NEWS = [
   {titel:"Organversagen bei Kindern und KI bei Sepsis: DIVI-Kongress 2026", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/organversagen-bei-kindern-und-ki-bei-sepsis-divi-kongress-2026/"},
   {titel:"Beweislast bei Behandlungsfehlern: AOK Rheinland/Hamburg fordert Lockerung", datum:"2026-11-09", url:"https://www.monitor-versorgungsforschung.de/news/beweislast-bei-behandlungsfehlern-aok-rheinland-hamburg-fordert-lockerung/"},
@@ -2528,7 +2534,9 @@ const PRESSE = [
 
 // Meldungen des G-BA — taeglich von scripts/newsfeed.py
 // === SELBST-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const SELBST = [];
+const SELBST = [
+  {titel:"Richtlinie zur datengestützten einrichtungsübergreifenden Qualitätssicherung: Teil 2 – Weitere Änderungen zum Erfassungsjahr 2027 in den Verfahren QS GYN-OP und QS Sepsis", datum:"2026-12-18", url:"/beschluesse/8237/", quelle:"G-BA"},
+];
 // === SELBST-BLOCK-ENDE ===
 
 // === CHIPS-BLOCK-START (themenspezifisch) ===

@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43210678",
+  "journal": "J Infect Dev Ctries",
+  "year": "2026",
+  "author": "Nguyen DV et al.",
+  "pubdate": "30.11.2026",
+  "added": "18.12.2026",
+  "doi": "10.3855/jidc.22898",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Vietnam, ressourcenlimitiertes Setting; Methode übertragbar auf deutsche Kliniken.",
+  "title": "Klinisches Pharmazie-Audit reduziert unangemessene Antibiotikaprophylaxe nach Kaiserschnitt von 11,6 % auf 3,2 %",
+  "sum": "Quasi-experimentelle Vorher-Nachher-Studie mit 690 Kaiserschnitten (je 345 pro Periode) zur Wirksamkeit von Pharmazeuten-Intervention auf Prophylaxie-Adhärenz in Vietnam.",
+  "result": "Unangemessene Prophylaxe sank von 11,6 % (40/345) auf 3,2 % (11/345; p<0,001). Postoperativer Krankenhausaufenthalt >5 Tage sank von 55,4 % auf 40,6 % (p<0,001). Chirurgische Wundinfektionen blieben niedrig und stabil (1,2 % vs. 0,6 %; p=0,396). Intervention: Leitlinienentwicklung, Ärzte-Schulung, Pharmazeuten-Audit.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43210639",
+  "journal": "Medicine (Baltimore)",
+  "year": "2026",
+  "author": "Xiao X et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1097/MD.0000000000052072",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, informelle Versorgung; Governance-Aspekte relevant für deutsche Regulierung digitaler Gesundheit.",
+  "title": "Informelle Akupunktur in sozialen Medien: Glaubwürdigkeit durch kulturelle Narrative, aber vermeidbares Schadensrisiko",
+  "sum": "Qualitative Netnografie-Studie von 143 WeChat-Posts einer semiprivaten Akupunktur-Gemeinschaft (Sept. 2025–März 2026) mit Interviews von 9 Patienten und 6 Praktikern.",
+  "result": "Drei Mechanismen der Glaubwürdigkeitskonstruktion: Rahmen mit TCM-Sprache und Meridian-Erklärungen, Behandlungsnarrative mit Bildern, familiäre Selbstdarstellung. Vertrauen auch durch Familienreferral und Unzufriedenheit mit formaler Versorgung geprägt. Risiken: unrealistische Erwartungen, verzögerte Diagnose, Datenschutz, Verwechslung von Testimonials mit Evidenz. Governance sollte Transparenz, Datenschutz, Disclaimers, Referral-Leitlinien umfassen.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43199111",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Niemelä A et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1136/bmjopen-2026-127345",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Finnland, vergleichbar mit deutschem Schulsystem; Haftungssystem ohne Verschuldensnachweis – Meldequoten nicht direkt vergleichbar.",
+  "title": "Medikationssicherheit in Heimen: Barrieren und Förderfaktoren nach Fokusgruppen in Finnland",
+  "sum": "Qualitative Fokusgruppenstudie mit 11 Fachleuten aus finnischen Kinderbetreuungseinrichtungen zu Barrieren und Förderfaktoren für sichere Medikationsvergabe.",
+  "result": "Drei Hauptbarrieren identifiziert: Fragmentierung des Gesundheits- und Sozialsystems, Kompetenzdefizite beim Medikamentenmanagement, Adhärenzprobleme auf Patientenebene. Drei Förderfaktoren: interprofessionelle Zusammenarbeit, sichere Medikationspraxis, Adhärenz und Kind-Fachleute-Kooperation. Befunde deuten auf strukturelle Ähnlichkeiten zu anderen Versorgungsteilen hin.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43196408",
+  "journal": "Ann Med",
+  "year": "2026",
+  "author": "Tana C et al.",
+  "pubdate": "05.11.2026",
+  "added": "16.12.2026",
+  "doi": "10.1080/07853890.2026.2747443",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Italien, italienisches Sozialversicherungssystem; strukturelle Unterschiede zu Deutschland beim Meldewesen.",
+  "title": "Kommunikation und Teamfähigkeit in italienischen Kliniken: Sicherheitskultur-Studie mit 221 Professionellen",
+  "sum": "Cross-sectionale Befragung mit 221 Mitarbeitern an zwei italienischen Krankenhausträgern zur Sicherheitskultur mittels Safety Attitudes Questionnaire (SAQ).",
+  "result": "Höchste Scores für Arbeitszufriedenheit (3,75±1,11) und Kommunikation (3,55±0,97), niedrigste für Workload (2,14±0,96). Ärzte bewerteten Kommunikation signifikant höher als Pflegekräfte (p<0,001). Fehlerwahrnehmung stark mit Kommunikationsqualität assoziiert (R²=0,552; p<0,001). Unterschiede zwischen Berufsgruppen bei Fehlermanagement identifiziert.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43194870",
+  "journal": "Front Cell Infect Microbiol",
+  "year": "2026",
+  "author": "Grubwieser P et al.",
+  "pubdate": "01.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.3389/fcimb.2026.1992563",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Österreich, deutsches Sprachgebiet; Labormethoden und Versorgungsstruktur vergleichbar.",
+  "title": "Nicht-E.-coli-Urosepsis mit 26,9 % Mortalität vs. 13,9 % bei E. coli: unterschiedliche Laborbefunde und Prognose",
+  "sum": "Retrospektive Kohortenstudie an 1.373 Harnwegsinfektions-assoziierten Bakteriämien in Österreich (2018–2024) zur Unterscheidung von E. coli und Non-E.-coli-Erregern.",
+  "result": "E. coli: 62,4 %, Non-E.-coli: 37,6 %. E. coli schneller positiv (Median 6,1 vs. 10,1 h), höhere Nitrittests (42,7 % vs. 35,9 %) und Leukozyturie (75,4 % vs. 59,7 %), höheres baseline CRP (14,8 vs. 12,4 mg/dL). Kürzere Krankenhausdauer (7 vs. 11,5 Tage), niedrigere 120-Tages-Mortalität (13,9 % vs. 26,9 %; aHR 0,43; 95%-KI 0,33–0,56). S. aureus und Hefepilze höchste Mortalität (28,6 % bzw. später); Unterschiede persistierten in Sensitivitätsanalysen.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43193925",
+  "journal": "BMC Geriatr",
+  "year": "2026",
+  "author": "Rodier T et al.",
+  "pubdate": "24.09.2026",
+  "added": "15.12.2026",
+  "doi": "10.1186/s12877-026-08330-9",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Frankreich, vergleichbare Sozialversicherung; deutsche Kliniken nutzen ähnliche ESC-Leitlinien.",
+  "title": "Unangemessene Antikoagulanzien bei älteren Patienten: 32 % bei Aufnahme, 25 % bei Entlassung",
+  "sum": "Prospektive Beobachtungsstudie an 421 älteren Patienten in drei französischen Universitätskliniken zur Angemessenheit von DOAC-Verordnungen bei Aufnahme und Entlassung.",
+  "result": "Unangemessene Verordnungen bei Aufnahme 32,0 %, bei Entlassung 24,9 % (p=0,004). Risikofaktoren bei Aufnahme: Alter >80 Jahre (OR 1,80; 95%-KI 1,20–2,72) und Kreatinin >133 µmol/L (OR 1,84; 95%-KI 1,13–2,98). Keine wesentliche Verbesserung seit 2018. Intervention mit Pharmazeuten-Reviews empfohlen.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
   "pmid": "43179347",
   "journal": "Int J Clin Pharm",
   "year": "2026",
