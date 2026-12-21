@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43206746",
+  "journal": "BMC Infect Dis",
+  "year": "2026",
+  "author": "Tabasizadeh H et al.",
+  "pubdate": "26.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12879-026-14528-4",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Iran, aber Typus und Magnitude der CLABSI-Last ähneln europäischen PICUs",
+  "title": "Zentrale Venenkatheter-Infektionen bei Kindern: 25,2 % Inzidenz, 22 % Sterblichkeit, 82 % multiresistent",
+  "sum": "Retrospektive Kohortenstudie zu CLABSI-Risikofaktoren, Sterblichkeit und Resistenzmustern bei hospitalisierten Kindern an einem iranischen Tertärzentrum 2021–2024.",
+  "result": "722 Kinder mit zentralem Katheter, davon 182 (25,2 %) ≥1 CLABSI; Sterblichkeit unter CLABSI-Patienten 22,0 %, Gesamtkrankenhaus-Sterblichkeit 17,7 %. Femorale Platzierung (aOR 3,04) und niedriger Thrombozytenwert assoziiert mit Sterblichkeit. MDR bei 82 % der testbaren Kinder; dominante Erreger Klebsiella spp. und S. epidermidis.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43205987",
+  "journal": "BMJ Open Qual",
+  "year": "2026",
+  "author": "Tralli LCM et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1136/bmjoq-2026-004648",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Brasilien, aber Methode (Reifegradklassifizierung, 5W3H, visuelle Steuerung) auf deutsche QM-Strukturen übertragbar",
+  "title": "Reifegradmodell für Fehleranalysen verbesserte Umsetzung von Korrekturmaßnahmen um 38 Punkte",
+  "sum": "Qualitätsverbesserungsprojekt an einem brasilianischen Universitätskrankenhaus, das ein Reifegradmodell zur Stärkung von Root-Cause-Analysis-Aktionsplänen nach Sentinel Events implementierte.",
+  "result": "Checklisten-Compliance stieg von 50–69 % (Reifestufe 3) auf 88,1 % (Stufe 4), absolute Steigerung 38 Prozentpunkte. Anteil starker Maßnahmen von 50 % auf 81 % erhöht. Abgebrochene Maßnahmen von 22,2 % auf 1,3 % gesenkt; Prozesszeit von 61 auf 39 min reduziert.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43200152",
+  "journal": "Antimicrob Resist Infect Control",
+  "year": "2026",
+  "author": "Huebner C et al.",
+  "pubdate": "16.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s13756-026-01885-7",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, vergleichbare Infektionskontrollkosten; KRINKO-Empfehlungen etabliert",
+  "title": "Ausbruchkosten von multiresistenten Erregern: Personalzeit und Diagnostik treiben Ausgaben",
+  "sum": "Systematische Übersicht von acht Studien zu wirtschaftlichen Folgen nosokomialer Ausbrüche durch multiresistente Organismen zwischen 2014 und 2024.",
+  "result": "Gesamtkosten pro Ausbruch: €57.150 bis >€1,2 Mio.; Kosten pro Patient: €3.437–€89.869. Personalzeit und Diagnostik waren Hauptkostentreiber; Opportunitätskosten (Stationsschließungen, reduzierte Kapazität) überstiegen bei 50 % der Ausbrüche die Hälfte der Gesamtausgaben. Ausbruchsdauer und Spezialstationen führten zu überproportional hohen Kosten.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43196294",
+  "journal": "Rev Esp Quimioter",
+  "year": "2026",
+  "author": "Arévalo Á et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.37201/req/269.2027",
+  "pubtype": [
+   "Journal Article",
+   "Evaluation Study"
+  ],
+  "errata": [],
+  "transfer": "Spanien, europäische Standards; Versorgungsrelevanz begrenzt auf Labortechnik",
+  "title": "Schnelltest für ESBL-Enterobakterien aus Blutkulturen: 35 Min statt 24–48 h",
+  "sum": "Prospektive Validierungsstudie eines vereinfachten Immunochromatographie-Assays zur Detektion von CTX-M-Produzenten direkt aus positivem Blutkulturmedium in einem spanischen Universitätskrankenhaus.",
+  "result": "141 Isolate analysiert (68 % E. coli, 25,5 % K. pneumoniae). Sensitivität 100 % (95%-KI 89–100), Spezifität 100 % (96,6–100), Konkordanz 100 % mit Referenzmethoden. Zeitvorteil: ~35 Min vs. 24–48 h. Zuverlässig auch bei polymikrobiellen und Karbapenemase-koproduzierenden Isolaten.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43063994",
+  "journal": "J Infect",
+  "year": "2026",
+  "author": "Hu F et al.",
+  "pubdate": "20.11.2026",
+  "added": "20.11.2026",
+  "doi": "10.1016/j.jinf.2026.106901",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-Datensätze, aber Risikofaktoren und Resistenzmuster relevant für deutsches Krebspatienten-Screening",
+  "title": "Frühere Antibiotika-Resistenz und Alter sind Hauptrisikofaktoren für resistente Bacterämie in Krebspatienten",
+  "sum": "EHR-Studie an 5.975 Bacterämien in 4.365 Krebspatienten in Oxfordshire (2015–2025), um Risikofaktoren für Antibiotikaresistenz zu identifizieren.",
+  "result": "3.141 (52,6 %) Enterobakterien und 620 (10,4 %) E. faecalis/faecium analysiert. Frühere Resistenz gegen das gleiche Antibiotikum im letzten Jahr war stärkster Risikofaktor (p≤0,001 für alle Kombinationen). Frühere Antibiotikaexposition und jüngeres Alter ebenfalls positiv assoziiert (4–5 Kombinationen). Hämatologische Malignome: höhere Odds für Trimethoprim-Sulfamethoxazol-Resistenz (aOR 2,07) und Vankomycin-resistente Enterokokken (aOR 6,68).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43015231",
+  "journal": "Res Social Adm Pharm",
+  "year": "2026",
+  "author": "Lodge A et al.",
+  "pubdate": "10.11.2026",
+  "added": "11.11.2026",
+  "doi": "10.1016/j.sapharm.2026.11.003",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-System, aber Methode (FMEA+Usability) auf deutsche Einführungen übertragbar",
+  "title": "FMEA und Usability-Tests fanden vor Einführung von Medikamentenausgabeautomaten Sicherheitslücken",
+  "sum": "Prospektive Fallstudie zur proaktiven Risikoidentifikation vor Echtbetrieb eines ferngesteuerten Medikamentenausgabeautomaten in Walisien durch kombinierte FMEA und Usability-Studien.",
+  "result": "FMEA identifizierte zuvor unerkannte Risiken: Medikationsladefehlern, PIN-Code-Ausfälle, fehlende Notfallvorkehrungen. Usability-Tests mit 45 Personen zeigten zusätzliche Probleme, besonders bei älteren und behinderten Nutzern. Mitigationen vor Deployment implementiert.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43207056",
   "journal": "Antimicrob Resist Infect Control",
   "year": "2026",
