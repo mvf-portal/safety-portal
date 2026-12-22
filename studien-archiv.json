@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43222272",
+  "journal": "JMIR Med Inform",
+  "year": "2026",
+  "author": "Graafsma J et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.2196/89326",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbares Versicherungssystem, direkter Bezug zu Apothekenarbeit im deutschsprachigen Raum",
+  "title": "Computergestützte Warnmeldungen zu Antikoagulanzien zeigen sehr niedrige Effektivität in Apotheken",
+  "sum": "In 82 niederländischen Apotheken wurde dokumentiert, wie oft automatisierte Warnsysteme Interventionen gegen Medikationsfehler auslösten – davon betroffen waren insbesondere Antikoagulanzien.",
+  "result": "CDSS-Effektivität betrug 0,0% (IQR 2,4%) für Warnungen zu Antikoagulanzien und 1,9% (IQR 2,9%) für alle Medikamente; nur 1,9% der Warnungen erforderten Interventionen. Apotheken brauchten durchschnittlich 1 Stunde 54 Minuten pro Schicht zur Bewertung von Warnmeldungen, ohne dadurch wesentliche Medikationsfehler zu verhindern.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43218321",
+  "journal": "BMC Infect Dis",
+  "year": "2026",
+  "author": "Fagih LB et al.",
+  "pubdate": "29.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s12879-026-14546-2",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale Studienzentren, klinisches Ergebnis aber systemübergreifend; Befund zu Stewardship relevant für deutsche Leitlinien",
+  "title": "Längere Antibiotikaprophylaxe nach Herzchirurgie erhöht Wundinfektionen und Resistenzen",
+  "sum": "An zwei Saudi-Arabischen Fachkliniken (King Faisal Hospital) wurde untersucht, ob die Dauer der postoperativen Antibiotikaprophylaxe die Chirurgischen Wundinfektionen (SSI) bei Herzoperationen beeinflusst.",
+  "result": "Bei 435 Patienten zeigten sich SSI innerhalb von 90 Tagen bei 10,6% (n=23) unter Prophylaxe >48h versus 3,2% (n=7) unter ≤48h (p=0,002). Adjustiertes Odds Ratio für Prophylaxe >48h: 3,09 (95% CI 1,22–7,84; p=0,017). Antibiotikaresistenzen waren häufiger in der Langzeitgruppe (7,9% vs. 3,2%; p=0,037).",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43210766",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Salimian MH et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1371/journal.pone.0364366",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Iran, klinischer Befund systemübergreifend; einfache Parameter übertragbar auf Deutschland",
+  "title": "Sepsis bei Niereninsuffizienz erhöht Sterblichkeit fünffach – einfache klinische Risikoscores identifizieren Hochrisiko-Patienten",
+  "sum": "Im Iran wurden 280 stationäre CKD-Patienten prospektiv erfasst, um Sepsis-Prävalenz, Risikofaktoren und Mortalitätsprädiktorenzu ermitteln.",
+  "result": "Sepsis trat bei 75/280 Patienten (26,8%) innerhalb von 24h auf und war mit fünffach höherer Sterblichkeit assoziiert (41,3% vs. 7,8%; RR 5,29, 95% CI 3,08–9,09). Unabhängige Mortalitätsprädikatoren: Alter >70 Jahre (OR 2,14), Diabetes (OR 2,62), Laktat >2,5 mmol/L (OR 3,79), Procalcitonin >2,0 ng/mL (OR 4,11).",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43018925",
+  "journal": "Infection",
+  "year": "2026",
+  "author": "Rothe K et al.",
+  "pubdate": "12.11.2026",
+  "added": "12.11.2026",
+  "doi": "10.1007/s15010-026-03044-x",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, TUM München; Datengrundsatz vergleichbar mit deutschem Versorgungssystem",
+  "title": "Versorgungsprotokoll für Port-Infektionen senkt unnötige Explantationen um zwei Drittel",
+  "sum": "An einem deutschen Universitätsklinikum wurden 233 Fälle von Blutstrominfektionen durch zentrale venöse Zugangsports retrospektiv analysiert, um zu ermitteln, welche Port-Infektionen durch Erhalt des Devices geheilt werden konnten.",
+  "result": "Insgesamt wurden 68/225 Ports (30%) erfolgreich gespeichert. Die Salvage-Quote differenzierte stark nach Erreger: Koagulase-negative Staphylokokken 41%, Gram-negative Stäbe/Enterokokken 35%, S. aureus/P. aeruginosa/Candida 2% (p für Trend <0,001). Antibiotic-Lock-Therapie zeigte keinen signifikanten Vorteil gegenüber nur systemischer Antibiotika-Therapie (55% vs. 68%, OR 0,57).",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43018924",
+  "journal": "Infection",
+  "year": "2026",
+  "author": "Mattisson Y et al.",
+  "pubdate": "12.11.2026",
+  "added": "12.11.2026",
+  "doi": "10.1007/s15010-026-03031-2",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweden, vergleichbare Meldepflichten, Population-basierte Daten übertragbar",
+  "title": "Blutstrominfektionen rezidivieren in über 10% – frühe Identifikation von Hochrisiko-Patienten möglich",
+  "sum": "In Südschweeden wurden alle 3918 Blutstrominfektionen aus dem Jahr 2017 retrospektiv erfasst, um Risikofaktoren für Rezidiv-BSI innerhalb eines Jahres zu identifizieren.",
+  "result": "416 Patienten (10,6%) entwickelten innerhalb eines Jahres erneut eine BSI, Median 63 Tage (IQR 31–151); 60% innerhalb von 90 Tagen. Unabhängige Risikofaktoren: Charlson Comorbidity Index ≥6 (OR 13,9, 95% CI 4,11–50,4), Immunsuppression (OR 1,96), invasive Verfahren in den letzten 6 Monaten (OR 3,83), undränierte Infektionsherde (OR 2,22), septischer Schock (OR 4,05).",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "42988224",
+  "journal": "J Infect",
+  "year": "2026",
+  "author": "Baltas I et al.",
+  "pubdate": "05.11.2026",
+  "added": "05.11.2026",
+  "doi": "10.1016/j.jinf.2026.106891",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Griechenland, europäisches Infektionsschutzrecht, vergleichbare Meldepflichten",
+  "title": "Carbapenem-resistente Klebsiella in Griechenland: lokale Entstehung, Ausbreitung über alle ICUs, Resistenz gegen neue Optionen",
+  "sum": "Aus 17 griechischen ICUs wurden 271 Carbapenem-resistente K. pneumoniae zwischen 2021–2023 genetisch sequenziert, um Transmissionsmuster und therapeutische Optionen zu charakterisieren.",
+  "result": "Alle Isolate produzierten Karbapenemasen: 48% KPC, 20% NDM, 4,4% VIM, 27,6% Multi-Karbapenemasen. Resistenz gegen Carbapeneme, Fluorochinolone, Aminoglykoside >90%. Aztreonam-Avibactam zeigte höchste Suszeptibilität (94,5%), aber >10% Resistenz unter Multi-Karbapenemasen-Produzenten. Über 88% der Isolate waren in Transmissionsclustern über 1–8 ICUs verteilt.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
   "pmid": "43206746",
   "journal": "BMC Infect Dis",
   "year": "2026",

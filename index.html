@@ -2432,68 +2432,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "21. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "22. Dez. 2026, 05:24 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"BMJ Open Qual", year:"2026", pmid:"43205987",
-    author:"Tralli LCM et al.", pubdate:"17.12.2026",
-    added:"17.12.2026", doi:"10.1136/bmjoq-2026-004648",
+    journal:"JMIR Med Inform", year:"2026", pmid:"43222272",
+    author:"Graafsma J et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.2196/89326",
+    pubtype:["Journal Article", "Observational Study", "Multicenter Study"], errata:[],
+    title:"Computergestützte Warnmeldungen zu Antikoagulanzien zeigen sehr niedrige Effektivität in Apotheken",
+    sum:"In 82 niederländischen Apotheken wurde dokumentiert, wie oft automatisierte Warnsysteme Interventionen gegen Medikationsfehler auslösten – davon betroffen waren insbesondere Antikoagulanzien.",
+    result:"CDSS-Effektivität betrug 0,0% (IQR 2,4%) für Warnungen zu Antikoagulanzien und 1,9% (IQR 2,9%) für alle Medikamente; nur 1,9% der Warnungen erforderten Interventionen. Apotheken brauchten durchschnittlich 1 Stunde 54 Minuten pro Schicht zur Bewertung von Warnmeldungen, ohne dadurch wesentliche Medikationsfehler zu verhindern.",
+    transfer:"Niederlande, vergleichbares Versicherungssystem, direkter Bezug zu Apothekenarbeit im deutschsprachigen Raum"
+  },
+  {
+    journal:"PLoS One", year:"2026", pmid:"43210766",
+    author:"Salimian MH et al.", pubdate:"18.12.2026",
+    added:"18.12.2026", doi:"10.1371/journal.pone.0364366",
     pubtype:["Journal Article"], errata:[],
-    title:"Reifegradmodell für Fehleranalysen verbesserte Umsetzung von Korrekturmaßnahmen um 38 Punkte",
-    sum:"Qualitätsverbesserungsprojekt an einem brasilianischen Universitätskrankenhaus, das ein Reifegradmodell zur Stärkung von Root-Cause-Analysis-Aktionsplänen nach Sentinel Events implementierte.",
-    result:"Checklisten-Compliance stieg von 50–69 % (Reifestufe 3) auf 88,1 % (Stufe 4), absolute Steigerung 38 Prozentpunkte. Anteil starker Maßnahmen von 50 % auf 81 % erhöht. Abgebrochene Maßnahmen von 22,2 % auf 1,3 % gesenkt; Prozesszeit von 61 auf 39 min reduziert.",
-    transfer:"Brasilien, aber Methode (Reifegradklassifizierung, 5W3H, visuelle Steuerung) auf deutsche QM-Strukturen übertragbar"
+    title:"Sepsis bei Niereninsuffizienz erhöht Sterblichkeit fünffach – einfache klinische Risikoscores identifizieren Hochrisiko-Patienten",
+    sum:"Im Iran wurden 280 stationäre CKD-Patienten prospektiv erfasst, um Sepsis-Prävalenz, Risikofaktoren und Mortalitätsprädiktorenzu ermitteln.",
+    result:"Sepsis trat bei 75/280 Patienten (26,8%) innerhalb von 24h auf und war mit fünffach höherer Sterblichkeit assoziiert (41,3% vs. 7,8%; RR 5,29, 95% CI 3,08–9,09). Unabhängige Mortalitätsprädikatoren: Alter &gt;70 Jahre (OR 2,14), Diabetes (OR 2,62), Laktat &gt;2,5 mmol/L (OR 3,79), Procalcitonin &gt;2,0 ng/mL (OR 4,11).",
+    transfer:"Iran, klinischer Befund systemübergreifend; einfache Parameter übertragbar auf Deutschland"
   },
   {
-    journal:"Antimicrob Resist Infect Control", year:"2026", pmid:"43200152",
-    author:"Huebner C et al.", pubdate:"16.12.2026",
-    added:"17.12.2026", doi:"10.1186/s13756-026-01885-7",
-    pubtype:["Journal Article", "Systematic Review", "Review"], errata:[],
-    title:"Ausbruchkosten von multiresistenten Erregern: Personalzeit und Diagnostik treiben Ausgaben",
-    sum:"Systematische Übersicht von acht Studien zu wirtschaftlichen Folgen nosokomialer Ausbrüche durch multiresistente Organismen zwischen 2014 und 2024.",
-    result:"Gesamtkosten pro Ausbruch: €57.150 bis &gt;€1,2 Mio.; Kosten pro Patient: €3.437–€89.869. Personalzeit und Diagnostik waren Hauptkostentreiber; Opportunitätskosten (Stationsschließungen, reduzierte Kapazität) überstiegen bei 50 % der Ausbrüche die Hälfte der Gesamtausgaben. Ausbruchsdauer und Spezialstationen führten zu überproportional hohen Kosten.",
-    transfer:"Deutschland, vergleichbare Infektionskontrollkosten; KRINKO-Empfehlungen etabliert"
-  },
-  {
-    journal:"Rev Esp Quimioter", year:"2026", pmid:"43196294",
-    author:"Arévalo Á et al.", pubdate:"16.12.2026",
-    added:"16.12.2026", doi:"10.37201/req/269.2027",
-    pubtype:["Journal Article", "Evaluation Study"], errata:[],
-    title:"Schnelltest für ESBL-Enterobakterien aus Blutkulturen: 35 Min statt 24–48 h",
-    sum:"Prospektive Validierungsstudie eines vereinfachten Immunochromatographie-Assays zur Detektion von CTX-M-Produzenten direkt aus positivem Blutkulturmedium in einem spanischen Universitätskrankenhaus.",
-    result:"141 Isolate analysiert (68 % E. coli, 25,5 % K. pneumoniae). Sensitivität 100 % (95%-KI 89–100), Spezifität 100 % (96,6–100), Konkordanz 100 % mit Referenzmethoden. Zeitvorteil: ~35 Min vs. 24–48 h. Zuverlässig auch bei polymikrobiellen und Karbapenemase-koproduzierenden Isolaten.",
-    transfer:"Spanien, europäische Standards; Versorgungsrelevanz begrenzt auf Labortechnik"
-  },
-  {
-    journal:"J Infect", year:"2026", pmid:"43063994",
-    author:"Hu F et al.", pubdate:"20.11.2026",
-    added:"20.11.2026", doi:"10.1016/j.jinf.2026.106901",
+    journal:"Infection", year:"2026", pmid:"43018925",
+    author:"Rothe K et al.", pubdate:"12.11.2026",
+    added:"12.11.2026", doi:"10.1007/s15010-026-03044-x",
     pubtype:["Journal Article"], errata:[],
-    title:"Frühere Antibiotika-Resistenz und Alter sind Hauptrisikofaktoren für resistente Bacterämie in Krebspatienten",
-    sum:"EHR-Studie an 5.975 Bacterämien in 4.365 Krebspatienten in Oxfordshire (2015–2025), um Risikofaktoren für Antibiotikaresistenz zu identifizieren.",
-    result:"3.141 (52,6 %) Enterobakterien und 620 (10,4 %) E. faecalis/faecium analysiert. Frühere Resistenz gegen das gleiche Antibiotikum im letzten Jahr war stärkster Risikofaktor (p≤0,001 für alle Kombinationen). Frühere Antibiotikaexposition und jüngeres Alter ebenfalls positiv assoziiert (4–5 Kombinationen). Hämatologische Malignome: höhere Odds für Trimethoprim-Sulfamethoxazol-Resistenz (aOR 2,07) und Vankomycin-resistente Enterokokken (aOR 6,68).",
-    transfer:"UK-Datensätze, aber Risikofaktoren und Resistenzmuster relevant für deutsches Krebspatienten-Screening"
+    title:"Versorgungsprotokoll für Port-Infektionen senkt unnötige Explantationen um zwei Drittel",
+    sum:"An einem deutschen Universitätsklinikum wurden 233 Fälle von Blutstrominfektionen durch zentrale venöse Zugangsports retrospektiv analysiert, um zu ermitteln, welche Port-Infektionen durch Erhalt des Devices geheilt werden konnten.",
+    result:"Insgesamt wurden 68/225 Ports (30%) erfolgreich gespeichert. Die Salvage-Quote differenzierte stark nach Erreger: Koagulase-negative Staphylokokken 41%, Gram-negative Stäbe/Enterokokken 35%, S. aureus/P. aeruginosa/Candida 2% (p für Trend &lt;0,001). Antibiotic-Lock-Therapie zeigte keinen signifikanten Vorteil gegenüber nur systemischer Antibiotika-Therapie (55% vs. 68%, OR 0,57).",
+    transfer:"Deutschland, TUM München; Datengrundsatz vergleichbar mit deutschem Versorgungssystem"
   },
   {
-    journal:"Res Social Adm Pharm", year:"2026", pmid:"43015231",
-    author:"Lodge A et al.", pubdate:"10.11.2026",
-    added:"11.11.2026", doi:"10.1016/j.sapharm.2026.11.003",
+    journal:"Infection", year:"2026", pmid:"43018924",
+    author:"Mattisson Y et al.", pubdate:"12.11.2026",
+    added:"12.11.2026", doi:"10.1007/s15010-026-03031-2",
     pubtype:["Journal Article"], errata:[],
-    title:"FMEA und Usability-Tests fanden vor Einführung von Medikamentenausgabeautomaten Sicherheitslücken",
-    sum:"Prospektive Fallstudie zur proaktiven Risikoidentifikation vor Echtbetrieb eines ferngesteuerten Medikamentenausgabeautomaten in Walisien durch kombinierte FMEA und Usability-Studien.",
-    result:"FMEA identifizierte zuvor unerkannte Risiken: Medikationsladefehlern, PIN-Code-Ausfälle, fehlende Notfallvorkehrungen. Usability-Tests mit 45 Personen zeigten zusätzliche Probleme, besonders bei älteren und behinderten Nutzern. Mitigationen vor Deployment implementiert.",
-    transfer:"UK-System, aber Methode (FMEA+Usability) auf deutsche Einführungen übertragbar"
+    title:"Blutstrominfektionen rezidivieren in über 10% – frühe Identifikation von Hochrisiko-Patienten möglich",
+    sum:"In Südschweeden wurden alle 3918 Blutstrominfektionen aus dem Jahr 2017 retrospektiv erfasst, um Risikofaktoren für Rezidiv-BSI innerhalb eines Jahres zu identifizieren.",
+    result:"416 Patienten (10,6%) entwickelten innerhalb eines Jahres erneut eine BSI, Median 63 Tage (IQR 31–151); 60% innerhalb von 90 Tagen. Unabhängige Risikofaktoren: Charlson Comorbidity Index ≥6 (OR 13,9, 95% CI 4,11–50,4), Immunsuppression (OR 1,96), invasive Verfahren in den letzten 6 Monaten (OR 3,83), undränierte Infektionsherde (OR 2,22), septischer Schock (OR 4,05).",
+    transfer:"Schweden, vergleichbare Meldepflichten, Population-basierte Daten übertragbar"
   },
   {
-    journal:"BMC Infect Dis", year:"2026", pmid:"43206746",
-    author:"Tabasizadeh H et al.", pubdate:"26.09.2026",
-    added:"17.12.2026", doi:"10.1186/s12879-026-14528-4",
+    journal:"J Infect", year:"2026", pmid:"42988224",
+    author:"Baltas I et al.", pubdate:"05.11.2026",
+    added:"05.11.2026", doi:"10.1016/j.jinf.2026.106891",
     pubtype:["Journal Article"], errata:[],
-    title:"Zentrale Venenkatheter-Infektionen bei Kindern: 25,2 % Inzidenz, 22 % Sterblichkeit, 82 % multiresistent",
-    sum:"Retrospektive Kohortenstudie zu CLABSI-Risikofaktoren, Sterblichkeit und Resistenzmustern bei hospitalisierten Kindern an einem iranischen Tertärzentrum 2021–2024.",
-    result:"722 Kinder mit zentralem Katheter, davon 182 (25,2 %) ≥1 CLABSI; Sterblichkeit unter CLABSI-Patienten 22,0 %, Gesamtkrankenhaus-Sterblichkeit 17,7 %. Femorale Platzierung (aOR 3,04) und niedriger Thrombozytenwert assoziiert mit Sterblichkeit. MDR bei 82 % der testbaren Kinder; dominante Erreger Klebsiella spp. und S. epidermidis.",
-    transfer:"Iran, aber Typus und Magnitude der CLABSI-Last ähneln europäischen PICUs"
+    title:"Carbapenem-resistente Klebsiella in Griechenland: lokale Entstehung, Ausbreitung über alle ICUs, Resistenz gegen neue Optionen",
+    sum:"Aus 17 griechischen ICUs wurden 271 Carbapenem-resistente K. pneumoniae zwischen 2021–2023 genetisch sequenziert, um Transmissionsmuster und therapeutische Optionen zu charakterisieren.",
+    result:"Alle Isolate produzierten Karbapenemasen: 48% KPC, 20% NDM, 4,4% VIM, 27,6% Multi-Karbapenemasen. Resistenz gegen Carbapeneme, Fluorochinolone, Aminoglykoside &gt;90%. Aztreonam-Avibactam zeigte höchste Suszeptibilität (94,5%), aber &gt;10% Resistenz unter Multi-Karbapenemasen-Produzenten. Über 88% der Isolate waren in Transmissionsclustern über 1–8 ICUs verteilt.",
+    transfer:"Griechenland, europäisches Infektionsschutzrecht, vergleichbare Meldepflichten"
+  },
+  {
+    journal:"BMC Infect Dis", year:"2026", pmid:"43218321",
+    author:"Fagih LB et al.", pubdate:"29.09.2026",
+    added:"20.12.2026", doi:"10.1186/s12879-026-14546-2",
+    pubtype:["Journal Article"], errata:[],
+    title:"Längere Antibiotikaprophylaxe nach Herzchirurgie erhöht Wundinfektionen und Resistenzen",
+    sum:"An zwei Saudi-Arabischen Fachkliniken (King Faisal Hospital) wurde untersucht, ob die Dauer der postoperativen Antibiotikaprophylaxe die Chirurgischen Wundinfektionen (SSI) bei Herzoperationen beeinflusst.",
+    result:"Bei 435 Patienten zeigten sich SSI innerhalb von 90 Tagen bei 10,6% (n=23) unter Prophylaxe &gt;48h versus 3,2% (n=7) unter ≤48h (p=0,002). Adjustiertes Odds Ratio für Prophylaxe &gt;48h: 3,09 (95% CI 1,22–7,84; p=0,017). Antibiotikaresistenzen waren häufiger in der Langzeitgruppe (7,9% vs. 3,2%; p=0,037).",
+    transfer:"Internationale Studienzentren, klinisches Ergebnis aber systemübergreifend; Befund zu Stewardship relevant für deutsche Leitlinien"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2504,7 +2504,7 @@ const RADAR_STAND = "21.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#safety";
 const RADAR_EIGENES = 10;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-11", "2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05", "2027-02-26", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2518,7 +2518,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "21.12.2026";
+const NEWS_STAND = "22.12.2026";
 const NEWS = [
   {titel:"Organversagen bei Kindern und KI bei Sepsis: DIVI-Kongress 2026", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/organversagen-bei-kindern-und-ki-bei-sepsis-divi-kongress-2026/"},
   {titel:"Beweislast bei Behandlungsfehlern: AOK Rheinland/Hamburg fordert Lockerung", datum:"2026-11-09", url:"https://www.monitor-versorgungsforschung.de/news/beweislast-bei-behandlungsfehlern-aok-rheinland-hamburg-fordert-lockerung/"},
