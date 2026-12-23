@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43226099",
+  "journal": "J Antimicrob Chemother",
+  "year": "2026",
+  "author": "Gaafar D et al.",
+  "pubdate": "03.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1093/jac/dkag421",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Australien, vergleichbare Versorgungsstruktur; Methode auf deutsches Krankenhausinformationssystem übertragbar",
+  "title": "Elektronische Allergy-Assessment senkte unnötige Antibiotika-Einschränkungen bei Kindern um 68 %",
+  "sum": "Prospektive Beobachtungsstudie zur Implementierung eines computergestützten Allergie-Screening-Tools in eine Kinderklinik über 4 Jahre; Patienten mit dokumentierter Penicillin- oder Cefalexin-Allergie wurden stratifiziert und, wenn niedrig-risiko, zum oralen Provokationstest angeboten.",
+  "result": "Von 331 Kindern wurden 286 erfasst (86 % Completion). 160 von 236 als niedrig-risiko klassifizierten Patienten wurden delabelliert (68 %). Nach Delabellierung erhielten nur 7 von 135 Patienten (5 %) Antibiotika mit Einschränkung gegenüber 18 von 80 labilierten Patienten (23 %; p<0,001). Das Tool zeigte 100 % Sensitivität und 88,5 % Spezifität für niedrig-risiko-Allergien.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43226097",
+  "journal": "J Antimicrob Chemother",
+  "year": "2026",
+  "author": "Nguyen CT et al.",
+  "pubdate": "03.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1093/jac/dkag451",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, Versorgungslogik anders; nur Stewardship-Effekt übertragbar, nicht die Haftungsfolgen",
+  "title": "Strukturierte Allergie-Anamnese erhöhte Beta-Laktam-Prophylaxe bei Operationen von 62 % auf 82 %",
+  "sum": "Prospektive quasi-experimentelle Studie an einer US-amerikanischen Universitätsklinik: Implementierung eines pharmakist-geführten Allergy-History-Programms vor Operationen bei Patienten mit dokumentierter Beta-Laktam-Allergie über zwei Gruppen (Intervention n=232, Kontrolle n=183).",
+  "result": "Vollständige Allergie-Dokumentation vor Operation: Intervention 30,6 % vs. Kontrolle 1,1 % (p<0,001). Beta-Laktam-Prophylaxe stieg in Interventionsgruppe auf 82,4 % gegenüber 61,7 % (p<0,001), Nicht-Beta-Laktam-Nutzung sank von 57,1 % auf 33,1 %. Delabellierung in 11,2 % der Fälle. Keine signifikanten Unterschiede in SSI, Verweildauer oder Mortalität, aber drei arzneimittelbedingte Nebenwirkungen nur in Kontrolle.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43224354",
+  "journal": "BMC Womens Health",
+  "year": "2026",
+  "author": "Chen H et al.",
+  "pubdate": "01.10.2026",
+  "added": "21.12.2026",
+  "doi": "10.1186/s12905-026-04954-6",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "China, Datenqualität ähnlich; Risikostratifizierung prinzipiell auf deutsche Kliniken übertragbar",
+  "title": "Prognose-Nomogram zur HAI-Vorhersage nach gynäkologischen Operationen erreichte AUC von 0,904",
+  "sum": "Retrospektive Fall-Kontroll-Studie mit interner Validierung zur Entwicklung eines HAI-Risiko-Nomograms: 76 HAI-Patienten und 228 Kontrollen (1:3-Matching) aus 3004 gynäkologischen Operierten an chinesischem Krankenhaus 2025; multivariable logistische Regression mit Bootstrap-Resampling.",
+  "result": "HAI-Inzidenz 2,53 % (76/3004), SSI häufigster Typ (1,86 %). Unabhängige Risikofaktoren: ZVK-Liegedauer, Operationsdauer, perioperative Transfusion. Nomogram zeigte gute Diskriminierung (AUC 0,904, 95%-KI 0,88–0,93) mit akzeptabler Kalibrierung (Hosmer-Lemeshow p=0,063); DCA deutete klinische Nutzen zwischen 0,04–0,99 Schwellenwert an.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43224221",
+  "journal": "BMC Infect Dis",
+  "year": "2026",
+  "author": "Li Z et al.",
+  "pubdate": "01.10.2026",
+  "added": "21.12.2026",
+  "doi": "10.1186/s12879-026-14566-y",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, weniger vergleichbar; Prinzip aber übertragbar, deutsche Meldepflichten unterscheiden sich",
+  "title": "Intelligente Überwachung mit Echtzeit-Feedback reduzierte verspätete HAI-Meldungen um 15 %",
+  "sum": "Retrospektive Vergleichsstudie an chinesischem Tertiar-Zentrum: Phasen 2018–2022 (Standard) versus 2023–2025 (Intervention mit KI-gestütztem Früh-Warn-System und multidisziplinärem Team mit Echtzeit-Rückmeldung); 2600 vs. 1697 HAI-Fälle pro Periode erfasst.",
+  "result": "Quote verspäteter Meldungen sank von 32,85 % auf 28,23 % (p=0,001; durchschnittliche vierteljährliche Reduktion 1,240 %, 95%-KI: -2,408 bis -0,078 %). Pre-Discharge-Quote stieg von 74,54 % auf 89,69 % (p<0,001; unmittelbarer Anstieg 13,453 %, 95%-KI: 3,143–23,763 %). Mediane Zeit von Infektionsbeginn bis Entlassung: 11 auf 9 Tage (p<0,001).",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43219946",
+  "journal": "Pak J Pharm Sci",
+  "year": "2027",
+  "author": "Liu L et al.",
+  "pubdate": "01.03.2027",
+  "added": "21.12.2026",
+  "doi": "10.36721/PJPS/2026.40.16885.1",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "China, keine vergleichbare Häufung; Timing-Prinzip aber relevant, externe Validierung fehlend",
+  "title": "Frühe Piperacillin/Tazobactam-Gabe senkte Sepsis-induzierte Kardiomyopathie von 41 % auf 22 %",
+  "sum": "Retrospektive Beobachtungsstudie an chinesischem Universitätskrankenhaus: 149 Sepsis-Patienten (Januar 2023–Januar 2026), verglichen Früh-Behandlung (≤1 h, n=68) vs. verzögert (>1 h, n=81); echokardiographische SICM-Diagnose, multivariable logistische Regression mit Bootstrap-Validierung.",
+  "result": "SICM bei Früh-Behandlung 15/68 (22,06 %) vs. verzögert 33/81 (40,74 %; p=0,014). 28-Tage-Mortalität 14,71 % vs. 29,63 % (p=0,029). Verzögerte Behandlung (OR 2,354, 95%-KI 1,044–5,310), SOFA≥8 (OR 2,762), NT-proBNP≥1500 pg/mL (OR 3,019) und cTnI-Anstieg (OR 1,208 pro 0,1 ng/mL) unabhängig mit SICM assoziiert. Modell-AUC 0,842 (95%-KI 0,776–0,908).",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43212282",
+  "journal": "Br Dent J",
+  "year": "2026",
+  "author": "Pahkala R et al.",
+  "pubdate": "11.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1038/s41415-026-0340-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Finnland, Entschädigungssystem ohne Verschuldensnachweis – nicht direkt auf Deutschland übertragbar, wo Haftung nach BGB gilt",
+  "title": "Aligner-Therapie zeigte 10-fach erhöhtes Haftungsrisiko für Behandlungsfehler",
+  "sum": "Retrospektive Analyse aller Entscheidungen des finnischen Patientenversicherungszentrums (PIC) 2014–2025 zu kieferorthopädischen Schadensersatzansprüchen (150 positive, 267 negative Entscheidungen); Auswertung von Patienten- und Behandler-Daten, Schadensursachen und Folgen mit logistischer Regression.",
+  "result": "Häufigste Schadensursachen: unbefriedigende Behandlungsergebnisse, übersehene verlagerte Eckzähne, Wurzelresorption, Rezidiv. Mittleres Alter beim Schaden 21,7 Jahre (SD 12,0); 73 % weiblich. Häufigste primäre Ursache: mangelhafte Behandlungsplanung (n=58). Aligner-Therapie signifikanter Prädiktor (OR 10,4, 95%-KI 2,7–40,5, p<0,001). Ohne explizite Morbiditäts-/Mortalitätszahlen, aber klar benannte Risikostratifizierung.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
   "pmid": "43222272",
   "journal": "JMIR Med Inform",
   "year": "2026",

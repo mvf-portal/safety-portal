@@ -1,33 +1,34 @@
 {
  "hub": "Knowledge-Hub Patientensicherheit",
  "domain": "safety.m-vf.de",
- "datum": "2026-12-22",
+ "datum": "2026-12-23",
  "stand": "terminiert",
- "titel": "MVF Safety-Newsletter 22.12.2026",
- "betreff": "Neueste Studien - Patientensicherheit – 22. Dezember 2026",
+ "titel": "MVF Safety-Newsletter 23.12.2026",
+ "betreff": "Neueste Studien - Patientensicherheit – 23. Dezember 2026",
  "anzahl": 6,
  "pmids": [
-  "43222272",
-  "43218321",
-  "43210766",
-  "43018925",
-  "43018924",
-  "42988224"
+  "43226099",
+  "43226097",
+  "43224354",
+  "43224221",
+  "43219946",
+  "43212282"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100759",
- "termin_utc": "2026-12-22T09:00:00+00:00",
- "empfaenger": 7,
- "listengroesse": 5846,
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100780",
+ "termin_utc": "2026-12-23T09:00:00+00:00",
+ "empfaenger": 8,
+ "listengroesse": 5840,
  "beanstandungen": [],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 109,
-  "pool": 48,
+  "bekannt": 114,
+  "pool": 47,
   "gewaehlt": 6,
   "neu": 6
  },
  "rubriken": {
-  "news": "f8823ced0eabfce7"
+  "news": "f8823ced0eabfce7",
+  "radar": "d457e2a2be20e613"
  }
 }
