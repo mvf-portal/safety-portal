@@ -2445,68 +2445,78 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "23. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "24. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Pak J Pharm Sci", year:"2027", pmid:"43219946",
-    author:"Liu L et al.", pubdate:"01.03.2027",
-    added:"21.12.2026", doi:"10.36721/PJPS/2026.40.16885.1",
-    pubtype:["Journal Article", "Observational Study"], errata:[],
-    title:"Frühe Piperacillin/Tazobactam-Gabe senkte Sepsis-induzierte Kardiomyopathie von 41 % auf 22 %",
-    sum:"Retrospektive Beobachtungsstudie an chinesischem Universitätskrankenhaus: 149 Sepsis-Patienten (Januar 2023–Januar 2026), verglichen Früh-Behandlung (≤1 h, n=68) vs. verzögert (&gt;1 h, n=81); echokardiographische SICM-Diagnose, multivariable logistische Regression mit Bootstrap-Validierung.",
-    result:"SICM bei Früh-Behandlung 15/68 (22,06 %) vs. verzögert 33/81 (40,74 %; p=0,014). 28-Tage-Mortalität 14,71 % vs. 29,63 % (p=0,029). Verzögerte Behandlung (OR 2,354, 95%-KI 1,044–5,310), SOFA≥8 (OR 2,762), NT-proBNP≥1500 pg/mL (OR 3,019) und cTnI-Anstieg (OR 1,208 pro 0,1 ng/mL) unabhängig mit SICM assoziiert. Modell-AUC 0,842 (95%-KI 0,776–0,908).",
-    transfer:"China, keine vergleichbare Häufung; Timing-Prinzip aber relevant, externe Validierung fehlend"
-  },
-  {
-    journal:"Br Dent J", year:"2026", pmid:"43212282",
-    author:"Pahkala R et al.", pubdate:"11.12.2026",
-    added:"18.12.2026", doi:"10.1038/s41415-026-0340-1",
+    journal:"PLoS One", year:"2026", pmid:"43233226",
+    author:"Robert L et al.", pubdate:"23.12.2026",
+    added:"23.12.2026", doi:"10.1371/journal.pone.0364676",
     pubtype:["Journal Article"], errata:[],
-    title:"Aligner-Therapie zeigte 10-fach erhöhtes Haftungsrisiko für Behandlungsfehler",
-    sum:"Retrospektive Analyse aller Entscheidungen des finnischen Patientenversicherungszentrums (PIC) 2014–2025 zu kieferorthopädischen Schadensersatzansprüchen (150 positive, 267 negative Entscheidungen); Auswertung von Patienten- und Behandler-Daten, Schadensursachen und Folgen mit logistischer Regression.",
-    result:"Häufigste Schadensursachen: unbefriedigende Behandlungsergebnisse, übersehene verlagerte Eckzähne, Wurzelresorption, Rezidiv. Mittleres Alter beim Schaden 21,7 Jahre (SD 12,0); 73 % weiblich. Häufigste primäre Ursache: mangelhafte Behandlungsplanung (n=58). Aligner-Therapie signifikanter Prädiktor (OR 10,4, 95%-KI 2,7–40,5, p&lt;0,001). Ohne explizite Morbiditäts-/Mortalitätszahlen, aber klar benannte Risikostratifizierung.",
-    transfer:"Finnland, Entschädigungssystem ohne Verschuldensnachweis – nicht direkt auf Deutschland übertragbar, wo Haftung nach BGB gilt"
+    title:"Computergestütztes Meldesystem erkannte Arzneistoff-Unverträglichkeiten – aber nur 4 % wurden klinisch beachtet",
+    sum:"Pilot-Studie in einem französischen Universitätskrankenhaus, die Regeln zur Erkennung intravenöser Arzneistoff-Unverträglichkeiten in ein Entscheidungsunterstützungssystem (CDSS) für klinische Apotheker integrierte und die Effektivität über zwei Monate evaluierte.",
+    result:"54 Regeln für 1.146 inkompatible Arzneistoff-Paare wurden integriert. Das CDSS löste 760 Meldungen aus; 743 waren technisch valide, aber nur 30 (4,0 %) führten zu Apotheker-Interventionen, von denen 25 (80,0 %) vom ärztlichen Personal akzeptiert wurden. Häufigste Meldungen betrafen Morphin (22,2 %), Midazolam (19,9 %) und Kaliumchlorid (7,9 %). Das Hauptproblem war mangelnde Spezifität wegen nicht im Bestellsystem erfasster kritischer Variablen.",
+    transfer:"Frankreich, vergleichbare CPOE-Systeme, aber zeigt grundsätzliche Grenzen solcher Alerting-Systeme in der Praxis"
   },
   {
-    journal:"J Antimicrob Chemother", year:"2026", pmid:"43226099",
-    author:"Gaafar D et al.", pubdate:"03.12.2026",
-    added:"22.12.2026", doi:"10.1093/jac/dkag421",
-    pubtype:["Journal Article", "Observational Study"], errata:[],
-    title:"Elektronische Allergy-Assessment senkte unnötige Antibiotika-Einschränkungen bei Kindern um 68 %",
-    sum:"Prospektive Beobachtungsstudie zur Implementierung eines computergestützten Allergie-Screening-Tools in eine Kinderklinik über 4 Jahre; Patienten mit dokumentierter Penicillin- oder Cefalexin-Allergie wurden stratifiziert und, wenn niedrig-risiko, zum oralen Provokationstest angeboten.",
-    result:"Von 331 Kindern wurden 286 erfasst (86 % Completion). 160 von 236 als niedrig-risiko klassifizierten Patienten wurden delabelliert (68 %). Nach Delabellierung erhielten nur 7 von 135 Patienten (5 %) Antibiotika mit Einschränkung gegenüber 18 von 80 labilierten Patienten (23 %; p&lt;0,001). Das Tool zeigte 100 % Sensitivität und 88,5 % Spezifität für niedrig-risiko-Allergien.",
-    transfer:"Australien, vergleichbare Versorgungsstruktur; Methode auf deutsches Krankenhausinformationssystem übertragbar"
-  },
-  {
-    journal:"J Antimicrob Chemother", year:"2026", pmid:"43226097",
-    author:"Nguyen CT et al.", pubdate:"03.12.2026",
-    added:"22.12.2026", doi:"10.1093/jac/dkag451",
+    journal:"BMJ Open", year:"2026", pmid:"43228403",
+    author:"Pendleton KM et al.", pubdate:"21.12.2026",
+    added:"22.12.2026", doi:"10.1136/bmjopen-2026-125589",
     pubtype:["Journal Article"], errata:[],
-    title:"Strukturierte Allergie-Anamnese erhöhte Beta-Laktam-Prophylaxe bei Operationen von 62 % auf 82 %",
-    sum:"Prospektive quasi-experimentelle Studie an einer US-amerikanischen Universitätsklinik: Implementierung eines pharmakist-geführten Allergy-History-Programms vor Operationen bei Patienten mit dokumentierter Beta-Laktam-Allergie über zwei Gruppen (Intervention n=232, Kontrolle n=183).",
-    result:"Vollständige Allergie-Dokumentation vor Operation: Intervention 30,6 % vs. Kontrolle 1,1 % (p&lt;0,001). Beta-Laktam-Prophylaxe stieg in Interventionsgruppe auf 82,4 % gegenüber 61,7 % (p&lt;0,001), Nicht-Beta-Laktam-Nutzung sank von 57,1 % auf 33,1 %. Delabellierung in 11,2 % der Fälle. Keine signifikanten Unterschiede in SSI, Verweildauer oder Mortalität, aber drei arzneimittelbedingte Nebenwirkungen nur in Kontrolle.",
-    transfer:"USA, Versorgungslogik anders; nur Stewardship-Effekt übertragbar, nicht die Haftungsfolgen"
+    title:"Sepsis-Bewusstsein in USA 2010–2025 von 33 % auf 75 % gestiegen – Symptomerkennung aber weiter unter 20 %",
+    sum:"Retrospektive Analyse von 33.027 jährlichen Querschnittsumfragen der Sepsis Alliance zwischen 2010 und 2025 in der US-Bevölkerung zu Vertrautheit mit dem Begriff Sepsis und Symptomerkennung.",
+    result:"Öffentliche Vertrautheit mit dem Begriff Sepsis stieg von 33 % (2010) auf 75,3 % (2025). Anstieg über alle Gruppen: Männer 26 % → 70 %, Frauen 39 % → 80,4 %. Höhere Bildung assoziiert mit besserer Vertrautheit. Trotzdem konnten weniger als 20 % der Befragten alle vier abgefragten Sepsis-Symptome korrekt identifizieren. Es besteht eine Lücke zwischen Name Recognition und echtem Verständnis der Symptome.",
+    transfer:"USA, aber Befund zur Lücke zwischen Bewusstsein und Symptomerkennung relevant für deutsches Sepsis-Screening"
   },
   {
-    journal:"BMC Infect Dis", year:"2026", pmid:"43224221",
-    author:"Li Z et al.", pubdate:"01.10.2026",
-    added:"21.12.2026", doi:"10.1186/s12879-026-14566-y",
+    journal:"Infection", year:"2026", pmid:"42986598",
+    author:"Timmons P et al.", pubdate:"05.11.2026",
+    added:"05.11.2026", doi:"10.1007/s15010-026-03043-y",
     pubtype:["Journal Article"], errata:[],
-    title:"Intelligente Überwachung mit Echtzeit-Feedback reduzierte verspätete HAI-Meldungen um 15 %",
-    sum:"Retrospektive Vergleichsstudie an chinesischem Tertiar-Zentrum: Phasen 2018–2022 (Standard) versus 2023–2025 (Intervention mit KI-gestütztem Früh-Warn-System und multidisziplinärem Team mit Echtzeit-Rückmeldung); 2600 vs. 1697 HAI-Fälle pro Periode erfasst.",
-    result:"Quote verspäteter Meldungen sank von 32,85 % auf 28,23 % (p=0,001; durchschnittliche vierteljährliche Reduktion 1,240 %, 95%-KI: -2,408 bis -0,078 %). Pre-Discharge-Quote stieg von 74,54 % auf 89,69 % (p&lt;0,001; unmittelbarer Anstieg 13,453 %, 95%-KI: 3,143–23,763 %). Mediane Zeit von Infektionsbeginn bis Entlassung: 11 auf 9 Tage (p&lt;0,001).",
-    transfer:"China, weniger vergleichbar; Prinzip aber übertragbar, deutsche Meldepflichten unterscheiden sich"
+    title:"Streptococcus anginosus verursachte bakteriämie mit 18 % Sterblichkeit – Arten unterscheiden sich in Abszess-Bildung",
+    sum:"Retrospektive fünfjährige Kohortenstudie (2020–2024) in Schottland, die klinische Merkmale, Infektionsquellen, Abszessbildung und Ergebnisse von Streptococcus anginosus-Gruppe-Bakteriämie analysierte und Arten verglich.",
+    result:"180 Patienten mit klinisch signifikanter SAG-Bakteriämie (Jahresrate 3,0 pro 100.000); S. anginosus 56 %, S. constellatus 29 %, S. intermedius 15 %. Infektionsherd identifiziert in 138/180 (77 %), meist hepatobiliär. Abszesse in 71/180 (39 %), höchste Rate bei S. intermedius (67 %). Infektive Endokarditis in 6/180 (3 %, nur S. anginosus). 30-Tage-Mortalität 18 % (33/180). In 11 von 42 Patienten ohne erkanntem Infektionsherd wurde zuvor nicht diagnostizierte Malignität gefunden.",
+    transfer:"Großbritannien, vergleichbare Labordiagnostik und Behandlungssetting"
   },
   {
-    journal:"BMC Womens Health", year:"2026", pmid:"43224354",
-    author:"Chen H et al.", pubdate:"01.10.2026",
-    added:"21.12.2026", doi:"10.1186/s12905-026-04954-6",
-    pubtype:["Journal Article", "Validation Study"], errata:[],
-    title:"Prognose-Nomogram zur HAI-Vorhersage nach gynäkologischen Operationen erreichte AUC von 0,904",
-    sum:"Retrospektive Fall-Kontroll-Studie mit interner Validierung zur Entwicklung eines HAI-Risiko-Nomograms: 76 HAI-Patienten und 228 Kontrollen (1:3-Matching) aus 3004 gynäkologischen Operierten an chinesischem Krankenhaus 2025; multivariable logistische Regression mit Bootstrap-Resampling.",
-    result:"HAI-Inzidenz 2,53 % (76/3004), SSI häufigster Typ (1,86 %). Unabhängige Risikofaktoren: ZVK-Liegedauer, Operationsdauer, perioperative Transfusion. Nomogram zeigte gute Diskriminierung (AUC 0,904, 95%-KI 0,88–0,93) mit akzeptabler Kalibrierung (Hosmer-Lemeshow p=0,063); DCA deutete klinische Nutzen zwischen 0,04–0,99 Schwellenwert an.",
-    transfer:"China, Datenqualität ähnlich; Risikostratifizierung prinzipiell auf deutsche Kliniken übertragbar"
+    journal:"Crit Care", year:"2026", pmid:"43229323",
+    author:"Rao SA et al.", pubdate:"29.10.2026",
+    added:"22.12.2026", doi:"10.1186/s13054-026-06384-0",
+    pubtype:["Journal Article", "Multicenter Study"], errata:[],
+    title:"Uneinigkeit zwischen Klinikern bei Sepsis-Diagnose erhöhte Sterblichkeit um 99 %",
+    sum:"Retrospektive Kohortenstudie an 2.233 Sepsis-Schock-Patienten in acht US-amerikanischen Akutkliniken (2018–2023), die den Zusammenhang zwischen Uneinigkeit der klinischen Teams über die Schock-Ätiologie in den ersten 48 ICU-Stunden und der Sterblichkeit untersuchte.",
+    result:"Bei Patienten mit positiven Blutkulturen war Uneinigkeit zwischen Klinikern mit einer 1,99-fach höheren adjustierten Odds Ratio für ICU-Mortalität assoziiert (95 % CI 0,98–4,01, p = 0,056; linear-probability delta-risk +16,9 Prozentpunkte, 95 % CI +1,1 bis +32,7, p = 0,036). Die Assoziation wurde nicht durch verzögerte Antibiotikaagabe, Flüssigkeitsbolus oder Vasopressoren erklärt. Therapeutische Verzögerungen erklärten die erhöhte Sterblichkeit nicht – der Mechanismus bleibt unklar.",
+    transfer:"USA, aber Befund zur diagnostischen Unsicherheit übertragbar auf deutsches Setting mit Multiprofessionalität"
+  },
+  {
+    journal:"BMC Med Inform Decis Mak", year:"2026", pmid:"43229182",
+    author:"Chen Y et al.", pubdate:"03.10.2026",
+    added:"22.12.2026", doi:"10.1186/s12911-026-03887-2",
+    pubtype:["Journal Article", "Research Support, Non-U.S. Gov't"], errata:[],
+    title:"Vier Sepsis-Subphänotypen mit unterschiedlichen Sterblichkeitsrisiken in Kohortenstudien identifiziert",
+    sum:"Retrospektive Kohortenstudie mit MIMIC-IV (Entwicklung) und MIMIC-III sowie chinesischer Klinik (externe Validierung) zur Identifikation von Sepsis-Subphänotypen mittels latenter Klassengemischter Modelle für kardio-renale und metabolische Trajektorien über 120 Stunden.",
+    result:"Vier reproduzierbare Subphänotypen (A–D) identifiziert: Phänotyp A zeigte moderate initiale Schwere, entwickelte aber synchrone kardio-renale-metabolische Dekompensation mit höchster 30-Tage-Mortalität (adjustierte HR 1,82; 95 % CI 1,20–2,75 vs. Phänotyp C). Phänotyp C und B hatten niedrigere Mortalität (22,7 % und 27,7 %). Frühe Flüssigkeitsgabe zeigte unterschiedliche Assoziationen mit Mortalität je nach Subphänotyp.",
+    transfer:"China und USA, Trajektorien-Konzept übertragbar, aber externe Validierung in Deutschland fehlt"
+  },
+  {
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43229153",
+    author:"Tian X et al.", pubdate:"01.10.2026",
+    added:"22.12.2026", doi:"10.1186/s12913-026-15757-8",
+    pubtype:["Journal Article"], errata:[],
+    title:"Pflegekräfte melden dreifach mehr Sicherheitsfehler als Ärzte – große Unterschiede in der Klassifizierung",
+    sum:"Retrospektive Querschnittsanalyse von 7.218 Patientensicherheitsmeldungen an einer chinesischen Tertiärklinik (Jan.–Dez. 2025), die die Zusammensetzung und Klassifizierung der Meldungen nach Berufsgruppe und ärztlichem Rang untersuchte.",
+    result:"Pflegekräfte meldeten 57,23 % der Berichte (95 % CI 56,09–58,37 %), Ärzte 38,89 % (37,77–40,02 %) und Apotheker 3,88 % (3,46–4,35 %). Insgesamt 64,95 % der Meldungen fehlte eine Schweregrad-Klassifizierung (95 % CI 63,84–66,04 %). Berufsgruppe war stark mit Fehlermuster assoziiert (Cramers V = 0,753) und Schweregrad-Klassifizierung (V = 0,651). Ärztlicher Rang zeigte kleine, aber statistisch signifikante Unterschiede.",
+    transfer:"China, aber Befund zur Untererfassung von Arztzahlen in Meldesystemen und Klassifizierungslücken übertragbar auf deutsche Systeme"
+  },
+  {
+    journal:"BMC Musculoskelet Disord", year:"2026", pmid:"43229070",
+    author:"Hua R et al.", pubdate:"11.09.2026",
+    added:"22.12.2026", doi:"10.1186/s12891-026-10463-2",
+    pubtype:["Journal Article"], errata:[],
+    title:"Apothekergesteuerte Intervention verdoppelte Einhaltung chirurgischer Antibiotikaprophylaxe und senkte Kosten um 75 %",
+    sum:"Retrospektive Kohortenstudie mit 522 Patienten, die sich einer Gelenkersatzoperation unterzogen, verglich chirurgische Antibiotikaprophylaxe (SAP) in Routine und unter verstärkter Pharmazie-Beteiligung in einer chinesischen Tertiärklinik.",
+    result:"Antibiotikaapplikation 0,5–1 h vor Schnitt: Apothekergruppe 93,41 % vs. Kontrolle 68,79 % (adjustierte OR 7,20; 95 % CI 4,06–12,74). Kombinierte Einhaltung (Timing, Auswahl, Dosierung): 96,85 % vs. 90,75 % (OR 3,35; 95 % CI 1,45–7,78). SAP-Dauer 2 vs. 8 Tage, definierte Tagesdosen 2,00 vs. 8,00, Antibiotikakosten USD 48,06 vs. USD 193,23 (−75 %). Stationäre Liegedauer kürzer in Apothekergruppe. Keine Unterschiede in Infektionsergebnissen nach Matching.",
+    transfer:"China, aber Antibiotic Stewardship in Chirurgie international bewährt, Modell auf Deutschland übertragbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2531,7 +2541,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "23.12.2026";
+const NEWS_STAND = "24.12.2026";
 const NEWS = [
   {titel:"Organversagen bei Kindern und KI bei Sepsis: DIVI-Kongress 2026", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/organversagen-bei-kindern-und-ki-bei-sepsis-divi-kongress-2026/"},
   {titel:"Beweislast bei Behandlungsfehlern: AOK Rheinland/Hamburg fordert Lockerung", datum:"2026-11-09", url:"https://www.monitor-versorgungsforschung.de/news/beweislast-bei-behandlungsfehlern-aok-rheinland-hamburg-fordert-lockerung/"},

@@ -1,5 +1,133 @@
 [
  {
+  "pmid": "43233226",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Robert L et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1371/journal.pone.0364676",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Frankreich, vergleichbare CPOE-Systeme, aber zeigt grundsätzliche Grenzen solcher Alerting-Systeme in der Praxis",
+  "title": "Computergestütztes Meldesystem erkannte Arzneistoff-Unverträglichkeiten – aber nur 4 % wurden klinisch beachtet",
+  "sum": "Pilot-Studie in einem französischen Universitätskrankenhaus, die Regeln zur Erkennung intravenöser Arzneistoff-Unverträglichkeiten in ein Entscheidungsunterstützungssystem (CDSS) für klinische Apotheker integrierte und die Effektivität über zwei Monate evaluierte.",
+  "result": "54 Regeln für 1.146 inkompatible Arzneistoff-Paare wurden integriert. Das CDSS löste 760 Meldungen aus; 743 waren technisch valide, aber nur 30 (4,0 %) führten zu Apotheker-Interventionen, von denen 25 (80,0 %) vom ärztlichen Personal akzeptiert wurden. Häufigste Meldungen betrafen Morphin (22,2 %), Midazolam (19,9 %) und Kaliumchlorid (7,9 %). Das Hauptproblem war mangelnde Spezifität wegen nicht im Bestellsystem erfasster kritischer Variablen.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43229323",
+  "journal": "Crit Care",
+  "year": "2026",
+  "author": "Rao SA et al.",
+  "pubdate": "29.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s13054-026-06384-0",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "USA, aber Befund zur diagnostischen Unsicherheit übertragbar auf deutsches Setting mit Multiprofessionalität",
+  "title": "Uneinigkeit zwischen Klinikern bei Sepsis-Diagnose erhöhte Sterblichkeit um 99 %",
+  "sum": "Retrospektive Kohortenstudie an 2.233 Sepsis-Schock-Patienten in acht US-amerikanischen Akutkliniken (2018–2023), die den Zusammenhang zwischen Uneinigkeit der klinischen Teams über die Schock-Ätiologie in den ersten 48 ICU-Stunden und der Sterblichkeit untersuchte.",
+  "result": "Bei Patienten mit positiven Blutkulturen war Uneinigkeit zwischen Klinikern mit einer 1,99-fach höheren adjustierten Odds Ratio für ICU-Mortalität assoziiert (95 % CI 0,98–4,01, p = 0,056; linear-probability delta-risk +16,9 Prozentpunkte, 95 % CI +1,1 bis +32,7, p = 0,036). Die Assoziation wurde nicht durch verzögerte Antibiotikaagabe, Flüssigkeitsbolus oder Vasopressoren erklärt. Therapeutische Verzögerungen erklärten die erhöhte Sterblichkeit nicht – der Mechanismus bleibt unklar.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43229182",
+  "journal": "BMC Med Inform Decis Mak",
+  "year": "2026",
+  "author": "Chen Y et al.",
+  "pubdate": "03.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12911-026-03887-2",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "errata": [],
+  "transfer": "China und USA, Trajektorien-Konzept übertragbar, aber externe Validierung in Deutschland fehlt",
+  "title": "Vier Sepsis-Subphänotypen mit unterschiedlichen Sterblichkeitsrisiken in Kohortenstudien identifiziert",
+  "sum": "Retrospektive Kohortenstudie mit MIMIC-IV (Entwicklung) und MIMIC-III sowie chinesischer Klinik (externe Validierung) zur Identifikation von Sepsis-Subphänotypen mittels latenter Klassengemischter Modelle für kardio-renale und metabolische Trajektorien über 120 Stunden.",
+  "result": "Vier reproduzierbare Subphänotypen (A–D) identifiziert: Phänotyp A zeigte moderate initiale Schwere, entwickelte aber synchrone kardio-renale-metabolische Dekompensation mit höchster 30-Tage-Mortalität (adjustierte HR 1,82; 95 % CI 1,20–2,75 vs. Phänotyp C). Phänotyp C und B hatten niedrigere Mortalität (22,7 % und 27,7 %). Frühe Flüssigkeitsgabe zeigte unterschiedliche Assoziationen mit Mortalität je nach Subphänotyp.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43229153",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Tian X et al.",
+  "pubdate": "01.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12913-026-15757-8",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber Befund zur Untererfassung von Arztzahlen in Meldesystemen und Klassifizierungslücken übertragbar auf deutsche Systeme",
+  "title": "Pflegekräfte melden dreifach mehr Sicherheitsfehler als Ärzte – große Unterschiede in der Klassifizierung",
+  "sum": "Retrospektive Querschnittsanalyse von 7.218 Patientensicherheitsmeldungen an einer chinesischen Tertiärklinik (Jan.–Dez. 2025), die die Zusammensetzung und Klassifizierung der Meldungen nach Berufsgruppe und ärztlichem Rang untersuchte.",
+  "result": "Pflegekräfte meldeten 57,23 % der Berichte (95 % CI 56,09–58,37 %), Ärzte 38,89 % (37,77–40,02 %) und Apotheker 3,88 % (3,46–4,35 %). Insgesamt 64,95 % der Meldungen fehlte eine Schweregrad-Klassifizierung (95 % CI 63,84–66,04 %). Berufsgruppe war stark mit Fehlermuster assoziiert (Cramers V = 0,753) und Schweregrad-Klassifizierung (V = 0,651). Ärztlicher Rang zeigte kleine, aber statistisch signifikante Unterschiede.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43229070",
+  "journal": "BMC Musculoskelet Disord",
+  "year": "2026",
+  "author": "Hua R et al.",
+  "pubdate": "11.09.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12891-026-10463-2",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber Antibiotic Stewardship in Chirurgie international bewährt, Modell auf Deutschland übertragbar",
+  "title": "Apothekergesteuerte Intervention verdoppelte Einhaltung chirurgischer Antibiotikaprophylaxe und senkte Kosten um 75 %",
+  "sum": "Retrospektive Kohortenstudie mit 522 Patienten, die sich einer Gelenkersatzoperation unterzogen, verglich chirurgische Antibiotikaprophylaxe (SAP) in Routine und unter verstärkter Pharmazie-Beteiligung in einer chinesischen Tertiärklinik.",
+  "result": "Antibiotikaapplikation 0,5–1 h vor Schnitt: Apothekergruppe 93,41 % vs. Kontrolle 68,79 % (adjustierte OR 7,20; 95 % CI 4,06–12,74). Kombinierte Einhaltung (Timing, Auswahl, Dosierung): 96,85 % vs. 90,75 % (OR 3,35; 95 % CI 1,45–7,78). SAP-Dauer 2 vs. 8 Tage, definierte Tagesdosen 2,00 vs. 8,00, Antibiotikakosten USD 48,06 vs. USD 193,23 (−75 %). Stationäre Liegedauer kürzer in Apothekergruppe. Keine Unterschiede in Infektionsergebnissen nach Matching.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43228403",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Pendleton KM et al.",
+  "pubdate": "21.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1136/bmjopen-2026-125589",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, aber Befund zur Lücke zwischen Bewusstsein und Symptomerkennung relevant für deutsches Sepsis-Screening",
+  "title": "Sepsis-Bewusstsein in USA 2010–2025 von 33 % auf 75 % gestiegen – Symptomerkennung aber weiter unter 20 %",
+  "sum": "Retrospektive Analyse von 33.027 jährlichen Querschnittsumfragen der Sepsis Alliance zwischen 2010 und 2025 in der US-Bevölkerung zu Vertrautheit mit dem Begriff Sepsis und Symptomerkennung.",
+  "result": "Öffentliche Vertrautheit mit dem Begriff Sepsis stieg von 33 % (2010) auf 75,3 % (2025). Anstieg über alle Gruppen: Männer 26 % → 70 %, Frauen 39 % → 80,4 %. Höhere Bildung assoziiert mit besserer Vertrautheit. Trotzdem konnten weniger als 20 % der Befragten alle vier abgefragten Sepsis-Symptome korrekt identifizieren. Es besteht eine Lücke zwischen Name Recognition und echtem Verständnis der Symptome.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "42986598",
+  "journal": "Infection",
+  "year": "2026",
+  "author": "Timmons P et al.",
+  "pubdate": "05.11.2026",
+  "added": "05.11.2026",
+  "doi": "10.1007/s15010-026-03043-y",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Großbritannien, vergleichbare Labordiagnostik und Behandlungssetting",
+  "title": "Streptococcus anginosus verursachte bakteriämie mit 18 % Sterblichkeit – Arten unterscheiden sich in Abszess-Bildung",
+  "sum": "Retrospektive fünfjährige Kohortenstudie (2020–2024) in Schottland, die klinische Merkmale, Infektionsquellen, Abszessbildung und Ergebnisse von Streptococcus anginosus-Gruppe-Bakteriämie analysierte und Arten verglich.",
+  "result": "180 Patienten mit klinisch signifikanter SAG-Bakteriämie (Jahresrate 3,0 pro 100.000); S. anginosus 56 %, S. constellatus 29 %, S. intermedius 15 %. Infektionsherd identifiziert in 138/180 (77 %), meist hepatobiliär. Abszesse in 71/180 (39 %), höchste Rate bei S. intermedius (67 %). Infektive Endokarditis in 6/180 (3 %, nur S. anginosus). 30-Tage-Mortalität 18 % (33/180). In 11 von 42 Patienten ohne erkanntem Infektionsherd wurde zuvor nicht diagnostizierte Malignität gefunden.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
   "pmid": "43226099",
   "journal": "J Antimicrob Chemother",
   "year": "2026",
