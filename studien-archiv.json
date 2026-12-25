@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43235929",
+  "journal": "J Assoc Physicians India",
+  "year": "2026",
+  "author": "Rajanna AH et al.",
+  "pubdate": "01.05.2026",
+  "added": "24.12.2026",
+  "doi": "10.59556/japi.74.1475",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Indien; Stewardship messbar wirksam; Liegedauer-Reduktion übertragbar",
+  "title": "Antibiotic-Stewardship-Programm senkte Liegedauer bei Pneumonie von 6,1 auf 4,9 Tage",
+  "sum": "Prospektive Interventionsstudie an 120 Patienten (60 vor, 60 nach) mit ambulant erworbener Pneumonie in zwei indischen Krankenhäusern zur Wirkung eines Antibiotic-Stewardship-Programms auf Leitlinien-Adhärenz und Deeskalation.",
+  "result": "Nach Stewardship-Intervention adhärierten 75 % der Patienten zu Leitlinien und folgten Deeskalationsprotokollen (statistisch signifikant). Mittlere Liegedauer sank von 6,1 auf 4,9 Tage. Deeskalationsrate und optimierte Antibiotika-Auswahl verbessert, empirische Behandlungsdauer erheblich reduziert.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235313",
+  "journal": "BMC Infect Dis",
+  "year": "2026",
+  "author": "Shahdev C",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12879-026-14562-2",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "USA; Ungleichheit als vermeidbare Schadensursache; übertragbar als Screening-Frage, nicht als Haftungssystem",
+  "title": "Soziale Ungleichheit als Risikofaktor für nosokomiale Infektionen in Nordamerika",
+  "sum": "Systematischer Review von 21 US-Studien (2014–2024) zur Assoziation zwischen sozialen Determinanten der Gesundheit und Häufigkeit, Schweregrad und Ausgang nosokomialer Infektionen (HAI).",
+  "result": "Medicaid-Versicherung stark assoziiert mit erhöhter CDI- und SSI-Last; Einwohner in armen Vierteln mit höheren pädiatrischen CLABSI-Raten; höhere MRSA-Odds in Bereichen größerer Deprivation. Schwarze Patienten zeigen höheres MRSA-Risiko und postoperative Morbidität. Soziale Determinanten konsistent mit Unterschieden in HAI-Inzidenz, Wiederaufnahme und Mortalität assoziiert.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235293",
+  "journal": "BMC Infect Dis",
+  "year": "2026",
+  "author": "Dumic I et al.",
+  "pubdate": "14.11.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12879-026-14788-0",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "USA; Risikoschichtung und Outcomemessung in Homecare-Modellen",
+  "title": "Bakteriämie bei Pyelonephritis im Homecare-Programm: Risiko vorhersagbar, Outcomes sicher",
+  "sum": "Retrospektive multizentrische Studie an 221 Patienten mit akuter Pyelonephritis in US-Homecare-Programmen (3 Regionen, Juli 2020–Januar 2026) zu Häufigkeit, Risikofaktoren und Outcomes von Bakteriämie.",
+  "result": "Bakteriämie bei 28,5 % (n=63). Hämodialyse (aOR 6,11; 95%-KI 1,79–24,95; p=0,006) und Sepsis (aOR 3,42; 95%-KI 1,66–7,14; p<0,001) stärkste Prädiktoren. Längere Gesamtliegedauer bei Bakteriämie; keine Todesfälle in beiden Gruppen. Deeskalation häufiger (72,2 %) als Eskalation. Homecare auch für Patienten mit Bakteriämie sicher bei sorgfältiger Auswahl.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43219826",
+  "journal": "Scand J Med Sci Sports",
+  "year": "2026",
+  "author": "Kåshagen IG et al.",
+  "pubdate": "Dez. 2026",
+  "added": "21.12.2026",
+  "doi": "10.1111/sms.70418",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Norwegen; strukturierte Prävention vermeidbarer Schäden messbar wirksam",
+  "title": "Strukturiertes Risk-Management senkte Gesundheitsprobleme in Frauenfußball um 30 Prozent",
+  "sum": "Zweisaisonale Interventionsstudie bei 10 norwegischen Frauenfußball-Teams zur Wirkung eines Risk-Management-Rahmens auf nosokomiale und sporttypische Gesundheitsprobleme; Teams implementierten 216 Präventionsmaßnahmen.",
+  "result": "Gesamtinzidenz von Gesundheitsproblemen 30 % niedriger in der Interventionssaison 2024 versus Baseline 2023 (12,2 vs. 17,4 pro 1000 h Exposition; IRR 0,70, 95%-KI 0,59–0,83; p < 0,01). Signifikante Reduktion bei Problemen mit 0–7 Tagen Ausfallzeit; Gesamtlast unverändert.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43198208",
+  "journal": "Health Policy",
+  "year": "2026",
+  "author": "Tawse J et al.",
+  "pubdate": "09.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1016/j.healthpol.2026.105860",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "England; qualitative Expertenmethode; Melde- und Lernkultur ähnlich Deutschland bei unterschiedlichem Haftungsrecht",
+  "title": "Unterstützung von Hausärzten nach Patientensicherheitsfällen: Expertenkonsens zu angemessenen Maßnahmen",
+  "sum": "Qualitative Studie mit Expertenkonsens (RAND/UCLA-Methode) zur Identifikation von 19 angemessenen und umsetzbaren Unterstützungsmaßnahmen für Hausärzte nach unerwünschten Ereignissen in England.",
+  "result": "19 von 30 Kandidaten-Empfehlungen wurden als angemessen und umsetzbar bewertet. Wichtig sind informelle zeitnahe Check-ins, Unterstützung durch vertraute Kolleg:innen, klare Kommunikation über Incident-Prozesse und psychologisch sichere, nicht-blaming Reaktionen. Maßnahmen mit zusätzlichem Personalbedarf, geschützter Zeit oder zusätzlichem Training wurden als weniger umsetzbar eingestuft.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43109786",
+  "journal": "Res Social Adm Pharm",
+  "year": "2026",
+  "author": "Bisgaard Klemmensen C et al.",
+  "pubdate": "17.10.2026",
+  "added": "30.11.2026",
+  "doi": "10.1016/j.sapharm.2026.10.149",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Dänemark; Medikationssicherheit durch Kommunikation; Apothekenprozesse vergleichbar",
+  "title": "Apothekenmitarbeiter unterbrechend Patientenbericht über Nebenwirkungen – Mehrmodal-Analyse zeigt Kommunikationsfehler",
+  "sum": "Videobasierte multimodale Interaktionsanalyse von 24 Apotheken-Patienten-Gesprächen in Dänemark über Nebenwirkungen von Angst- und Depressionsmitteln zur Identifikation von Missverständnissen in der Troubles-telling-Phase.",
+  "result": "Apothekenpersonal zeigte Ansätze, Patientenberichte zu eröffnen, unterbrach aber häufig Erzählungen bei wahrgenommenen schwierigen Sequenzen; Gestiken und themenfremde Fragen vermieden Troubles-telling. Wechsel zur Advisor-Rolle statt Troubles-Recipient führte zur Verweigerung weiterer Zusammenarbeit durch Patienten.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43233226",
   "journal": "PLoS One",
   "year": "2026",
