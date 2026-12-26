@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43235287",
+  "journal": "BMC Infect Dis",
+  "year": "2026",
+  "author": "Liu J et al.",
+  "pubdate": "01.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12879-026-14523-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber Verfahren der Pathogenerkennung als Stewardship-Instrument universal anwendbar.",
+  "title": "Schnellere Erregererkennung durch digitale PCR reduzierte Antibiotikakosten bei Fieber und Leukopenie",
+  "sum": "Retrospektive Kohortenstudie bei 253 Blutproben von Patienten mit Hämatologischen Erkrankungen und Fieber: Digitale PCR (ddPCR) zeigte höhere Nachweisraten als Blutkultur und andere Verfahren für nosokomiale Infektionen.",
+  "result": "ddPCR erreichte AUC von 0,796 (95%-KI 0,703–0,889) zur Erkennung von Sepsis und war signifikant überlegen gegenüber CRP (p=0,011) und Interferon (p=0,001). Patienten, deren Antibiotika nach ddPCR angepasst wurden, hatten niedrigere Antibiotikaausgaben, besonders bei hämatologischen Malignomen (p=0,020).",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235192",
+  "journal": "Ann Clin Microbiol Antimicrob",
+  "year": "2026",
+  "author": "Sawalha R et al.",
+  "pubdate": "06.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12941-026-00884-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Konfliktregion mit limitierten Ressourcen; Ergebnis widerlegt pauschale 1h-Ziele ohne lokale Ressourcenoptimierung.",
+  "title": "Frühe Antibiotika bei Sepsis in Konfliktregion: Sterblichkeit durch Schweregrad geprägt, nicht durch Timing",
+  "sum": "Retrospektive Kohortenstudie bei 297 ICU-Patienten mit Sepsis in zwei Krankenhäusern der Westbank (2023–2025): Frühe Antibiotika-Gabe (≤1h, 1–3h, >3h) versus In-Hospital-Mortalität und Faktoren für verzögerte Gabe.",
+  "result": "Sterblichkeit 71,4%. Antibiotika ≤1h in 44,8%, 1–3h in 35,7%, >3h in 19,5% verabreicht. Frühe Antibiotikagabe war NICHT mit verbessertem Überleben assoziiert (aOR ≤1h: 0,68, 95%-KI 0,38–1,22; ≤3h: 0,73, 95%-KI 0,36–1,48). Sepsis-Schock und Komorbiditätenzahl waren unabhängige Mortalitäts-Prädiktoren.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43196810",
+  "journal": "Cancer Rep (Hoboken)",
+  "year": "2026",
+  "author": "Syrimi E et al.",
+  "pubdate": "Dez. 2026",
+  "added": "16.12.2026",
+  "doi": "10.1002/cnr2.70802",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Großbritannien, aber Prävention therapieinduzierter Kardiomyopathie international evidenzbasiert.",
+  "title": "Dexrazoxane bei Kindern unter Anthrazyklin-Chemotherapie senkte Kardiotoxizität um 70%",
+  "sum": "Retrospektive multizentrische Audit von 293 pädiatrischen Patienten in Großbritannien (2022): Einhaltung nationaler Leitlinien für Dexrazoxane-Einsatz (Kardioprotektivum) bei geplanter Doxorubicin-Äquivalentdosis ≥300 mg/m².",
+  "result": "89% der Patienten mit geplanter Dosis ≥300 mg/m² erhielten Dexrazoxane mit allen Zyklen; dies war mit signifikant niedrigerem Kardiotoxizitätsrisiko assoziiert (OR 0,30, 95%-KI 0,13–0,71). Von 259 Patienten mit Echokardiogrammen zeigten 27% signifikante Veränderungen vom Ausgangswert.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43164123",
+  "journal": "Disaster Med Public Health Prep",
+  "year": "2026",
+  "author": "Jones N et al.",
+  "pubdate": "10.12.2026",
+  "added": "10.12.2026",
+  "doi": "10.1017/dmp.2026.10505",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "England; Erkenntnisse zur Datenintegration in Krisenstäben gelten für deutsche Gesundheitsämter und Landesbehörden.",
+  "title": "Datennutzung in Gesundheitskrisen: Mangelnde Synthese und Datenlast hemmen Entscheidungen",
+  "sum": "Qualitative Studie mit Interviews und Fokusgruppen (n=19 Incident Directors) zum Einsatz von Überwachungsdaten im UK-Krisenmanagement: Herausforderungen bei Datensynthese, Interpretation und Entscheidungsunterstützung.",
+  "result": "Vier Themenschwerpunkte identifiziert: (1) Datenmenge – große Mengen aus multiplen Quellen erschweren Interpretation; (2) Synthese – diverse Datenquellen lassen sich schwer zu kohärenten Narrativen integrieren; (3) Qualitative/Baseline-Daten – mehr Integration gewünscht, um Communities und betroffene Bevölkerung abzubilden; (4) Strukturelle Faktoren – Klärung der ID-Rolle (Generalist vs. Spezialist), Workload-Management und Lernfähigkeit nötig.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43003081",
+  "journal": "Vox Sang",
+  "year": "2026",
+  "author": "La Raja M et al.",
+  "pubdate": "09.11.2026",
+  "added": "09.11.2026",
+  "doi": "10.1111/vox.70389",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "EDQM-Standard (Deutschland, Österreich, Schweiz ähnlich); Risiko extrem niedrig, Prävention durch nationale Screening-Leitlinien nachgewiesen wirksam.",
+  "title": "Transfusions-Malaria in Europa: 18 bestätigte Fälle seit 2005, seit 2012 null Fälle unter EDQM-Leitlinien",
+  "sum": "Systematische Übersicht aller bestätigten Transfusions-Malaria-Fälle in Europa und Nordamerika 2005–2024: Residuales Risiko, Wirksamkeit von Spendenselektion, Screening und Testverfahren.",
+  "result": "18 bestätigte Fälle: 11 Plasmodium falciparum (3 Todesfälle), 6 P. malariae, 1 P. ovale. 16 Fälle bezogen sich auf Spender aus oder lange in Malaria-Endemiegebieten; 2 bei Kurzzeittravelern. Seit 2012 kein P.-falciparum-Fall in Europa nach korrekter Umsetzung der EDQM-Richtlinien (Deferral und Immuntest).",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "42981762",
+  "journal": "Mol Genet Metab",
+  "year": "2026",
+  "author": "Mendelsohn DH et al.",
+  "pubdate": "31.10.2026",
+  "added": "04.11.2026",
+  "doi": "10.1016/j.ymgme.2026.110303",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Deutschland (DACH), ambulante und stationäre Versorgung; algorithmischer Ansatz zur Vermeidung unnötiger Therapieabbrüche.",
+  "title": "Infusionsreaktionen bei Pompe-Enzymaustauschtherapie: Managementalgorithmus stellt sichere Fortsetzung dar",
+  "sum": "Systematische Übersicht (PRISMA 2020) von 41 Berichten zu Infusionsreaktionen (einschließlich Anaphylaxie) bei Enzymaustauschtherapie in Morbus Pompe: Praktische Managementstrategien, Vormedikation, Desensibilisierung und lokale Infusion.",
+  "result": "Reaktionen reichten von mild bis schwer (Anaphylaxie). Französisches Register: 9 rechallengierte Patienten alle erfolgreich mit Vormedikation, modifizierten Infusionsregimen oder Desensibilisierung. Desensibilisierung oder individualisierte Fortsetzungsstrategien bei Hochrisiko-Patienten von Fall-Berichten gestützt. Anti-rhGAA-IgG-Titer assoziiert mit IAR-Risiko, aber klinische Signifikanz begrenzt – nicht mit IgE-Allergie gleichzusetzen.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
   "pmid": "43235929",
   "journal": "J Assoc Physicians India",
   "year": "2026",
