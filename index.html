@@ -2225,9 +2225,9 @@
            Wortlaut vom Herausgeber festgelegt (24.10.2026); er muss gleich
            lauten wie auf „Über die Knowledge-Hubs" und „Themen & Quellen". -->
       <div class="studies-ki"><span class="ki-pille">Von KI ausgewählt und zusammengefasst</span></div>
-      <div class="studies-claim">Patientensicherheit — mit Bezug zu Deutschland ausgewählt</div>
+      <div class="studies-claim">Patientensicherheit, mit Bezug zu Deutschland ausgewählt</div>
       <div class="studies-status" id="studiesStatus" hidden></div>
-      <div class="studies-hint">Bei den Suchergebnissen handelt es sich um eine Momentaufnahme, um keinen Live-Feed. Die Liste wird jeden Morgen um 6 Uhr automatisch aus PubMed geholt, auf Deutsch zusammengefasst und neu veröffentlicht. Bringt PubMed an einem Tag nichts Neues — an Wochenenden häufig —, bleiben die zuletzt gefundenen Studien aktuell, bis neue hinzukommen. Gesucht wird nach Arbeiten zu vermeidbaren Schäden in der Versorgung: Behandlungs- und Medikationsfehler, Krankenhausinfektionen, Sepsis. Ausgewählt wird nach Übertragbarkeit auf Deutschland: Ob eine Massnahme hier ankommt, entscheidet nicht ihre Wirksamkeit allein, sondern wer meldet, wer prüft und wer haftet.</div>
+      <div class="studies-hint">Bei den Suchergebnissen handelt es sich um eine Momentaufnahme, um keinen Live-Feed. Die Liste wird jeden Morgen um 6 Uhr automatisch aus PubMed geholt, auf Deutsch zusammengefasst und neu veröffentlicht. Bringt PubMed an einem Tag nichts Neues, an Wochenenden häufig, bleiben die zuletzt gefundenen Studien aktuell, bis neue hinzukommen. Gesucht wird nach Arbeiten zu vermeidbaren Schäden in der Versorgung: Behandlungs- und Medikationsfehler, Krankenhausinfektionen, Sepsis. Ausgewählt wird nach Übertragbarkeit auf Deutschland: Ob eine Massnahme hier ankommt, entscheidet nicht ihre Wirksamkeit allein, sondern wer meldet, wer prüft und wer haftet.</div>
       <div class="studies-sub">Datenbank: <b>PubMed</b>, nach Datum sortiert · jede Studie mit deutscher Zusammenfassung · Zuletzt aktualisiert: <b id="snapDate">Momentaufnahme</b></div>
       <div class="dl-row">
         <span class="dl-label">Download:</span>
@@ -2286,7 +2286,7 @@
          Double-Opt-in und Einwilligung verwaltet werden. -->
     <div class="nl">
       <div class="nl-title">Studien-Newsletter</div>
-      <p class="nl-text">Diese Studienauswahl kommt auf Wunsch jeden Morgen per E-Mail — mit deutschen Zusammenfassungen und den Ergebniszahlen, dazu Word- und Excel-Download. Kostenfrei, jederzeit kündbar.</p>
+      <p class="nl-text">Diese Studienauswahl kommt auf Wunsch jeden Morgen per E-Mail, mit deutschen Zusammenfassungen und den Ergebniszahlen, dazu Word- und Excel-Download. Kostenfrei, jederzeit kündbar.</p>
       <a class="nl-btn" id="nlLink" href="newsletter.html">Newsletter abonnieren</a>
       <span class="nl-host">Kostenfrei, mit Bestätigung per E-Mail, jederzeit kündbar.</span>
     </div>
@@ -2326,13 +2326,13 @@ const CATS = [
   {id:"biblio", h:190, num:"02", name:"Bibliografische Datenbanken (international)"},
   {id:"evidenz", h:210, num:"03", name:"Systematische Reviews & Evidenzsynthesen"},
   {id:"sicherheit", h:8, num:"04", name:"Meldesysteme & Patientensicherheit",
-   hinweis:"Diese Quellen liefern keine Studien, sondern gemeldete Fälle und die Empfehlungen, die daraus entstanden sind. Wer wissen will, was tatsächlich schiefgeht — und was andere daraus gemacht haben —, sucht hier zuerst."},
+   hinweis:"Diese Quellen liefern keine Studien, sondern gemeldete Fälle und die Empfehlungen, die daraus entstanden sind. Wer wissen will, was tatsächlich schiefgeht, und was andere daraus gemacht haben , sucht hier zuerst."},
   {id:"hygiene", h:185, num:"05", name:"Infektionsschutz, Antibiotika & Sepsis",
    hinweis:"Referenz- und Surveillance-Daten: Wie häufig sind Wundinfektionen auf vergleichbaren Stationen, wie viel Antibiotika verbraucht ein Haus, welche Resistenzen kommen in der Region vor. Ohne diese Bezugsgrössen lässt sich keine eigene Zahl einordnen."},
   {id:"qualitaet", h:45, num:"06", name:"Qualitätssicherung & Kennzahlen",
-   hinweis:"Was gemessen wird, steht in Indikatoren und Bundesauswertungen — was international vergleichbar ist, in den Sicherheitsindikatoren der OECD."},
+   hinweis:"Was gemessen wird, steht in Indikatoren und Bundesauswertungen, was international vergleichbar ist, in den Sicherheitsindikatoren der OECD."},
   {id:"recht", h:280, num:"07", name:"Behandlungsfehler, Haftung & Patientenrechte",
-   hinweis:"Der deutsche Sonderweg: zwei Fehlerstatistiken — die Gutachterkommissionen der Ärztekammern und der Medizinische Dienst —, die Beweislastregeln des Patientenrechtegesetzes und die Rechtsprechung dazu."},
+   hinweis:"Der deutsche Sonderweg: zwei Fehlerstatistiken, die Gutachterkommissionen der Ärztekammern und der Medizinische Dienst , die Beweislastregeln des Patientenrechtegesetzes und die Rechtsprechung dazu."},
   {id:"policy", h:338, num:"08", name:"Institutionen & Gesundheitspolitik (international)"},
   {id:"openaccess", h:150, num:"09", name:"Open Access & Discovery"},
   {id:"register", h:212, num:"10", name:"Studienregister & Preprints"},
@@ -2344,8 +2344,8 @@ const CATS = [
 // === DB-BLOCK-START (themenspezifisch) ===
 const DB = [
   // 01 — Deutschsprachig: Patientensicherheit
-  {c:"deutsch", n:"Monitor Versorgungsforschung", de:1, d:"Deutsche Fachzeitschrift für Politik, Praxis & Forschung der Versorgung — durchsuchbares Facharchiv.", t:"live", u:"https://www.monitor-versorgungsforschung.de/?s=%s&utm_source=safety-hub&utm_medium=referral&utm_campaign=safety-portal", b:0},
-  {c:"deutsch", n:"LIVIVO (ZB MED)", de:1, d:"Größtes deutschsprachiges Suchportal der Lebenswissenschaften — Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.livivo.de/"},
+  {c:"deutsch", n:"Monitor Versorgungsforschung", de:1, d:"Deutsche Fachzeitschrift für Politik, Praxis & Forschung der Versorgung, durchsuchbares Facharchiv.", t:"live", u:"https://www.monitor-versorgungsforschung.de/?s=%s&utm_source=safety-hub&utm_medium=referral&utm_campaign=safety-portal", b:0},
+  {c:"deutsch", n:"LIVIVO (ZB MED)", de:1, d:"Größtes deutschsprachiges Suchportal der Lebenswissenschaften. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.livivo.de/"},
   {c:"deutsch", n:"German Medical Science (GMS)", de:1, d:"Open-Access-Portal deutscher medizinischer Fachgesellschaften (AWMF/ZB MED).", t:"portal", u:"https://www.egms.de/"},
   {c:"deutsch", n:"Deutsches Ärzteblatt", de:1, d:"Fachartikel mit deutschen Versorgungsdaten, dazu die jährliche Berichterstattung zur Behandlungsfehlerstatistik.", t:"live", u:"https://www.aerzteblatt.de/search?q=%s"},
   {c:"deutsch", n:"AWMF Leitlinienregister", de:1, d:"Die Leitlinien der Fachgesellschaften, darunter Sepsis, Hygiene und perioperative Sicherheit.", t:"portal", u:"https://register.awmf.org/de/leitlinien/aktuelle-leitlinien"},
@@ -2354,7 +2354,7 @@ const DB = [
   {c:"deutsch", n:"BfArM", de:1, d:"Risikoinformationen zu Arzneimitteln und Medizinprodukten, Rote-Hand-Briefe und Rückrufe.", t:"live", u:"https://www.bfarm.de/SiteGlobals/Forms/Suche/Servicesuche_Formular.html?templateQueryString=%s"},
   {c:"deutsch", n:"Arzneimittelkommission der deutschen Ärzteschaft", de:1, d:"Meldungen zu unerwünschten Arzneimittelwirkungen und Empfehlungen zur Arzneimitteltherapiesicherheit.", t:"portal", u:"https://www.akdae.de/"},
   {c:"deutsch", n:"DIVI", de:1, d:"Fachgesellschaft der Intensiv- und Notfallmedizin: Empfehlungen, Register und Personalvorgaben.", t:"portal", u:"https://www.divi.de/"},
-  {c:"deutsch", n:"Gesundheitsinformation.de (IQWiG)", de:1, d:"Evidenzbasierte Patienteninformation des IQWiG und von Cochrane Deutschland – Krankheitsbilder, Behandlungen, Vorsorge, jeweils mit der Studienlage dahinter. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.gesundheitsinformation.de/"},
+  {c:"deutsch", n:"Gesundheitsinformation.de (IQWiG)", de:1, d:"Evidenzbasierte Patienteninformation des IQWiG und von Cochrane Deutschland. Krankheitsbilder, Behandlungen, Vorsorge, jeweils mit der Studienlage dahinter. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.gesundheitsinformation.de/"},
 
   // 02 — Bibliografische Datenbanken (international)
   {c:"biblio", n:"PubMed / MEDLINE", d:"Die zentrale biomedizinische Datenbank der US-Nationalbibliothek (NLM). >37 Mio. Nachweise.", t:"live", u:"https://pubmed.ncbi.nlm.nih.gov/?term=%s", b:1},
@@ -2367,7 +2367,7 @@ const DB = [
   {c:"biblio", n:"APA PsycInfo", d:"Psychologie, psychische Gesundheit & Verhaltenswissenschaften.", t:"lic", u:"https://www.apa.org/pubs/databases/psycinfo"},
 
   // 03 — Systematische Reviews & Evidenzsynthesen
-  {c:"evidenz", n:"Cochrane Library", d:"Systematische Reviews & kontrollierte Studien — Goldstandard der Evidenzsynthese.", t:"live", u:"https://www.cochranelibrary.com/search?q=%s"},
+  {c:"evidenz", n:"Cochrane Library", d:"Systematische Reviews & kontrollierte Studien, Goldstandard der Evidenzsynthese.", t:"live", u:"https://www.cochranelibrary.com/search?q=%s"},
   {c:"evidenz", n:"Epistemonikos", d:"Datenbank systematischer Reviews und ihrer eingeschlossenen Studien.", t:"live", u:"https://www.epistemonikos.org/en/search?q=%s"},
   {c:"evidenz", n:"Trip Database", d:"Klinische Suchmaschine für evidenzbasierte Antworten & Leitlinien.", t:"live", u:"https://www.tripdatabase.com/search?criteria=%s"},
   {c:"evidenz", n:"PROSPERO", d:"Internationales Register geplanter systematischer Reviews (CRD, York).", t:"portal", u:"https://www.crd.york.ac.uk/prospero/"},
@@ -2375,71 +2375,71 @@ const DB = [
 
   // 04 — Meldesysteme & Patientensicherheit
   {c:"sicherheit", n:"Aktionsbündnis Patientensicherheit (APS)", de:1, d:"Der deutsche Dachverband: Handlungsempfehlungen, Weißbücher und die Materialien zum internen Risikomanagement.", t:"live", u:"https://www.aps-ev.de/?s=%s"},
-  {c:"sicherheit", n:"CIRSmedical (ÄZQ)", de:1, d:"Das Berichts- und Lernsystem von Bundesärztekammer und KBV — anonym gemeldete Beinahe-Schäden mit Fachkommentar.", t:"portal", u:"https://www.cirsmedical.de/"},
+  {c:"sicherheit", n:"CIRSmedical (ÄZQ)", de:1, d:"Das Berichts- und Lernsystem von Bundesärztekammer und KBV, anonym gemeldete Beinahe-Schäden mit Fachkommentar.", t:"portal", u:"https://www.cirsmedical.de/"},
   {c:"sicherheit", n:"Krankenhaus-CIRS-Netz Deutschland", de:1, d:"Fälle aus dem Krankenhausalltag, ausgewertet von einem Expertengremium; Grundlage vieler Handlungsempfehlungen.", t:"portal", u:"https://www.kh-cirs.de/"},
-  {c:"sicherheit", n:"WHO — Patient Safety", d:"Der Global Patient Safety Action Plan und die WHO-Leitlinien, an denen sich nationale Programme ausrichten.", t:"portal", u:"https://www.who.int/teams/integrated-health-services/patient-safety"},
-  {c:"sicherheit", n:"AHRQ PSNet", d:"Die grösste kuratierte Sammlung zur Patientensicherheit — Fälle, Übersichten und Literaturhinweise. Automatisierte Abrufe sperrt die Seite; Begriff nach dem Öffnen eingeben.", t:"portal", u:"https://psnet.ahrq.gov/"},
+  {c:"sicherheit", n:"WHO, Patient Safety", d:"Der Global Patient Safety Action Plan und die WHO-Leitlinien, an denen sich nationale Programme ausrichten.", t:"portal", u:"https://www.who.int/teams/integrated-health-services/patient-safety"},
+  {c:"sicherheit", n:"AHRQ PSNet", d:"Die grösste kuratierte Sammlung zur Patientensicherheit, Fälle, Übersichten und Literaturhinweise. Automatisierte Abrufe sperrt die Seite; Begriff nach dem Öffnen eingeben.", t:"portal", u:"https://psnet.ahrq.gov/"},
   {c:"sicherheit", n:"AHRQ", d:"US-Agentur für Versorgungsforschung: Toolkits, Qualitätsindikatoren und die Erhebungen zur Sicherheitskultur.", t:"portal", u:"https://www.ahrq.gov/"},
   {c:"sicherheit", n:"Institute for Healthcare Improvement (IHI)", d:"Verbesserungsmethodik aus der Praxis: Bundles, Kampagnen und Vorlagen für Verbesserungsprojekte.", t:"portal", u:"https://www.ihi.org/"},
   {c:"sicherheit", n:"ISMP", d:"Spezialisiert auf Medikationsfehler: Warnlisten, verwechselbare Präparatenamen, Empfehlungen für Hochrisikoarzneimittel.", t:"portal", u:"https://www.ismp.org/"},
   {c:"sicherheit", n:"ECRI", d:"Jährliche Rangliste der grössten Technologie- und Versorgungsrisiken, dazu Medizinproduktebewertungen.", t:"portal", u:"https://www.ecri.org/"},
   {c:"sicherheit", n:"The Joint Commission", d:"US-Akkreditierer: Sentinel-Event-Datenbank, National Patient Safety Goals und die Alerts zu einzelnen Risiken.", t:"portal", u:"https://www.jointcommission.org/"},
-  {c:"sicherheit", n:"NHS England — Patient Safety", d:"Das nationale Meldesystem LFPSE, das Patient Safety Incident Response Framework und die englischen Sicherheitsstandards.", t:"portal", u:"https://www.england.nhs.uk/patient-safety/"},
+  {c:"sicherheit", n:"NHS England, Patient Safety", d:"Das nationale Meldesystem LFPSE, das Patient Safety Incident Response Framework und die englischen Sicherheitsstandards.", t:"portal", u:"https://www.england.nhs.uk/patient-safety/"},
 
   // 05 — Infektionsschutz, Antibiotika & Sepsis
   {c:"hygiene", n:"NRZ für Surveillance nosokomialer Infektionen", de:1, d:"Das KISS-System: Referenzdaten zu Wundinfektionen, Katheterinfektionen und beatmungsassoziierter Pneumonie, nach Stationstyp.", t:"portal", u:"https://www.nrz-hygiene.de/"},
-  {c:"hygiene", n:"ARS — Antibiotika-Resistenz-Surveillance", de:1, d:"Bundesweite Resistenzdaten des RKI, nach Erreger, Material und Region auswertbar.", t:"portal", u:"https://ars.rki.de/"},
-  {c:"hygiene", n:"AVS — Antibiotika-Verbrauchs-Surveillance", de:1, d:"Verbrauchsdichten deutscher Krankenhäuser — die Bezugsgrösse für jedes Stewardship-Programm.", t:"portal", u:"https://avs.rki.de/"},
+  {c:"hygiene", n:"ARS, Antibiotika-Resistenz-Surveillance", de:1, d:"Bundesweite Resistenzdaten des RKI, nach Erreger, Material und Region auswertbar.", t:"portal", u:"https://ars.rki.de/"},
+  {c:"hygiene", n:"AVS, Antibiotika-Verbrauchs-Surveillance", de:1, d:"Verbrauchsdichten deutscher Krankenhäuser, die Bezugsgrösse für jedes Stewardship-Programm.", t:"portal", u:"https://avs.rki.de/"},
   {c:"hygiene", n:"Aktion Saubere Hände", de:1, d:"Die nationale Kampagne zur Händedesinfektion, mit Referenzdaten zum Verbrauch von Händedesinfektionsmittel.", t:"portal", u:"https://www.aktion-sauberehaende.de/"},
   {c:"hygiene", n:"ECDC", d:"Europäische Punkt-Prävalenzerhebungen zu Krankenhausinfektionen und die EARS-Net-Resistenzdaten.", t:"live", u:"https://www.ecdc.europa.eu/en/search?s=%s"},
-  {c:"hygiene", n:"CDC — NHSN", d:"Das US-Surveillance-System für Krankenhausinfektionen; Definitionen und Referenzwerte, die international zitiert werden.", t:"portal", u:"https://www.cdc.gov/nhsn/"},
-  {c:"hygiene", n:"WHO GLASS", d:"Globales Überwachungssystem für Antibiotikaresistenzen — Länderdaten und Berichte.", t:"portal", u:"https://www.who.int/initiatives/glass"},
+  {c:"hygiene", n:"CDC, NHSN", d:"Das US-Surveillance-System für Krankenhausinfektionen; Definitionen und Referenzwerte, die international zitiert werden.", t:"portal", u:"https://www.cdc.gov/nhsn/"},
+  {c:"hygiene", n:"WHO GLASS", d:"Globales Überwachungssystem für Antibiotikaresistenzen, Länderdaten und Berichte.", t:"portal", u:"https://www.who.int/initiatives/glass"},
   {c:"hygiene", n:"Deutsche Sepsis-Gesellschaft", de:1, d:"Fachgesellschaft mit Leitlinie, Qualitätsindikatoren und Material zur Sepsis-Früherkennung.", t:"live", u:"https://www.sepsis-gesellschaft.de/?s=%s"},
   {c:"hygiene", n:"Surviving Sepsis Campaign", d:"Die international massgebliche Sepsis-Leitlinie samt Behandlungsbündeln.", t:"portal", u:"https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021"},
   {c:"hygiene", n:"Global Sepsis Alliance", d:"Weltweite Kampagne mit Länderberichten, Aktionsplänen und der WHO-Resolution zur Sepsis.", t:"portal", u:"https://www.global-sepsis-alliance.org/"},
 
   // 06 — Qualitätssicherung & Kennzahlen
   {c:"qualitaet", n:"IQTIG", de:1, d:"Das Institut hinter der gesetzlichen Qualitätssicherung: Indikatoren, Bundesauswertungen und die Berichte zur Qualitätsförderung.", t:"live", u:"https://www.iqtig.org/suche/?tx_iqtigsearch_search%5BsearchTerm%5D=%s"},
-  {c:"qualitaet", n:"OECD — Patient Safety Indicators", d:"Der internationale Vergleich: Sicherheitsindikatoren aus Abrechnungsdaten, nach Ländern.", t:"portal", u:"https://www.oecd.org/en/topics/sub-issues/patient-safety.html"},
-  {c:"qualitaet", n:"Cochrane EPOC", d:"Die Cochrane-Gruppe für Versorgungsinterventionen — dort liegen die Übersichten zu Fehlervermeidung und Verhaltensänderung.", t:"portal", u:"https://epoc.cochrane.org/"},
+  {c:"qualitaet", n:"OECD, Patient Safety Indicators", d:"Der internationale Vergleich: Sicherheitsindikatoren aus Abrechnungsdaten, nach Ländern.", t:"portal", u:"https://www.oecd.org/en/topics/sub-issues/patient-safety.html"},
+  {c:"qualitaet", n:"Cochrane EPOC", d:"Die Cochrane-Gruppe für Versorgungsinterventionen, dort liegen die Übersichten zu Fehlervermeidung und Verhaltensänderung.", t:"portal", u:"https://epoc.cochrane.org/"},
   {c:"qualitaet", n:"BMJ Quality & Safety", d:"Die Leitzeitschrift des Feldes, im Volltext durchsuchbar.", t:"live", u:"https://qualitysafety.bmj.com/search/%s"},
   {c:"qualitaet", n:"Journal of Patient Safety", d:"Zweite Fachzeitschrift des Feldes, stärker auf Meldesysteme und Haftung ausgerichtet.", t:"portal", u:"https://journals.lww.com/journalpatientsafety/pages/default.aspx"},
 
   // 07 — Behandlungsfehler, Haftung & Patientenrechte
-  {c:"recht", n:"Bundesärztekammer", de:1, d:"Die Statistik der Gutachterkommissionen und Schlichtungsstellen — die belastbarste deutsche Zahlenreihe zu Behandlungsfehlern.", t:"live", u:"https://www.bundesaerztekammer.de/suche?q=%s"},
+  {c:"recht", n:"Bundesärztekammer", de:1, d:"Die Statistik der Gutachterkommissionen und Schlichtungsstellen, die belastbarste deutsche Zahlenreihe zu Behandlungsfehlern.", t:"live", u:"https://www.bundesaerztekammer.de/suche?q=%s"},
   {c:"recht", n:"Medizinischer Dienst Bund", de:1, d:"Die zweite grosse Fehlerstatistik: Begutachtungen für gesetzlich Versicherte, nach Fachgebiet und Vorwurf aufgeschlüsselt.", t:"portal", u:"https://www.md-bund.de/themen/patientensicherheit/behandlungsfehlergutachten-der-medizinischen-dienste.html"},
   {c:"recht", n:"dejure.org", de:1, d:"Gesetzestext und Rechtsprechung an einer Stelle: § 630h BGB zur Beweislast, § 66 SGB V zur Unterstützung durch die Kasse, dazu die BGH-Urteile zur Arzthaftung.", t:"live", u:"https://dejure.org/cgi-bin/suche?Suchenach=%s"},
-  {c:"recht", n:"Bundesgerichtshof", de:1, d:"Die Entscheidungsdatenbank des BGH — Arzthaftung im Volltext.", t:"portal", u:"https://www.bundesgerichtshof.de/DE/Entscheidungen/entscheidungen_node.html"},
+  {c:"recht", n:"Bundesgerichtshof", de:1, d:"Die Entscheidungsdatenbank des BGH, Arzthaftung im Volltext.", t:"portal", u:"https://www.bundesgerichtshof.de/DE/Entscheidungen/entscheidungen_node.html"},
   {c:"recht", n:"Patientenbeauftragter der Bundesregierung", de:1, d:"Patientenrechte, Härtefallfonds und die Debatte um ein Entschädigungssystem ohne Verschuldensnachweis.", t:"portal", u:"https://www.patientenbeauftragter.de/"},
 
   // 08 — Institutionen & Gesundheitspolitik (international)
-  {c:"policy", n:"WHO IRIS", d:"Institutionelles Repositorium der WHO — Volltexte aller Berichte und Leitlinien.", t:"live", u:"https://iris.who.int/discover?query=%s"},
+  {c:"policy", n:"WHO IRIS", d:"Institutionelles Repositorium der WHO, Volltexte aller Berichte und Leitlinien.", t:"live", u:"https://iris.who.int/discover?query=%s"},
 
   // 09 — Open Access & Discovery
   {c:"openaccess", n:"Google Scholar", d:"Breite Suchmaschine für wissenschaftliche Literatur inkl. grauer Literatur & Zitationen.", t:"live", u:"https://scholar.google.com/scholar?q=%s", b:1},
   {c:"openaccess", n:"Semantic Scholar", d:"Discovery mit Zitationskontext (Allen Institute).", t:"live", u:"https://www.semanticscholar.org/search?q=%s&sort=relevance"},
   {c:"openaccess", n:"OpenAlex", d:"Offener Katalog von >250 Mio. Werken, Autoren & Institutionen.", t:"live", u:"https://openalex.org/works?filter=default.search%3A%s", b:1},
-  {c:"openaccess", n:"BASE", d:"Bielefeld Academic Search Engine — >400 Mio. Dokumente aus Repositorien.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s"},
+  {c:"openaccess", n:"BASE", d:"Bielefeld Academic Search Engine, mehr als 400 Mio. Dokumente aus Repositorien.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s"},
   {c:"openaccess", n:"CORE", d:"Weltweit größte Sammlung offener Volltexte aus Repositorien.", t:"live", u:"https://core.ac.uk/search?q=%s"},
-  {c:"openaccess", n:"DOAJ", d:"Directory of Open Access Journals — qualitätsgeprüfte OA-Artikel.", t:"live", u:'https://doaj.org/search/articles?source=%7B%22query%22%3A%7B%22query_string%22%3A%7B%22query%22%3A%22%s%22%2C%22default_operator%22%3A%22AND%22%7D%7D%7D'},
+  {c:"openaccess", n:"DOAJ", d:"Directory of Open Access Journals, qualitätsgeprüfte OA-Artikel.", t:"live", u:'https://doaj.org/search/articles?source=%7B%22query%22%3A%7B%22query_string%22%3A%7B%22query%22%3A%22%s%22%2C%22default_operator%22%3A%22AND%22%7D%7D%7D'},
   {c:"openaccess", n:"The Lens", d:"Verknüpfte Suche über Publikationen und Patente.", t:"live", u:"https://www.lens.org/lens/search/scholar/list?q=%s"},
   {c:"openaccess", n:"Dimensions", d:"Publikationen, Förderung, Patente & klinische Studien vernetzt (Digital Science).", t:"live", u:"https://app.dimensions.ai/discover/publication?search_text=%s"},
   {c:"openaccess", n:"Zenodo", d:"Offenes Repositorium (CERN) für Artikel, Daten und Software.", t:"live", u:"https://zenodo.org/search?q=%s", b:1},
 
   // 10 — Studienregister & Preprints
   {c:"register", n:"ClinicalTrials.gov", d:"Weltweit größtes Register klinischer Studien (NLM).", t:"live", u:"https://clinicaltrials.gov/search?term=%s", b:1},
-  {c:"register", n:"DRKS", de:1, d:"Deutsches Register Klinischer Studien — Begriff nach Öffnen eingeben.", t:"portal", u:"https://drks.de/"},
+  {c:"register", n:"DRKS", de:1, d:"Deutsches Register Klinischer Studien. Begriff nach Öffnen eingeben.", t:"portal", u:"https://drks.de/"},
   {c:"register", n:"Health Study Hub (NFDI4Health)", de:1, d:"Verzeichnis deutscher Studien der klinischen, epidemiologischen und Public-Health-Forschung, getragen vom DFG-Konsortium NFDI4Health. Führt auch laufende und unveröffentlichte Studien sowie deren Material: Fragebögen, Datenwörterbücher, Codebücher und Verfahrensanweisungen. Deutsche Titel sind enthalten. Achtung: Ein Leerzeichen wirkt dort als OR, nicht als AND.", t:"live", u:"https://health-study-hub.de/search?q=%s", b:1},
-  {c:"register", n:"WHO ICTRP", d:"International Clinical Trials Registry Platform — Meta-Suche über alle Register.", t:"portal", u:"https://trialsearch.who.int/"},
+  {c:"register", n:"WHO ICTRP", d:"International Clinical Trials Registry Platform, Meta-Suche über alle Register.", t:"portal", u:"https://trialsearch.who.int/"},
   {c:"register", n:"medRxiv", d:"Preprint-Server für die medizinischen & Gesundheitswissenschaften.", t:"live", u:"https://www.medrxiv.org/search/%s", b:1},
-  {c:"register", n:"OSF", d:"Open Science Framework — Preprints, Daten, Code & Präregistrierungen.", t:"live", u:"https://osf.io/search/?q=%s"},
+  {c:"register", n:"OSF", d:"Open Science Framework, Preprints, Daten, Code & Präregistrierungen.", t:"live", u:"https://osf.io/search/?q=%s"},
 
   // 11 — Volltext beschaffen
   {c:"volltext", n:"Nationallizenzen (DFG)", de:1, d:"DFG-finanzierte Lizenzen für Zeitschriftenarchive und E-Books. Privatpersonen mit Wohnsitz in Deutschland können sich kostenlos registrieren.", t:"live", u:"https://www.nationallizenzen.de/@@search?SearchableText=%s", b:0},
-  {c:"volltext", n:"Unpaywall", d:"Findet legale Open-Access-Fassungen zu einer DOI — über 50 Mio. Volltexte. DOI nach dem Öffnen eingeben.", t:"portal", u:"https://unpaywall.org/"},
+  {c:"volltext", n:"Unpaywall", d:"Findet legale Open-Access-Fassungen zu einer DOI, über 50 Mio. Volltexte. DOI nach dem Öffnen eingeben.", t:"portal", u:"https://unpaywall.org/"},
   {c:"volltext", n:"Open Access Button", d:"Sucht frei zugängliche Fassungen und fordert sie bei Bedarf direkt beim Autor an. DOI oder Titel nach dem Öffnen eingeben.", t:"portal", u:"https://openaccessbutton.org/"},
-  {c:"volltext", n:"subito", de:1, d:"Direktlieferdienst wissenschaftlicher Bibliotheken — Aufsätze und Bücher kostenpflichtig, aber schnell und lizenzkonform.", t:"live", u:"https://search.subito-doc.de/vufind/Search/Results?lookfor=%s&type=AllFields", b:1},
-  {c:"volltext", n:"Fernleihe (K10plus)", de:1, d:"Verbundkatalog mit Bestandsnachweis: zeigt, welche Bibliothek den Titel führt — Bestellung über die eigene Bibliothek.", t:"live", u:"https://opac.k10plus.de/DB=2.299/CMD?ACT=SRCHA&IKT=1016&SRT=YOP&TRM=%s"},
+  {c:"volltext", n:"subito", de:1, d:"Direktlieferdienst wissenschaftlicher Bibliotheken. Aufsätze und Bücher kostenpflichtig, aber schnell und lizenzkonform.", t:"live", u:"https://search.subito-doc.de/vufind/Search/Results?lookfor=%s&type=AllFields", b:1},
+  {c:"volltext", n:"Fernleihe (K10plus)", de:1, d:"Verbundkatalog mit Bestandsnachweis: zeigt, welche Bibliothek den Titel führt. Bestellung über die eigene Bibliothek.", t:"live", u:"https://opac.k10plus.de/DB=2.299/CMD?ACT=SRCHA&IKT=1016&SRT=YOP&TRM=%s"},
 ];
 // === DB-BLOCK-ENDE ===
 
@@ -2683,7 +2683,7 @@ CATS.forEach(cat=>{
     a.innerHTML =
       '<div class="card-top"><span class="card-name">'+x.n+'</span><span class="card-kennz">'+badge+
     (x.b===1 ? '<span class="boolmark ja" title="Geprüft: wertet AND, OR und NOT aus">AND/OR ✓</span>'
-     : x.b===0 ? '<span class="boolmark nein" title="Geprüft: wertet die Operatoren nicht aus – sie werden als Wörter mitgesucht">AND/OR ✗</span>'
+     : x.b===0 ? '<span class="boolmark nein" title="Geprüft: wertet die Operatoren nicht aus, sie werden als Wörter mitgesucht">AND/OR ✗</span>'
      : '')+'</span></div>'+
       '<div class="card-desc">'+x.d+'</div>'+
       '<div class="card-foot">'+foot+'</div>';
@@ -2737,7 +2737,7 @@ document.getElementById('snapDate').textContent = SNAP_DATE;
   if(stunden !== null && stunden > 30){
     const tage = Math.floor(stunden / 24);
     el.dataset.art = 'ausfall';
-    el.textContent = 'Die automatische Aktualisierung ist ausgefallen — die Liste '
+    el.textContent = 'Die automatische Aktualisierung ist ausgefallen, die Liste '
       + 'stammt vom ' + SNAP_DATE.replace(/,.*/, '') + (tage >= 1 ? ' (vor ' + tage + ' Tag' + (tage>1?'en':'') + ')' : '')
       + '. Ursache ist eine technische Störung, nicht fehlende Studien.';
     el.hidden = false;
@@ -3215,7 +3215,7 @@ function ladeArchiv(){
       const aktuell = new Set(STUDIES.map(s=>s.pmid));
       const aeltere = alle.filter(e=>!aktuell.has(e.pmid));
       if(!aeltere.length){
-        archiveBody.innerHTML = '<p class="arch-status">Noch keine älteren Ergebnisse — '
+        archiveBody.innerHTML = '<p class="arch-status">Noch keine älteren Ergebnisse. '
           + 'das Archiv füllt sich mit jeder Aktualisierung.</p>';
         return;
       }
@@ -4393,7 +4393,7 @@ function mtZeichnen(){
     metaListeEl.innerHTML = fertig
       ? '<p class="meta-leer">Keine der abgefragten Datenbanken hat zu <b>'
         + htmlEsc(mtBegriff) + '</b> einen Treffer geliefert. Die Kacheln unten '
-        + 'führen zu den übrigen Datenbanken — dort kann es anders aussehen.</p>'
+        + 'führen zu den übrigen Datenbanken, dort kann es anders aussehen.</p>'
       : '<p class="meta-leer">Die Datenbanken werden abgefragt …</p>';
   } else {
     metaListeEl.innerHTML = liste.map(function(t){
@@ -4435,13 +4435,13 @@ function mtZeichnen(){
   const dubletten = MT_QUELLEN.reduce(function(n, q){
     const s = mtStand[q.id]; return n + ((s && s.anzahl) || 0); }, 0) - mtListe.length;
   metaSubEl.innerHTML = '<b>&bdquo;' + htmlEsc(mtRoh) + '&ldquo;</b> in '
-    + MT_QUELLEN.length + ' Datenbanken gleichzeitig gesucht — <b>' + mtListe.length
+    + MT_QUELLEN.length + ' Datenbanken gleichzeitig gesucht, <b>' + mtListe.length
     + '</b> Fundstellen' + (dubletten > 0 ? ', ' + dubletten + ' Dublette'
         + (dubletten === 1 ? '' : 'n') + ' zusammengelegt' : '') + '.'
     + (mtArt !== 'alle' ? ' Angezeigt werden <b>' + alle.length + '</b> davon '
         + 'mit der Art <b>' + htmlEsc(mtArt) + '</b>.' : '')
     + (mtBegriff !== mtRoh ? ' Gesucht wurde als <b>' + htmlEsc(mtBegriff)
-        + '</b> — internationale Datenbanken kennen den deutschen Begriff nicht.' : '');
+        + '</b>: internationale Datenbanken kennen den deutschen Begriff nicht.' : '');
 
   mtZeichneBlaetter(blaetter, alle.length);
 
@@ -4679,7 +4679,7 @@ function mtDateiname(endung){
 
 function mtKopfzeile(){
   return 'Suchbegriff: ' + mtRoh + (mtBegriff !== mtRoh ? ' (gesucht als: ' + mtBegriff + ')' : '')
-    + ' — Abfrage vom ' + new Date().toLocaleDateString('de-DE')
+    + ', Abfrage vom ' + new Date().toLocaleDateString('de-DE')
     + ', ' + mtListe.length + ' Fundstellen';
 }
 
@@ -4888,7 +4888,7 @@ metaBlaetterEl.addEventListener('click', function(e){
 input.addEventListener('input', function(){ goMetaBtn.disabled = !input.value.trim(); });
 
 metaFussEl.innerHTML = 'Abgefragt werden die Datenbanken, die einen direkten '
-  + 'Zugriff auf ihre Inhalte erlauben — derzeit <b>' + MT_QUELLEN.length
+  + 'Zugriff auf ihre Inhalte erlauben, derzeit <b>' + MT_QUELLEN.length
   + '</b> der <b>' + DB.length + '</b> eingebundenen. Die übrigen, darunter '
   + 'Cochrane, LIVIVO und das DRKS, halten ihre Inhalte für eine solche Abfrage '
   + 'verschlossen; sie sind über die Kacheln unter dieser Liste zu öffnen, der '
@@ -4899,11 +4899,11 @@ metaFussEl.innerHTML = 'Abgefragt werden die Datenbanken, die einen direkten '
   + 'weiter vorn eine Arbeit in mehreren Listen steht, desto weiter oben steht '
   + 'sie hier. Studienregister, Preprints und Repositorien beantworten eine '
   + 'andere Frage als eine Literaturdatenbank und stehen deshalb etwas weiter '
-  + 'unten — der Filter <b>Art</b> holt sie nach vorn.'
+  + 'unten. Der Filter <b>Art</b> holt sie nach vorn.'
   + '<br>Wo ein Verweis <b>Volltext</b> steht, gibt es eine legale frei '
   + 'zugängliche Fassung; nachgeschlagen wird sie über Unpaywall.'
   + '<br>Titel und Zusammenfassungen stehen in der Sprache, in der die Arbeit '
-  + 'erschienen ist — meist Englisch. Wir empfehlen den Browser <b>Chrome</b>: '
+  + 'erschienen ist, meist Englisch. Wir empfehlen den Browser <b>Chrome</b>: '
   + 'Dort lässt sich die gesamte Seite mit einem Rechtsklick → <b>„Auf Deutsch '
   + 'übersetzen“</b> ins Deutsche bringen, auch die Zusammenfassungen.';
 
