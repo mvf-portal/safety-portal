@@ -1,5 +1,134 @@
 [
  {
+  "pmid": "43243325",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Xu A et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1136/bmjopen-2026-124892",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "USA, aber Kostenlogik und Nachhaltigkeit sind übertragbar auf Deutschland",
+  "title": "Wiederverwendbare Schutzkittel senken Kosten und Emissionen nach 13 Nutzungen",
+  "sum": "Break-even-Analyse von wiederverwendbaren vs. Einweg-Schutzkitteln in einem kalifornischen Hochvolumen-Krankenhaus, das über eine Million Einweg-Kittel jährlich nutzt.",
+  "result": "Wiederverwendbare Kittel erreichen Break-even nach etwa 9 Nutzungen (Treibhausgase), 13 Nutzungen (Kosten) und 21 Nutzungen (Wasserverbrauch). Bei 60 Nutzungen sparen wiederverwendbare Kittel 71,5% Treibhausgase, 30,2% Kosten und 21,1% Wasser ein. Vorteil besteht bei Laundry-Transportentfernung unter 500 km.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43243319",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Cunalema-Fernández JA et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1136/bmjopen-2026-127154",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanien, aber Medikationsfehler-Epidemiologie bei älteren Menschen ist weltweit übertragbar",
+  "title": "Medikamenten-Iatrogenie bei Älteren: Scoping-Review-Protokoll für Epidemiologie und Prävention",
+  "sum": "Protokoll für Scoping Review zur Synthese von Evidenz über medikamentenbezogene Schäden und iatrogene Abhängigkeit bei älteren Menschen, einschließlich Epidemiologie, beitragender Faktoren und Präventionsinterventionen.",
+  "result": "Protokoll definiert Suchstrategie über 6 Datenbanken (PubMed, CINAHL, EMBASE, WOS, LILACS, CUIDEN Plus), Screening durch zwei unabhängige Reviewer, Datenextraktion nach Participants-Concept-Context-Rahmen. Einschluss: primäre Studien, Reviews und graue Literatur zu Medikamenten-Iatrogenie und iatrogenem Abhängigkeitsrisiko, ohne geografische oder zeitliche Einschränkung.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43243280",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Chaix C et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1136/bmjopen-2026-123596",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Frankreich und multinational, Precision-Medicine-Ansatz für Sepsis in Europa entwickelt",
+  "title": "PALETTE-Sepsis-Studie: Biomarker-gesteuerte adaptive Plattformtrial mit Bayesian Design",
+  "sum": "Protokoll für internationale Multizenter-Adaptivstudie (PALETTE) zur Personalisierung der Sepsisbehandlung mittels vordefinierten Treatable Traits (Hyperinflammation, Immunsuppression, Koagulopathie, Makrophagen-Aktivierungs-ähnliches Syndrom) in Erwachsenen und Kindern.",
+  "result": "PALETTE nutzt Bayesian Adaptive Design mit ausgewogener Randomisierung und adaptiven Stoppregeln. Primäre Endpunkte: Sterblichkeit und beatmungsfreie Tage an Tag 28. Plattform ermöglicht Hinzufügen/Entfernen von Interventionen und Traits über Zeit. Master-Protokoll in Frankreich genehmigt (24. November 2025, EU-CT 2025-521371-31-00). Rekrutierung über mehrere Länder geplant.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43239688",
+  "journal": "J Can Dent Assoc",
+  "year": "2026",
+  "author": "Gupta V et al.",
+  "pubdate": "Juli 2026",
+  "added": "24.12.2026",
+  "doi": "",
+  "pubtype": [
+   "Journal Article",
+   "Scoping Review"
+  ],
+  "errata": [],
+  "transfer": "Kanada, ähnliche Zahnarzt-Ausbildung wie Deutschland, Stewardship-Ansätze übertragbar",
+  "title": "Zahnärzte in Kanada: 23 Studien zeigen hohe Quote unangemessener Antibiotikaverordnungen",
+  "sum": "Scoping Review von 23 Studien (2020–2025) zu Antibiotikaverordnungen und Antibiotic Stewardship in der kanadischen Zahnmedizin.",
+  "result": "Hohe Raten unangemessener Verordnungen, besonders bei irreversibler Pulpitis, routinemäßiger Prophylaxe bei niedrigem Risiko, verlängerter Behandlungsdauer und überproportionaler Clindamycin-Nutzung. Hauptursachen: veraltete Ausbildung, Antibiotika als temporäre Lösungen, Risikovermeidung von Zahnärzten und Patienten. Bestehende Stewardship-Interventionen (Schulung, Audit und Feedback, Choosing Wisely) zeigen Erfolg, sind aber inkonsistent umgesetzt.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43085585",
+  "journal": "J Hosp Infect",
+  "year": "2026",
+  "author": "Döhla M et al.",
+  "pubdate": "25.11.2026",
+  "added": "25.11.2026",
+  "doi": "10.1016/j.jhin.2026.11.007",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, vergleichbare Bundeswehr-Strukturen, übertragbar auf Krisensituationen",
+  "title": "Infektionsprävention in Feldhospitälern: Funktionale Anforderungen unter Ressourcenmangel",
+  "sum": "Analyse, wie externe Ressourcenengpässe die Erfüllung etablierter IPC-Standards in Feldhospitälern verändern, basierend auf WHO Standard Precautions und NATO-Richtlinien.",
+  "result": "Ressourcenengpässe verlagern IPC-Leistungen auf interne Systeme und führen zu drei wiederkehrenden Problemen: Verbrauch endlicher Ressourcen, Ansammlung von Abfallprodukten und Überlastung der Kapazitäten. IPC-Leistung lässt sich nicht allein aus nominaler Konfiguration ableiten; Erfüllungspfade müssen vor Engpässen explizit gemacht werden.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43026250",
+  "journal": "Br Dent J",
+  "year": "2026",
+  "author": "Kaddour S et al.",
+  "pubdate": "13.11.2026",
+  "added": "13.11.2026",
+  "doi": "10.1038/s41415-026-0189-3",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "England, NHS-System; begrenzte Übertragbarkeit auf deutsches dezentrales Modell",
+  "title": "Zahnärztliche Public Health führt COVID-Reaktion und IPC-Krisen in England: Systemleadership messbar",
+  "sum": "Narrative Übersicht der Rolle von Dental Public Health (DPH) in Infektionskontrolle und Gesundheitsschutz in England, mit Fallstudien zu COVID-19 und einer Praxis mit IPC-Problemen.",
+  "result": "DPH-Spezialisten liefern kritische klinische und Systemleadership. Die Fallstudien zeigen, dass Spezialisten komplexe zahnmedizinische Vorfälle mit Infektionsschutzbedenken durch robuste, zeitnahe, evidenzgestützte Systemantworten managen, was Patientenschutz, Öffentlichkeit und Zahnärztliche Arbeitskräfte schützt.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43020275",
+  "journal": "J Hosp Infect",
+  "year": "2026",
+  "author": "Nunes A et al.",
+  "pubdate": "12.11.2026",
+  "added": "12.11.2026",
+  "doi": "10.1016/j.jhin.2026.10.027",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Portugal, vergleichbare europäische Infektionskontroll-Standards",
+  "title": "High-Risk E. coli ST131 bei Harnwegskatheter-Infektionen: Genomische Vielfalt und begrenzte Divergenz",
+  "sum": "Ganzgenomsequenzierung von Katheter- und Urinproben aus fünf CAUTI-Fällen (Portugal, Feb-Juli 2024) zur Charakterisierung von Speziesvielfalt, Resistenzen und Virulenzfaktoren.",
+  "result": "E. coli dominierte Katheter (57%) und Urin (67%); High-Risk-Stämme wie ST131 mit Extended-Spectrum-Beta-Lactamase (ESBL) und Fluorochinolon-Resistenz wurden identifiziert. Vier Patienten hatten isogene oder nahezu isogene Katheter-Urin-Paare; ein Patient trug zwei genetisch unterschiedliche E.-coli-Linien (ST12 vs. ST131). Katheter-Urin-Paare zeigten begrenzte genomische Divergenz, keine resistenzrelevanten Varianten.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
   "pmid": "43229079",
   "journal": "BMC Musculoskelet Disord",
   "year": "2026",
