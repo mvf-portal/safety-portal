@@ -2445,78 +2445,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "29. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "30. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Clin Interv Aging", year:"2026", pmid:"43248781",
-    author:"Gu Y et al.", pubdate:"22.12.2026",
-    added:"28.12.2026", doi:"10.2147/CIA.S643433",
+    journal:"J Eval Clin Pract", year:"2027", pmid:"43250078",
+    author:"Shimoyama Y et al.", pubdate:"Feb. 2027",
+    added:"28.12.2026", doi:"10.1111/jep.70836",
+    pubtype:["Journal Article"], errata:[],
+    title:"Sepsis-Überlebende über 90 Jahren: Intensive Eingriffe vorhersagen ZNS-Medikation und Heimpflege",
+    sum:"Retrospektive Kohortenstudie mit topologischer Datenanalyse von 269 über 90-jährigen Sepsis-Überlebenden in Japan (2015–2020), Verbindung von ICU-Verfahren und Komorbiditäten zu neuer Heimpflege und ZNS-aktiver Medikation innerhalb 6 Monaten post-discharge.",
+    result:"12,6% (34/269) brauchten neue Heimpflege und ZNS-Medikamente gemeinsam. Topologische Netzwerk-Kartierung mit 66 Knoten; obere und linke Zweige zeigten höhere Ereignisraten (bis 0,375), angereichert mit höheren Cumulative-Intervention-Burden-Werten und chronischer Nierenkrankheit. Untere und rechte Zweige (niedrige Interventionslast) hatten null Ereignisse. Mapping visualisierte Subgruppen-Muster multidimensionaler Daten.",
+    transfer:"Japan, Administrationsdaten; Methode explorativ, kein Kausalitätsbeweis; Subgruppenidentifikation könnte Nachsorge-Strategien leiten."
+  },
+  {
+    journal:"Mycoses", year:"2027", pmid:"43252852",
+    author:"Alharbi AS et al.", pubdate:"Jan. 2027",
+    added:"29.12.2026", doi:"10.1111/myc.70259",
+    pubtype:["Journal Article"], errata:[],
+    title:"Candida auris: Echinokandine wirksam, aber 26% Mortalität bei Blutkulturen trotz Behandlung",
+    sum:"Retrospektive Kohortenstudie von 372 Patienten mit Candida-auris-Blutinfektionen an tertiärem Zentrum Saudi-Arabien Juni 2019–Mai 2026, Charakterisierung der Resistenzen, Behandlungsstrategien und Vorhersage der 30-Tage-Mortalität.",
+    result:"Median-Alter 67 Jahre, 56,9% ICU-Aufnahme, 53,3% männlich. Echinokandine-Resistenz 1,5%, Amphotericin-B-Resistenz 9,1%, Fluconazol-Resistenz 96,1%. Echinokandine bei 94,6% (ca. ein Drittel mit Kombinationstherapie). 30-Tage-Mortalität 26,1%. Unabhängige Mortalitäts-Prädiktoren: Malignität (aOR 2,74) und ICU-Aufnahme (aOR 4,31).",
+    transfer:"Saudi-Arabien, begrenzt auf regionale Epidemiologie; Resistance-Muster nicht auf Deutschland übertragbar."
+  },
+  {
+    journal:"Medicine (Baltimore)", year:"2026", pmid:"43245152",
+    author:"Yang J et al.", pubdate:"28.12.2026",
+    added:"28.12.2026", doi:"10.1097/MD.0000000000052111",
+    pubtype:["Journal Article", "Observational Study"], errata:[],
+    title:"Ultraschallreinigung mit Enzymen und Niedertemperatur-Plasma senkt Aufbereitungsfehler um ein Viertel",
+    sum:"Vergleichende Beobachtungsstudie der Aufbereitung wiederverwendbarer Medizinprodukte an 486 Instrumentenpaketen, Kontrollgruppe manuelle Reinigung, Interventionsgruppe Ultraschallreinigung mit Mehrenzym-Lösung und Niedertemperatur-Plasma-Sterilisation über 6 Monate.",
+    result:"Qualifizierungsraten in Interventionsgruppe höher: Reinigung 98,77% vs. 95,88%, Sterilisation 97,94% vs. 94,24%, Verpackung 98,35% vs. 94,65% (alle p&lt;0,05). Nebenfallraten deutlich niedriger (Instrumentenmangel 0,82% vs. 1,65%, unvollständige Versorgung 1,23% vs. 2,88%), Zufriedenheit 99,18% vs. 96,30%.",
+    transfer:"Chinesisches Krankenhaus, Infektionsprävention durch technische Verbesserung übertragbar."
+  },
+  {
+    journal:"BMJ Open Qual", year:"2026", pmid:"43251212",
+    author:"Din T et al.", pubdate:"28.12.2026",
+    added:"28.12.2026", doi:"10.1136/bmjoq-2026-004569",
+    pubtype:["Journal Article"], errata:[],
+    title:"Sicherheitskultur-Messungen in Kenia: Meldequoten stiegen, Personalunterstützung fiel",
+    sum:"Wiederholte Querschnittsstudie mit Methodik-Mix zu Patientensicherheitskultur in privater Klinik, Nairobi, über fünf Jahre (2021–2025), 2615 Mitarbeiterbefragungen und Themenanalyse von Freitextkommentaren.",
+    result:"Gesamtkultur stieg 59% auf 64%. Meldequoten stiegen deutlich 22% auf 58% (p≤0,003), Fehlerreaktion 19% auf 29%, Management-Unterstützung 71% auf 79%. Plateaueffekt ab 2023. Kritische Themen: Angst vor Schuldzuweisungen, Personalknappheit. Supervision sank 79% auf 73% (p=0,004).",
+    transfer:"Kenia, zeigt strukturelle Grenzen von Messung ohne Ressourcenveränderung; Lerneffekt begrenzt."
+  },
+  {
+    journal:"Front Immunol", year:"2026", pmid:"43249817",
+    author:"Zhu T et al.", pubdate:"14.12.2026",
+    added:"28.12.2026", doi:"10.3389/fimmu.2026.2053930",
     pubtype:["Journal Article", "Review"], errata:[],
-    title:"Strukturierte Pflegekollaboration senkt perioperatives kardiovaskuläres Risiko bei nicht-kardialen Eingriffen",
-    sum:"Narrative Übersichtsarbeit zur Rolle der Pflegeteams in der perioperativen kardiovaskulären Risikoeinschätzung und -steuerung bei nicht-kardialchirurgischen Patienten mit kardiovaskulären Komorbiditäten in multidisziplinären Teams (MDTs).",
-    result:"Pflegeteams unterstützen koordinierte Risikoerfassung durch Informationsvermittlung, Präoperativ-Optimierung, Implementierung von Behandlungsplänen, Monitoring und Eskalation. Strukturierte kardiovaskuläre Spezialisierung und standardisierte Konsultationswege verstärken die MDT-Rolle. Aktuelle Evidenz reicht nicht aus, um unabhängige Reduktion kardiovaskulärer Komplikationen durch Pflegeteams zu belegen; prospektive Evaluationen erforderlich. Modell rahmt koordinierte MDT-Pflege auch für andere Komorbiditäten.",
-    transfer:"Generische MDT-Struktur, deutsche Versorgung mit Pflegeteams vergleichbar."
+    title:"Duale Immunüberwachung in Sepsis: Monozyten-HLA-DR und TNF ergänzen sich bei Infektrisiko-Vorhersage",
+    sum:"Synthese von 19 klinischen Studien (15 Erwachsene, 4 Kinder) zu gepaarten Messungen von Monozyten-HLA-DR und stimuliertem TNF aus Vollblut in Sepsis, Vergleich ihrer Vorhersagekraft und Korrelationen innerhalb von Patienten.",
+    result:"Korrelation über alle Visiten 0,41; wiederholt-Messungs-Studie zeigte wenig Beweis für zeitliche Kovariation. In Sepsisschock: niedriges HLA-DR assoziiert mit sekundären Infektionen vor allem später. Größte gepaarte Kohorte (n=285): 91 Patienten mit nur einem abnormalen Wert hatten Event-Rate zwischen konkordanten Gruppen (3,1% vs. 41,2%). Unterschiede zwischen Studien in Protokollen und Outcomes ließen kein Pooling zu.",
+    transfer:"Schwierig übertragbar ohne Standardisierung; keine deutschen Daten; offene Validierungsfragen."
   },
   {
-    journal:"Front Cell Infect Microbiol", year:"2026", pmid:"43246660",
-    author:"Barnini S et al.", pubdate:"11.12.2026",
-    added:"28.12.2026", doi:"10.3389/fcimb.2026.1978001",
+    journal:"J Pediatr Hematol Oncol", year:"2027", pmid:"43050585",
+    author:"De Leonardis F et al.", pubdate:"01.01.2027",
+    added:"18.11.2026", doi:"10.1097/MPH.0000000000003323",
     pubtype:["Journal Article"], errata:[],
-    title:"Schnelle Blutkultur-Diagnostik verkürzte Ergebniszeiten bei Sepsis deutlich",
-    sum:"Prospektive Langzeitevaluierung eines integrierten diagnostischen Workflows (SEPSIS-TOF) mit direkter MALDI-TOF-Identifikation, molekularer Resistenzdetektion und früher Empfindlichkeitstestung bei 8891 Blutkultur-Episoden im Vergleich zur konventionellen Methode.",
-    result:"SEPSIS-TOF ermöglichte Gram-Färbung in ~15 Minuten, direkte Identifikation in ~30 Minuten, Resistenzgen-Nachweis in ~1 Stunde und vorläufige Empfindlichkeitsergebnisse in ~24 Stunden. Kategoriale Übereinstimmung mit konventionellen Tests: 77–100% (Amikacin), 93–100% (Amoxicillin/Clavulanate), 99–100% (Ampicillin), 90–99% (Cefepim), 94–99% (Meropenem), 87–99% (Piperacillin/Tazobactam). Der Workflow ermöglichte messbar frühere Verfügbarkeit mikrobiologischer Informationen ohne Verlust an diagnostischer Genauigkeit über &gt;10 Jahre Routine-Einsatz.",
-    transfer:"Italien, Universitätsklinik, vergleichbare Routine-Diagnostik."
-  },
-  {
-    journal:"Front Public Health", year:"2026", pmid:"43246840",
-    author:"Tang T et al.", pubdate:"11.12.2026",
-    added:"28.12.2026", doi:"10.3389/fpubh.2026.1986293",
-    pubtype:["Journal Article", "Systematic Review", "Comparative Study"], errata:[],
-    title:"Einmalhandtücher erfüllen bei chirurgischer Händedesinfektion dieselbe Sicherheit wie steril wiederverwendbare, kosten aber nur 3,5–45%",
-    sum:"Systematische Übersichtsarbeit mit narrativer Synthese von 15 Studien (8 RCTs, 7 Beobachtungsstudien, 40–400 Teilnehmer) zur Hygieneeffizienz und Kostenvergleich von Einmal- versus sterilen Wiederverwendungstüchern nach chirurgischer Handwaschung.",
-    result:"Bakterienkoloniezahlen in allen Studien ≤5 KBE/cm², unabhängig vom Trocknungsmaterial, nach kompletter Antisepsis-Sequenz und nach Trocknung. Zwischen den Gruppen keine signifikanten Unterschiede (p&gt;0,05) in den meisten Studien; eine Studie zeigte höhere Quote für sterile Einmalhandtücher (p&lt;0,05). Kostenersparnis mit Papierhandtüchern: 55,3–96,5%. Geringere Reprocessing-Belastung, hohe Akzeptanz durch Fachkräfte. Evidenzsicherheit: sehr niedrig; keine direkte SSI-Messung.",
-    transfer:"China, Routinestandards vergleichbar, deutsche Dezentralisierung berücksichtigung notwendig."
-  },
-  {
-    journal:"Front Cell Infect Microbiol", year:"2026", pmid:"43246906",
-    author:"Xu S et al.", pubdate:"11.12.2026",
-    added:"28.12.2026", doi:"10.3389/fcimb.2026.1916155",
-    pubtype:["Journal Article"], errata:[],
-    title:"Bronchoskop-assoziierte CRAB-Übertragung in Notfall-ICU: Reprocessing-Versagen als Ausbruchsquelle erkannt",
-    sum:"Epidemiologische und Umgebungs-Untersuchung eines CRAB-Ausbruchs in der Notfall-ICU über zwei Monate (April–Mai 2026): 6 Patienten mit CRAB-positiven Atemwegsproben, Klassifizierung nach nosokomiale Infektionen-Kriterien, Umgebungsprobennahme und Bronchoskop-Reprocessing-Kontrollen.",
-    result:"Drei Patienten mit CRAB-Infektion, drei kolonisiert; identische Antibiogramm-Profile; CRAB in zwei von fünf Bronchoskop-Proben nach Routine-Reprocessing nachgewiesen; von 62 Umgebungsproben eine positiv (Handwaschbecken-Fläche). Zeitliche und örtliche Clusterung aller Fälle. Genomische Typisierung fehlte; Transmissions-Richtung konnte nicht bestimmt werden.",
-    transfer:"China, Reprocessing-Standards wie deutsche Kliniken, Ausbruchsuntersuchung exemplarisch."
-  },
-  {
-    journal:"Front Public Health", year:"2026", pmid:"43247685",
-    author:"Jin D et al.", pubdate:"11.12.2026",
-    added:"28.12.2026", doi:"10.3389/fpubh.2026.1995810",
-    pubtype:["Journal Article", "Scoping Review", "Systematic Review"], errata:[],
-    title:"Nur 9,7% der ICU-Nachhaltigkeitsstudien erfassen Patientensicherheit – kein Beleg für ‚Win-Win'",
-    sum:"Scoping Review nach JBI-Methodik zur Kartierung von Umwelt-Nachhaltigkeitsforschung in der Intensivmedizin, Beschreibung von Umwelt- und Implementierungs-Outcomes, und Identifikation, wo Patientensicherheits-Outcomes mit Nachhaltigkeits-Ergebnissen gemeinsam evaluiert wurden (Suche bis 15. Oktober 2026).",
-    result:"Drei von 31 eingeschlossenen Berichten (9,7%) berichteten klinische Ergebnisse auf Patientenebene neben Umwelt- oder Ressourcen-Ergebnissen. Gemessene Outcomes: katheterbedingte Blutstrominfektion, ICU/Krankenhaus-Mortalität und Aufenthaltsdauer, Druckgeschwüre; keine etablierte klinische Sicherheits-Äquivalenz. Studien zeigen messbare ICU-Umwelt-Last und ressourcenschonende Praktiken, etablieren aber keine generalisierte Sicherheits-Nachhaltigkeits-Synergie.",
-    transfer:"China (Autoren), Methodik international, keine Sicherheits-Äquivalenz etabliert."
-  },
-  {
-    journal:"J Pediatric Infect Dis Soc", year:"2026", pmid:"43130970",
-    author:"Noble KN et al.", pubdate:"04.12.2026",
-    added:"03.12.2026", doi:"10.1093/jpids/piag126",
-    pubtype:["Journal Article"], errata:[],
-    title:"Späte bakterielle Neonatalinfektionen verursachen Langzeitkosten von $55–78k über ein Jahr",
-    sum:"Retrospektive Matched-Cohort-Studie mit Claims-Daten zu Heathcare-Nutzung und Kosten bei 431 Neugeborenen mit bakterieller Meningitis und 3061 mit Sepsis (Tag 7–89) sowie altersgleichen Kontrollen über ein Jahr Nachverfolgung.",
-    result:"Meningitis-Kohorte: initialer Krankenhausaufenthalt durchschnittlich 16 Tage, 47% Intensivpflege, Kosten $122.957; Sepsis-Kohorte: 9 Tage, 41% Intensivpflege, $78.865. Nachverfolgungskosten Jahr 1 höher um $55.749 (Meningitis) bzw. $40.166 (Sepsis) versus Kontrollen. Früh-Geborene: 23–24%, niedriges Geburtsgewicht: 6–8%, mindestens eine Hochrisiko-Erkrankung: 12–18%.",
-    transfer:"USA, vergleichbare Epidemiologie, Kostenstrukturen nicht direkt übertragbar."
-  },
-  {
-    journal:"Med Mycol", year:"2026", pmid:"43123010",
-    author:"Cornely OA et al.", pubdate:"26.11.2026",
-    added:"02.12.2026", doi:"10.1093/mmy/myag134",
-    pubtype:["Journal Article", "Clinical Trial, Phase III", "Randomized Controlled Trial"], errata:[],
-    title:"Phase-3-Studie zu neuem Antimykotikum Fosmanogepix gegen Candidämie läuft – Ergebnisse ausstehend",
-    sum:"Phase-3-Doppelblindstudie zu Wirksamkeit und Sicherheit von intravenösem/oralem Fosmanogepix (neues Antimykotikum) versus Caspofungin gefolgt von oralem Fluconazol bei invasiver Candidiasis und Candidämie (Studien-Design-Beschreibung ohne finale Ergebnisse im Abstract).",
-    result:"Abstract beschreibt Studiendesign, berichtet aber keine Ergebnisse. Fosmanogepix inhibiert Glycosylphosphatidylinositol-verankertes Wandtransfer-Protein 1 mit breitem Wirkspektrum gegen schwer zu behandelnde Erreger. Studienlogik: Candidämie/invasive Candidiasis verstärkt sich, Resistenz steigt, Mortalität hoch, klinische Notwendigkeit für neue Optionen besteht.",
-    transfer:"Nicht bewertbar – keine Ergebnisse berichtet, Phase-3-Lauf nur."
+    title:"Blutinfektionen in der pädiatrischen Onkologie: Prophylaxe reduzierte Bakteriämien um ein Drittel",
+    sum:"Retrospektive Kohortenstudie zu Blutinfektionen bei 568 pädiatrisch-onkologischen Patienten in Italien über 10 Jahre (2014–2024), Vergleich der Blutkulturen unter Amoxicillin-Clavulanat-Prophylaxe versus nach deren Absetzen.",
+    result:"Blutinfektionen in 144 Patienten (25,4%), Positivität 5,75% unter Prophylaxe vs. 3,65% nach Absetzen (p&lt;0,001). Mortalität 1,4%. Multidrug-resistenz selten (3,8%), keine MRSA oder VRE. Prophylaxe-Absetzen assoziiert mit niedrigeren Positiv-Raten, empirische Eskalationsstrategie minimierte Antibiotikaexposition.",
+    transfer:"Italien, vergleichbare pädiatrisch-onkologische Strukturen; Stewardship-Effekt übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2541,7 +2531,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "29.12.2026";
+const NEWS_STAND = "30.12.2026";
 const NEWS = [
   {titel:"Organversagen bei Kindern und KI bei Sepsis: DIVI-Kongress 2026", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/organversagen-bei-kindern-und-ki-bei-sepsis-divi-kongress-2026/"},
   {titel:"Beweislast bei Behandlungsfehlern: AOK Rheinland/Hamburg fordert Lockerung", datum:"2026-11-09", url:"https://www.monitor-versorgungsforschung.de/news/beweislast-bei-behandlungsfehlern-aok-rheinland-hamburg-fordert-lockerung/"},

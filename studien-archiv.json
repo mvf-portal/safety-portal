@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43252852",
+  "journal": "Mycoses",
+  "year": "2027",
+  "author": "Alharbi AS et al.",
+  "pubdate": "Jan. 2027",
+  "added": "29.12.2026",
+  "doi": "10.1111/myc.70259",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Saudi-Arabien, begrenzt auf regionale Epidemiologie; Resistance-Muster nicht auf Deutschland übertragbar.",
+  "title": "Candida auris: Echinokandine wirksam, aber 26% Mortalität bei Blutkulturen trotz Behandlung",
+  "sum": "Retrospektive Kohortenstudie von 372 Patienten mit Candida-auris-Blutinfektionen an tertiärem Zentrum Saudi-Arabien Juni 2019–Mai 2026, Charakterisierung der Resistenzen, Behandlungsstrategien und Vorhersage der 30-Tage-Mortalität.",
+  "result": "Median-Alter 67 Jahre, 56,9% ICU-Aufnahme, 53,3% männlich. Echinokandine-Resistenz 1,5%, Amphotericin-B-Resistenz 9,1%, Fluconazol-Resistenz 96,1%. Echinokandine bei 94,6% (ca. ein Drittel mit Kombinationstherapie). 30-Tage-Mortalität 26,1%. Unabhängige Mortalitäts-Prädiktoren: Malignität (aOR 2,74) und ICU-Aufnahme (aOR 4,31).",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251212",
+  "journal": "BMJ Open Qual",
+  "year": "2026",
+  "author": "Din T et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1136/bmjoq-2026-004569",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kenia, zeigt strukturelle Grenzen von Messung ohne Ressourcenveränderung; Lerneffekt begrenzt.",
+  "title": "Sicherheitskultur-Messungen in Kenia: Meldequoten stiegen, Personalunterstützung fiel",
+  "sum": "Wiederholte Querschnittsstudie mit Methodik-Mix zu Patientensicherheitskultur in privater Klinik, Nairobi, über fünf Jahre (2021–2025), 2615 Mitarbeiterbefragungen und Themenanalyse von Freitextkommentaren.",
+  "result": "Gesamtkultur stieg 59% auf 64%. Meldequoten stiegen deutlich 22% auf 58% (p≤0,003), Fehlerreaktion 19% auf 29%, Management-Unterstützung 71% auf 79%. Plateaueffekt ab 2023. Kritische Themen: Angst vor Schuldzuweisungen, Personalknappheit. Supervision sank 79% auf 73% (p=0,004).",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43250078",
+  "journal": "J Eval Clin Pract",
+  "year": "2027",
+  "author": "Shimoyama Y et al.",
+  "pubdate": "Feb. 2027",
+  "added": "28.12.2026",
+  "doi": "10.1111/jep.70836",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan, Administrationsdaten; Methode explorativ, kein Kausalitätsbeweis; Subgruppenidentifikation könnte Nachsorge-Strategien leiten.",
+  "title": "Sepsis-Überlebende über 90 Jahren: Intensive Eingriffe vorhersagen ZNS-Medikation und Heimpflege",
+  "sum": "Retrospektive Kohortenstudie mit topologischer Datenanalyse von 269 über 90-jährigen Sepsis-Überlebenden in Japan (2015–2020), Verbindung von ICU-Verfahren und Komorbiditäten zu neuer Heimpflege und ZNS-aktiver Medikation innerhalb 6 Monaten post-discharge.",
+  "result": "12,6% (34/269) brauchten neue Heimpflege und ZNS-Medikamente gemeinsam. Topologische Netzwerk-Kartierung mit 66 Knoten; obere und linke Zweige zeigten höhere Ereignisraten (bis 0,375), angereichert mit höheren Cumulative-Intervention-Burden-Werten und chronischer Nierenkrankheit. Untere und rechte Zweige (niedrige Interventionslast) hatten null Ereignisse. Mapping visualisierte Subgruppen-Muster multidimensionaler Daten.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43249817",
+  "journal": "Front Immunol",
+  "year": "2026",
+  "author": "Zhu T et al.",
+  "pubdate": "14.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fimmu.2026.2053930",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Schwierig übertragbar ohne Standardisierung; keine deutschen Daten; offene Validierungsfragen.",
+  "title": "Duale Immunüberwachung in Sepsis: Monozyten-HLA-DR und TNF ergänzen sich bei Infektrisiko-Vorhersage",
+  "sum": "Synthese von 19 klinischen Studien (15 Erwachsene, 4 Kinder) zu gepaarten Messungen von Monozyten-HLA-DR und stimuliertem TNF aus Vollblut in Sepsis, Vergleich ihrer Vorhersagekraft und Korrelationen innerhalb von Patienten.",
+  "result": "Korrelation über alle Visiten 0,41; wiederholt-Messungs-Studie zeigte wenig Beweis für zeitliche Kovariation. In Sepsisschock: niedriges HLA-DR assoziiert mit sekundären Infektionen vor allem später. Größte gepaarte Kohorte (n=285): 91 Patienten mit nur einem abnormalen Wert hatten Event-Rate zwischen konkordanten Gruppen (3,1% vs. 41,2%). Unterschiede zwischen Studien in Protokollen und Outcomes ließen kein Pooling zu.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43245152",
+  "journal": "Medicine (Baltimore)",
+  "year": "2026",
+  "author": "Yang J et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1097/MD.0000000000052111",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Chinesisches Krankenhaus, Infektionsprävention durch technische Verbesserung übertragbar.",
+  "title": "Ultraschallreinigung mit Enzymen und Niedertemperatur-Plasma senkt Aufbereitungsfehler um ein Viertel",
+  "sum": "Vergleichende Beobachtungsstudie der Aufbereitung wiederverwendbarer Medizinprodukte an 486 Instrumentenpaketen, Kontrollgruppe manuelle Reinigung, Interventionsgruppe Ultraschallreinigung mit Mehrenzym-Lösung und Niedertemperatur-Plasma-Sterilisation über 6 Monate.",
+  "result": "Qualifizierungsraten in Interventionsgruppe höher: Reinigung 98,77% vs. 95,88%, Sterilisation 97,94% vs. 94,24%, Verpackung 98,35% vs. 94,65% (alle p<0,05). Nebenfallraten deutlich niedriger (Instrumentenmangel 0,82% vs. 1,65%, unvollständige Versorgung 1,23% vs. 2,88%), Zufriedenheit 99,18% vs. 96,30%.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43050585",
+  "journal": "J Pediatr Hematol Oncol",
+  "year": "2027",
+  "author": "De Leonardis F et al.",
+  "pubdate": "01.01.2027",
+  "added": "18.11.2026",
+  "doi": "10.1097/MPH.0000000000003323",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italien, vergleichbare pädiatrisch-onkologische Strukturen; Stewardship-Effekt übertragbar.",
+  "title": "Blutinfektionen in der pädiatrischen Onkologie: Prophylaxe reduzierte Bakteriämien um ein Drittel",
+  "sum": "Retrospektive Kohortenstudie zu Blutinfektionen bei 568 pädiatrisch-onkologischen Patienten in Italien über 10 Jahre (2014–2024), Vergleich der Blutkulturen unter Amoxicillin-Clavulanat-Prophylaxe versus nach deren Absetzen.",
+  "result": "Blutinfektionen in 144 Patienten (25,4%), Positivität 5,75% unter Prophylaxe vs. 3,65% nach Absetzen (p<0,001). Mortalität 1,4%. Multidrug-resistenz selten (3,8%), keine MRSA oder VRE. Prophylaxe-Absetzen assoziiert mit niedrigeren Positiv-Raten, empirische Eskalationsstrategie minimierte Antibiotikaexposition.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
   "pmid": "43248781",
   "journal": "Clin Interv Aging",
   "year": "2026",
