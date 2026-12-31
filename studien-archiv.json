@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43257906",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Shiundu KA et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1371/journal.pone.0365208",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Afrika; Ergebnisse zu AMS-Struktureffektivität auf deutsche Stewardship-Programme übertragbar.",
+  "title": "Antibiotic Stewardship: AMS-Ausschüsse steigern Leitlinieneinhaltung von 35% auf 90%",
+  "sum": "Querschnittserhebung in vier Krankenhäusern in Kenia mit WHO-standardisierter Methodik; 246 Patienten am Erhebungstag, Analyse von Antibiotika-Verordnungsmustern, Leitlinieneinhaltung und Stewardship-Qualität.",
+  "result": "54,5% der Patienten erhielten mindestens ein Antibiotikum (190 Verordnungen). Access-Antibiotika 56,8%, Watch-Antibiotika 43,2%, keine Reserve- oder nicht empfohlenen Mittel. Leitlinieneinhaltung Level-V-Referenzkrankenhaus vs. Level-IV-Kliniken: 89,5% vs. 35,0% (p<0,001). Vorhandensein eines AMS-Ausschusses assoziiert mit besserer Verordnungsqualität (adjustierte OR 3,16–6,63).",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43257848",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Tvete IF et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1371/journal.pone.0359562",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Skandinavien, vergleichbares Meldewesen ohne Verschuldensnachweis; Methode auf deutsches System übertragbar.",
+  "title": "Global Trigger Tool: Konsistenz bei der Erfassung unerwünschter Ereignisse in Krankenhäusern",
+  "sum": "Norwegische Studie mit acht Krankenhausteams, die je 119-120 Patientenakten zweimal (2016-2018 und 2023) mit der Global Trigger Tool-Methode reviewed haben, um die Zuverlässigkeit dieser Erhebungsmethode zu prüfen.",
+  "result": "Unadjusted agreement auf Präsenz mindestens eines unerwünschten Ereignisses: 84,9% über alle Teams; adjusted agreement (Fleiss' κ: 0,673; Gwet's AC1: 0,718). Agreement auf Ereignisanzahl und Schweregrad war moderater bis sehr gut, aber variabler. Die Ergebnisse unterstützen den Einsatz der GTT-Methode zur Messung von Schadensraten im Zeitverlauf.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43254535",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Mekontso Dessap A et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1136/bmjopen-2026-120078",
+  "pubtype": [
+   "Journal Article",
+   "Clinical Trial Protocol"
+  ],
+  "errata": [],
+  "transfer": "Frankreich, europäisches Intensivmedizin-Versorgungssystem, noch keine Ergebnisse veröffentlicht.",
+  "title": "Sepsis-Behandlung: Ivabradine zur Herzfrequenzkontrolle in septischem Schock getestet",
+  "sum": "Französische Multicenter-Studie mit 410 geplanten Patienten; randomisierte, doppelblinde Prüfung von Ivabradine (selektiver If-Kanalblocker) zur Herzfrequenzkontrolle in septischem Schock; primärer Endpunkt Mortalität Tag 28.",
+  "result": "Studienprotokoll: Patienten mit septischem Schock <24h, Sinusrhythmus, HF≥95 Schläge/min werden in Stufe 1 im Verhältnis 1:1:1 auf Placebo, niedrige oder hohe Ivabradine-Dosis randomisiert. Primärer Endpunkt für Zwischenanalyse: HF im Zielbereich 80-94 Schläge/min bei Stunde 48; finale Analyse: 28-Tage-Mortalität. Studie noch laufend, Registrierung EudraCT 2018-003801-24.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43252811",
+  "journal": "Pharmazie",
+  "year": "2026",
+  "author": "Fujiwara M et al.",
+  "pubdate": "16.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.31083/Pharmazie57188",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan, Erkenntnisse zur Hyponatriämie-Früherkennung bei Älteren auf deutsche Praxis übertragbar.",
+  "title": "SIADH-Signal bei Vortioxetin: Klasseneffekt serotonerg wirkender Antidepressiva",
+  "sum": "Pharmakovigilanz-Analyse japanischer Meldedatenbank (JADER, April 2004–Januar 2026); 761 Vortioxetin-Meldungen; Disproportionalitätsanalyse mit Reporting Odds Ratio, Proportional Reporting Ratio und Information Component zur Charakterisierung von Nebenwirkungssignalen, insbesondere SIADH.",
+  "result": "16 Signale identifiziert. Für SIADH: ROR 40,48 (95% CI 29,61–55,34), PRR 38,30, IC025 4,21. Signal persistiert in allen Geschlechts- und Alterstrata, relative zu anderen Antidepressiva aber ROR nur 1,73 (95% CI 1,26–2,37), PRR 1,69. Von 42 SIADH-Meldungen 71,4% weiblich, 76,2% ≥70 Jahre; Median Zeit bis Onset 9 Tage (IQR 5-12; n=22). SIADH-Signal eher Klasseneffekt.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43247066",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Liu L et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.1974353",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Rahmen auf deutsches Risikomanagement und Haftungsrecht übertragbar, wenn Führungsverantwortung dokumentiert.",
+  "title": "Führungsverantwortung für Patientensicherheit: Validierte Skala misst Verstoße von Führungskräften",
+  "sum": "Mixed-Methods-Studie in China; theoretische Konzeptualisierung und Entwicklung einer Messskala für Sicherheitsverletzungen durch Führungskräfte basierend auf Unternehmensführung, Human-Factors-Modellen und Arbeitsschutzrecht; explorative Faktorenanalyse (N=396), konfirmatorische Faktorenanalyse (N=178), hierarchische Regression (N=222).",
+  "result": "Finale SESV-Skala mit vier Dimensionen und 15 Items: Nichtbeachtung Verantwortungssystem, Supervisory-Control-Versagen, Managementmechanismus-Auslassung, Notfallmaßnahmen-Versäumnis. Skala zeigt gute psychometrische Eigenschaften und kann Arbeitsergebnisse vorhersagen. Schwerpunkt verschiebt sich von Mitarbeiter- auf Führungsebene bei Sicherheitsverletzungen.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43050968",
+  "journal": "J Craniomaxillofac Surg",
+  "year": "2026",
+  "author": "Schuderer JG et al.",
+  "pubdate": "18.11.2026",
+  "added": "18.11.2026",
+  "doi": "10.1016/j.jcms.2026.109951",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, deutsche Klinikdaten und lokale Versorgungsstruktur.",
+  "title": "Stratifizierungsmodell senkt Infektionsrisiko in Kopf-Hals-Chirurgie um Hälfte",
+  "sum": "Deutsche Studie mit 537 Patienten in mikrovaskulärer Kopf-Hals-Rekonstruktion; multivariate logistische Regression identifizierte Risikovorhersager für Wundinfektionen und operationalisierte sie in vier klinische Risikogruppen.",
+  "result": "Gesamtrate chirurgischer Wundinfektionen (SSI) 25,3%; Infektionsraten nach Risikogruppe: Gruppe I 12,9%, II 19,8%, III 27,3%, IV 50,5% (p<0,001). Gruppe IV (vorherige Strahlentherapie + mindestens ein weiterer Risikofaktor) zeigte höchste Rate gram-negativer Erreger (24,3% vs. 4,3% in Gruppe I; p<0,001).",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43252852",
   "journal": "Mycoses",
   "year": "2027",

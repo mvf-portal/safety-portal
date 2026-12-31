@@ -2445,68 +2445,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "30. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "31. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"J Eval Clin Pract", year:"2027", pmid:"43250078",
-    author:"Shimoyama Y et al.", pubdate:"Feb. 2027",
-    added:"28.12.2026", doi:"10.1111/jep.70836",
+    journal:"PLoS One", year:"2026", pmid:"43257848",
+    author:"Tvete IF et al.", pubdate:"30.12.2026",
+    added:"30.12.2026", doi:"10.1371/journal.pone.0359562",
     pubtype:["Journal Article"], errata:[],
-    title:"Sepsis-Überlebende über 90 Jahren: Intensive Eingriffe vorhersagen ZNS-Medikation und Heimpflege",
-    sum:"Retrospektive Kohortenstudie mit topologischer Datenanalyse von 269 über 90-jährigen Sepsis-Überlebenden in Japan (2015–2020), Verbindung von ICU-Verfahren und Komorbiditäten zu neuer Heimpflege und ZNS-aktiver Medikation innerhalb 6 Monaten post-discharge.",
-    result:"12,6% (34/269) brauchten neue Heimpflege und ZNS-Medikamente gemeinsam. Topologische Netzwerk-Kartierung mit 66 Knoten; obere und linke Zweige zeigten höhere Ereignisraten (bis 0,375), angereichert mit höheren Cumulative-Intervention-Burden-Werten und chronischer Nierenkrankheit. Untere und rechte Zweige (niedrige Interventionslast) hatten null Ereignisse. Mapping visualisierte Subgruppen-Muster multidimensionaler Daten.",
-    transfer:"Japan, Administrationsdaten; Methode explorativ, kein Kausalitätsbeweis; Subgruppenidentifikation könnte Nachsorge-Strategien leiten."
+    title:"Global Trigger Tool: Konsistenz bei der Erfassung unerwünschter Ereignisse in Krankenhäusern",
+    sum:"Norwegische Studie mit acht Krankenhausteams, die je 119-120 Patientenakten zweimal (2016-2018 und 2023) mit der Global Trigger Tool-Methode reviewed haben, um die Zuverlässigkeit dieser Erhebungsmethode zu prüfen.",
+    result:"Unadjusted agreement auf Präsenz mindestens eines unerwünschten Ereignisses: 84,9% über alle Teams; adjusted agreement (Fleiss' κ: 0,673; Gwet's AC1: 0,718). Agreement auf Ereignisanzahl und Schweregrad war moderater bis sehr gut, aber variabler. Die Ergebnisse unterstützen den Einsatz der GTT-Methode zur Messung von Schadensraten im Zeitverlauf.",
+    transfer:"Skandinavien, vergleichbares Meldewesen ohne Verschuldensnachweis; Methode auf deutsches System übertragbar."
   },
   {
-    journal:"Mycoses", year:"2027", pmid:"43252852",
-    author:"Alharbi AS et al.", pubdate:"Jan. 2027",
-    added:"29.12.2026", doi:"10.1111/myc.70259",
+    journal:"PLoS One", year:"2026", pmid:"43257906",
+    author:"Shiundu KA et al.", pubdate:"30.12.2026",
+    added:"30.12.2026", doi:"10.1371/journal.pone.0365208",
     pubtype:["Journal Article"], errata:[],
-    title:"Candida auris: Echinokandine wirksam, aber 26% Mortalität bei Blutkulturen trotz Behandlung",
-    sum:"Retrospektive Kohortenstudie von 372 Patienten mit Candida-auris-Blutinfektionen an tertiärem Zentrum Saudi-Arabien Juni 2019–Mai 2026, Charakterisierung der Resistenzen, Behandlungsstrategien und Vorhersage der 30-Tage-Mortalität.",
-    result:"Median-Alter 67 Jahre, 56,9% ICU-Aufnahme, 53,3% männlich. Echinokandine-Resistenz 1,5%, Amphotericin-B-Resistenz 9,1%, Fluconazol-Resistenz 96,1%. Echinokandine bei 94,6% (ca. ein Drittel mit Kombinationstherapie). 30-Tage-Mortalität 26,1%. Unabhängige Mortalitäts-Prädiktoren: Malignität (aOR 2,74) und ICU-Aufnahme (aOR 4,31).",
-    transfer:"Saudi-Arabien, begrenzt auf regionale Epidemiologie; Resistance-Muster nicht auf Deutschland übertragbar."
+    title:"Antibiotic Stewardship: AMS-Ausschüsse steigern Leitlinieneinhaltung von 35% auf 90%",
+    sum:"Querschnittserhebung in vier Krankenhäusern in Kenia mit WHO-standardisierter Methodik; 246 Patienten am Erhebungstag, Analyse von Antibiotika-Verordnungsmustern, Leitlinieneinhaltung und Stewardship-Qualität.",
+    result:"54,5% der Patienten erhielten mindestens ein Antibiotikum (190 Verordnungen). Access-Antibiotika 56,8%, Watch-Antibiotika 43,2%, keine Reserve- oder nicht empfohlenen Mittel. Leitlinieneinhaltung Level-V-Referenzkrankenhaus vs. Level-IV-Kliniken: 89,5% vs. 35,0% (p&lt;0,001). Vorhandensein eines AMS-Ausschusses assoziiert mit besserer Verordnungsqualität (adjustierte OR 3,16–6,63).",
+    transfer:"Afrika; Ergebnisse zu AMS-Struktureffektivität auf deutsche Stewardship-Programme übertragbar."
   },
   {
-    journal:"Medicine (Baltimore)", year:"2026", pmid:"43245152",
-    author:"Yang J et al.", pubdate:"28.12.2026",
-    added:"28.12.2026", doi:"10.1097/MD.0000000000052111",
-    pubtype:["Journal Article", "Observational Study"], errata:[],
-    title:"Ultraschallreinigung mit Enzymen und Niedertemperatur-Plasma senkt Aufbereitungsfehler um ein Viertel",
-    sum:"Vergleichende Beobachtungsstudie der Aufbereitung wiederverwendbarer Medizinprodukte an 486 Instrumentenpaketen, Kontrollgruppe manuelle Reinigung, Interventionsgruppe Ultraschallreinigung mit Mehrenzym-Lösung und Niedertemperatur-Plasma-Sterilisation über 6 Monate.",
-    result:"Qualifizierungsraten in Interventionsgruppe höher: Reinigung 98,77% vs. 95,88%, Sterilisation 97,94% vs. 94,24%, Verpackung 98,35% vs. 94,65% (alle p&lt;0,05). Nebenfallraten deutlich niedriger (Instrumentenmangel 0,82% vs. 1,65%, unvollständige Versorgung 1,23% vs. 2,88%), Zufriedenheit 99,18% vs. 96,30%.",
-    transfer:"Chinesisches Krankenhaus, Infektionsprävention durch technische Verbesserung übertragbar."
+    journal:"BMJ Open", year:"2026", pmid:"43254535",
+    author:"Mekontso Dessap A et al.", pubdate:"29.12.2026",
+    added:"29.12.2026", doi:"10.1136/bmjopen-2026-120078",
+    pubtype:["Journal Article", "Clinical Trial Protocol"], errata:[],
+    title:"Sepsis-Behandlung: Ivabradine zur Herzfrequenzkontrolle in septischem Schock getestet",
+    sum:"Französische Multicenter-Studie mit 410 geplanten Patienten; randomisierte, doppelblinde Prüfung von Ivabradine (selektiver If-Kanalblocker) zur Herzfrequenzkontrolle in septischem Schock; primärer Endpunkt Mortalität Tag 28.",
+    result:"Studienprotokoll: Patienten mit septischem Schock &lt;24h, Sinusrhythmus, HF≥95 Schläge/min werden in Stufe 1 im Verhältnis 1:1:1 auf Placebo, niedrige oder hohe Ivabradine-Dosis randomisiert. Primärer Endpunkt für Zwischenanalyse: HF im Zielbereich 80-94 Schläge/min bei Stunde 48; finale Analyse: 28-Tage-Mortalität. Studie noch laufend, Registrierung EudraCT 2018-003801-24.",
+    transfer:"Frankreich, europäisches Intensivmedizin-Versorgungssystem, noch keine Ergebnisse veröffentlicht."
   },
   {
-    journal:"BMJ Open Qual", year:"2026", pmid:"43251212",
-    author:"Din T et al.", pubdate:"28.12.2026",
-    added:"28.12.2026", doi:"10.1136/bmjoq-2026-004569",
+    journal:"Pharmazie", year:"2026", pmid:"43252811",
+    author:"Fujiwara M et al.", pubdate:"16.12.2026",
+    added:"29.12.2026", doi:"10.31083/Pharmazie57188",
     pubtype:["Journal Article"], errata:[],
-    title:"Sicherheitskultur-Messungen in Kenia: Meldequoten stiegen, Personalunterstützung fiel",
-    sum:"Wiederholte Querschnittsstudie mit Methodik-Mix zu Patientensicherheitskultur in privater Klinik, Nairobi, über fünf Jahre (2021–2025), 2615 Mitarbeiterbefragungen und Themenanalyse von Freitextkommentaren.",
-    result:"Gesamtkultur stieg 59% auf 64%. Meldequoten stiegen deutlich 22% auf 58% (p≤0,003), Fehlerreaktion 19% auf 29%, Management-Unterstützung 71% auf 79%. Plateaueffekt ab 2023. Kritische Themen: Angst vor Schuldzuweisungen, Personalknappheit. Supervision sank 79% auf 73% (p=0,004).",
-    transfer:"Kenia, zeigt strukturelle Grenzen von Messung ohne Ressourcenveränderung; Lerneffekt begrenzt."
+    title:"SIADH-Signal bei Vortioxetin: Klasseneffekt serotonerg wirkender Antidepressiva",
+    sum:"Pharmakovigilanz-Analyse japanischer Meldedatenbank (JADER, April 2004–Januar 2026); 761 Vortioxetin-Meldungen; Disproportionalitätsanalyse mit Reporting Odds Ratio, Proportional Reporting Ratio und Information Component zur Charakterisierung von Nebenwirkungssignalen, insbesondere SIADH.",
+    result:"16 Signale identifiziert. Für SIADH: ROR 40,48 (95% CI 29,61–55,34), PRR 38,30, IC025 4,21. Signal persistiert in allen Geschlechts- und Alterstrata, relative zu anderen Antidepressiva aber ROR nur 1,73 (95% CI 1,26–2,37), PRR 1,69. Von 42 SIADH-Meldungen 71,4% weiblich, 76,2% ≥70 Jahre; Median Zeit bis Onset 9 Tage (IQR 5-12; n=22). SIADH-Signal eher Klasseneffekt.",
+    transfer:"Japan, Erkenntnisse zur Hyponatriämie-Früherkennung bei Älteren auf deutsche Praxis übertragbar."
   },
   {
-    journal:"Front Immunol", year:"2026", pmid:"43249817",
-    author:"Zhu T et al.", pubdate:"14.12.2026",
-    added:"28.12.2026", doi:"10.3389/fimmu.2026.2053930",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"Duale Immunüberwachung in Sepsis: Monozyten-HLA-DR und TNF ergänzen sich bei Infektrisiko-Vorhersage",
-    sum:"Synthese von 19 klinischen Studien (15 Erwachsene, 4 Kinder) zu gepaarten Messungen von Monozyten-HLA-DR und stimuliertem TNF aus Vollblut in Sepsis, Vergleich ihrer Vorhersagekraft und Korrelationen innerhalb von Patienten.",
-    result:"Korrelation über alle Visiten 0,41; wiederholt-Messungs-Studie zeigte wenig Beweis für zeitliche Kovariation. In Sepsisschock: niedriges HLA-DR assoziiert mit sekundären Infektionen vor allem später. Größte gepaarte Kohorte (n=285): 91 Patienten mit nur einem abnormalen Wert hatten Event-Rate zwischen konkordanten Gruppen (3,1% vs. 41,2%). Unterschiede zwischen Studien in Protokollen und Outcomes ließen kein Pooling zu.",
-    transfer:"Schwierig übertragbar ohne Standardisierung; keine deutschen Daten; offene Validierungsfragen."
-  },
-  {
-    journal:"J Pediatr Hematol Oncol", year:"2027", pmid:"43050585",
-    author:"De Leonardis F et al.", pubdate:"01.01.2027",
-    added:"18.11.2026", doi:"10.1097/MPH.0000000000003323",
+    journal:"Front Public Health", year:"2026", pmid:"43247066",
+    author:"Liu L et al.", pubdate:"11.12.2026",
+    added:"28.12.2026", doi:"10.3389/fpubh.2026.1974353",
     pubtype:["Journal Article"], errata:[],
-    title:"Blutinfektionen in der pädiatrischen Onkologie: Prophylaxe reduzierte Bakteriämien um ein Drittel",
-    sum:"Retrospektive Kohortenstudie zu Blutinfektionen bei 568 pädiatrisch-onkologischen Patienten in Italien über 10 Jahre (2014–2024), Vergleich der Blutkulturen unter Amoxicillin-Clavulanat-Prophylaxe versus nach deren Absetzen.",
-    result:"Blutinfektionen in 144 Patienten (25,4%), Positivität 5,75% unter Prophylaxe vs. 3,65% nach Absetzen (p&lt;0,001). Mortalität 1,4%. Multidrug-resistenz selten (3,8%), keine MRSA oder VRE. Prophylaxe-Absetzen assoziiert mit niedrigeren Positiv-Raten, empirische Eskalationsstrategie minimierte Antibiotikaexposition.",
-    transfer:"Italien, vergleichbare pädiatrisch-onkologische Strukturen; Stewardship-Effekt übertragbar."
+    title:"Führungsverantwortung für Patientensicherheit: Validierte Skala misst Verstoße von Führungskräften",
+    sum:"Mixed-Methods-Studie in China; theoretische Konzeptualisierung und Entwicklung einer Messskala für Sicherheitsverletzungen durch Führungskräfte basierend auf Unternehmensführung, Human-Factors-Modellen und Arbeitsschutzrecht; explorative Faktorenanalyse (N=396), konfirmatorische Faktorenanalyse (N=178), hierarchische Regression (N=222).",
+    result:"Finale SESV-Skala mit vier Dimensionen und 15 Items: Nichtbeachtung Verantwortungssystem, Supervisory-Control-Versagen, Managementmechanismus-Auslassung, Notfallmaßnahmen-Versäumnis. Skala zeigt gute psychometrische Eigenschaften und kann Arbeitsergebnisse vorhersagen. Schwerpunkt verschiebt sich von Mitarbeiter- auf Führungsebene bei Sicherheitsverletzungen.",
+    transfer:"China; Rahmen auf deutsches Risikomanagement und Haftungsrecht übertragbar, wenn Führungsverantwortung dokumentiert."
+  },
+  {
+    journal:"J Craniomaxillofac Surg", year:"2026", pmid:"43050968",
+    author:"Schuderer JG et al.", pubdate:"18.11.2026",
+    added:"18.11.2026", doi:"10.1016/j.jcms.2026.109951",
+    pubtype:["Journal Article"], errata:[],
+    title:"Stratifizierungsmodell senkt Infektionsrisiko in Kopf-Hals-Chirurgie um Hälfte",
+    sum:"Deutsche Studie mit 537 Patienten in mikrovaskulärer Kopf-Hals-Rekonstruktion; multivariate logistische Regression identifizierte Risikovorhersager für Wundinfektionen und operationalisierte sie in vier klinische Risikogruppen.",
+    result:"Gesamtrate chirurgischer Wundinfektionen (SSI) 25,3%; Infektionsraten nach Risikogruppe: Gruppe I 12,9%, II 19,8%, III 27,3%, IV 50,5% (p&lt;0,001). Gruppe IV (vorherige Strahlentherapie + mindestens ein weiterer Risikofaktor) zeigte höchste Rate gram-negativer Erreger (24,3% vs. 4,3% in Gruppe I; p&lt;0,001).",
+    transfer:"Deutschland, deutsche Klinikdaten und lokale Versorgungsstruktur."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2531,7 +2531,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "30.12.2026";
+const NEWS_STAND = "31.12.2026";
 const NEWS = [
   {titel:"Organversagen bei Kindern und KI bei Sepsis: DIVI-Kongress 2026", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/organversagen-bei-kindern-und-ki-bei-sepsis-divi-kongress-2026/"},
   {titel:"Beweislast bei Behandlungsfehlern: AOK Rheinland/Hamburg fordert Lockerung", datum:"2026-11-09", url:"https://www.monitor-versorgungsforschung.de/news/beweislast-bei-behandlungsfehlern-aok-rheinland-hamburg-fordert-lockerung/"},
