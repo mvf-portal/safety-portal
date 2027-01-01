@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43262456",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Al-Masri M et al.",
+  "pubdate": "31.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1371/journal.pone.0364581",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Jordanien, Kohorten-Design ohne Kontrollarme, Rauchen auch Risikofaktor; hauptsächlich für Sicherheitsfolgen relevant",
+  "title": "Immuntherapie-Nebenwirkungen verdoppelten postoperative Komplikationen auf 49,4% bei Triple-negativ-Brustkrebs",
+  "sum": "Retrospektive Kohortenstudie mit 164 Brustkrebspatienten (TNBC) unter neoadjuvanter Pembrolizumab-Chemotherapie; Untersuchung von immunvermittelten Nebenwirkungen (irAEs) und 30-Tage-Komplikationen nach Operation.",
+  "result": "Gesamtkomplikationsrate 36,0%; irAEs assoziiert mit Komplikationen (49,4% mit irAEs vs. 24,1% ohne; aOR 3,04; 95% KI 1,53–6,03). Endokrine irAEs: 50,9% vs. 28,0% (p=0,004). Grad-II-Komplikationen bei 26,8%, Grad-IIIa bei 13,4%. GesamtpCR-Rate 67,1%.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43262053",
+  "journal": "J Nurs Manag",
+  "year": "2026",
+  "author": "Demiryay Karamuk Ş et al.",
+  "pubdate": "2026",
+  "added": "31.12.2026",
+  "doi": "10.1155/jonm/9696781",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkei, transversale Befragung ohne Kausalnachweis; konzeptionell übertragbar auf deutsche Pflegeteams",
+  "title": "Patientenzentrierte Arbeitsumgebung steigert Sicherheitskultur-Wahrnehmung bei Pflegekräften um 69%",
+  "sum": "Querschnittsstudie mit 284 Pflegekräften in privater Klinik und Universitätskrankenhaus zur Assoziation zwischen wahrgenommener patientenzentrierter Arbeitsumgebung und Safety-Climate-Wahrnehmung.",
+  "result": "Person-centred-Climate-Fragebogen (PCQ-S) Gesamtscore stark positiv korreliert mit Safety Climate (r=0,730; p<0,001). In adjustiertem Modell blieb PCQ-S unabhängig assoziiert (B=0,0288; β=0,690; 95% KI 0,0249–0,0328; p<0,001; adj. R²=0,541). Die Dimensionen Sicherheit und Verständlichkeit waren signifikant.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43261805",
+  "journal": "J Glob Health",
+  "year": "2026",
+  "author": "Paredes-Cruz M et al.",
+  "pubdate": "31.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.7189/jogh.16.04460",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Mittel-Einkommensland mit anderen Ressourcen; Studiendesign zeigt Behandlungsausfälle als vermeidbarer Schaden",
+  "title": "Versorgungslücken erhöhten Müttersterblichkeit in mexikanischen Tertiärkliniken auf 87,2 pro 100.000",
+  "sum": "Multizentrische retrospektive Analyse von 7.817 Frauen mit schweren geburtshilflichen Komplikationen in 16 Tertiärkliniken; Untersuchung von Behandlungsausfällen und Organversagen als Markers für Versorgungsqualität.",
+  "result": "Müttersterblichkeitsrate 87,2 pro 100.000 Lebendgeburten; Auslassung von mindestens zwei bewertbaren Interventionen assoziiert mit Mütterstod (aOR 2,09; 95% KI 1,24–3,53; p=0,006), nicht aber mit nahem Schaden. Spezialisierte Geburtshilfe-Betreuung senkte Sterblichkeitsodds um 85% (aOR 0,15; 95% KI 0,07–0,31).",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260001",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Basndwah H et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fpubh.2026.1975911",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Saudi-Arabien, Krankenhaus-Setting mit Regelwerk vergleichbar zu deutschem Qualitätsmanagement",
+  "title": "Pharmazeuten-gesteuertes Antibiotic-Stewardship-Programm senkte Antibiotikaverbrauch in Neugeborenen-Intensivstationen um ein Drittel",
+  "sum": "Quasi-experimentelle Studie zur Wirkung eines pharmazeuten-geleiteten Antibiotic-Stewardship-Programms auf Antibiotika-Nutzung in einer saudiarabischen Neugeborenen-Intensivstation vor und nach Programmeinführung.",
+  "result": "Antibiotic-Utilization-Rate sank um 33,5% (RR 0,665; 95% KI 0,547–0,804), Days-of-Therapy (DOT) reduzierten sich signifikant, frühe Antibiotikabeendigung stieg (alle p<0,05). Keine statistisch signifikanten Unterschiede in klinischen Ergebnissen. Die Massnahme erreichte Antibiotika-Einsparung ohne messbare Schadenszunahme.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43259890",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Yusuf MM et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fpubh.2026.1914511",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Ressourcenbegrenztes Umfeld, unterschiedliche Ausgangslage; identifiziert aber Risikostratifizierung als universelles Prinzip",
+  "title": "Schwere Bewusstseinsstörung und ASA-Klasse IV–V verdoppelten postoperative Komplikationen nach Polytrauma",
+  "sum": "Prospektive Multizenterstudie mit 193 Polytrauma-Patienten (ISS>16) in Westkuganda über 30 Tage; Untersuchung von Früh-Komplikationen und Risikofaktoren.",
+  "result": "30-Tage-Komplikationsrate 36,3% (95% KI 29,5–43,1%); Verlängerter Krankenhausaufenthalt 24,9%, Infektionen 5,6%, Todesfälle 6,2%. Glasgow-Coma-Scale≤8 (aRR 1,95; 95% KI 1,40–2,72), ASA IV–V (aRR 2,10; 95% KI 1,45–3,05) und Alter>45 Jahre (aRR 1,38; 95% KI 1,08–1,86) waren unabhängig mit Komplikationen assoziiert.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43257321",
+  "journal": "J Vis Exp",
+  "year": "2026",
+  "author": "Zhu H et al.",
+  "pubdate": "01.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3791/74547",
+  "pubtype": [
+   "Journal Article",
+   "Video-Audio Media"
+  ],
+  "errata": [],
+  "transfer": "USA (MIMIC/eICU), klinische Datensätze intensivmedizinisch relevanter Patienten; sepsisassoziierter Laborbefund übertragbar",
+  "title": "Ansteigender Magnesium-Spiegel erhöhte Sepsis-Sterblichkeit bis Tag 28 um 42,5%",
+  "sum": "Retrospektive Dual-Kohorten-Studie (MIMIC-IV und eICU-CRD) mit 6.635 Patienten zur Charakterisierung von Magnesium-Trajektorien und Assoziation mit 28-Tage-Mortalität.",
+  "result": "Ansteigende Magnesium-Trajektorie versus stabile assoziiert mit höherer Mortalität (aHR 1,425; 95% KI 1,195–1,700; p<0,001; 22% Gesamtsterblichkeit). eICU-Bestätigung (aHR 1,324–1,555 je nach Parametrisierung). Die Assoziation blieb nach Adjustment für Nierenfunktion und Behandlung signifikant.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43257906",
   "journal": "PLoS One",
   "year": "2026",
